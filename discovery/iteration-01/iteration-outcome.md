@@ -25,6 +25,8 @@ Expand where the evidence supports further development. Iterate where a material
 
 ## Decision
 
+**Table 1. Business direction decision**
+
 | Opportunity / project scope | Outcome | Rationale and evidence |
 |---|---|---|
 | Pending | TBD | TBD |
