@@ -8,10 +8,6 @@
 
 ## Executive summary
 
-**Decision:** which digital-product segments should we investigate first? Prioritise Christmas children's activities and colouring, then personalised school labels for the upcoming school season. Keep all six opportunities open. These are working priorities, not validated demand rankings.
-
-**Current position:** first-party Etsy search volumes are pending; [Activity 2.2 — Competitors](competitors.md#current-commercial-shortlist) has verified reference listings for these segments. Run the first validation batch below; do not delay a small, reversible prototype solely to complete all six categories.
-
 ## How the demand research works
 
 **Input:** the six opportunities in [Step 1 — Define Opportunities](define-opportunities.md), buyer needs, current trends and product discoveries from Activity 2.2.
@@ -51,18 +47,6 @@ flowchart TD
 **Operating rules:** start with a small batch; use Etsy's actual 30-day counts as primary evidence. Search/listing ratio is a screening indicator, not conversion or sales. Inspect up to 20 organic search results for digital relevance and note sample size. Keep seasonal and evergreen segments separate; check language and geography, and record the remaining launch window. A term with missing evidence is a hypothesis, not a low-demand result. Advance a segment to Activity 2.2 when there is a credible demand signal and relevant digital offers; mark provisional when exact Etsy demand is pending.
 
 [Official Etsy Marketplace Insights guidance](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool) confirms 30-day search/listing data and 15 free weekly searches. [Etsy Fall/Winter 2026 trend report](https://www.etsy.com/seller-handbook/article/1521255894814) supports investigating personal gifts and celebrations; its underlying data are dated 14 September 2026 and are not December digital-product sales.
-
-### Current work queue
-
-| Priority | Segment | Why now | Next action |
-|---|---|---|---|
-| 1 | Christmas letter and children's printable activities (Colouring / Creative; faith crossover) | Immediate occasion; verified reference products with recent activity | Validate exact terms and compare competing letters/activities |
-| 2 | Editable school labels (Printable & Personalised Stickers) | Upcoming school buying season in target markets is a hypothesis; existing practical buyer need | Validate English and Portuguese terms separately; collect item reviews |
-| 3 | Small original colouring packs (Colouring / Creative) | Established reference model, usable year-round | Validate focused terms and test differentiated themes |
-| 4 | Christmas decorative stickers | Seasonal; reference is a digital planner bundle, not proof of printable sticker demand | Validate printable vs planner intent separately |
-| Later / parallel if capacity | Invitations, bilingual learning, café/bakery, other Catholic products | All remain open; avoid forcing a ranking without comparable data | Use the next search batch, prioritising actual buyer signals |
-
-The original research and detailed keyword evidence below are retained for traceability. Follow the current queue and [first validation batch](#proposed-first-validation-batch--15-searches), not the historical 18-term list.
 
 ## Generate initial search terms
 
@@ -216,7 +200,7 @@ These preliminary ideas were generated from the seasonal indicators above and th
 
 Select terms for commercial potential, not equal representation of the six opportunities. Compare recent search demand and trend, competing listings, digital buyer intent and seasonality. Where possible inspect the first 20 organic results and record how many are relevant digital products; if fewer are visible, record the actual sample. This describes result relevance, not the digital share of searches. Keep promising terms with missing data as hypotheses.
 
-The initial 18 terms below are historical candidates, not a fixed quota. The proposed first validation batch prioritises immediate seasonal ideas and upcoming school labels, while retaining a few other directions for comparison.
+The tables below contain candidate searches from the six opportunities. Select the validation batch after reviewing the market indicators.
 
 ### Etsy Marketplace Insights — 18 searches
 
@@ -231,9 +215,9 @@ The table records why each of the three phrases was selected and whether a preli
 | Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` | Three terms with recorded estimates representing cute style, cozy books and a broad printable benchmark. [[84]](../../knowledge/references.md#ref-84) [[85]](../../knowledge/references.md#ref-85) [[86]](../../knowledge/references.md#ref-86) |
 | Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` | Three recorded estimates selected from the personalised-label, aesthetic and reading branches. Digital relevance requires checking. [[92]](../../knowledge/references.md#ref-92) [[93]](../../knowledge/references.md#ref-93) [[94]](../../knowledge/references.md#ref-94) |
 
-### Proposed first validation batch — 15 searches
+### Additional candidate searches
 
-Use the free weekly allowance on the following terms. This is a research priority, not a proven ranking. Refine using Marketplace Insights related terms.
+Additional terms from the seasonal and trend research.
 
 | Opportunity | Search terms | Reason |
 |---|---|---|
@@ -252,9 +236,9 @@ Etsy's official guidance confirms 15 free searches per week, with results availa
 
 ### Etsy validation results
 
-**Status:** results pending. Record the first batch here before continuing with historical terms.
+**Status:** results pending.
 
-| First-batch search | Date | 30-day searches | 30-day listings | Trend | Digital relevance / sample | Source |
+| Search | Date | 30-day searches | 30-day listings | Trend | Digital relevance / sample | Source |
 |---|---|---:|---:|---|---|---|
 | `christmas coloring pages` | Pending | — | — | — | — | — |
 | `letter to santa coloring page` | Pending | — | — | — | — | — |
