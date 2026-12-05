@@ -10,7 +10,7 @@
 
 Use this page for **shops, listings, reviews, product structures, representative products and possible research-purchase candidates**. Demand metrics belong in [Market & demand](market-demand.md); financial modelling belongs in [Product economics](product-economics.md).
 
-**Jump to:** [Invitations](#invitations--celebrations) · [Café](#café--gastronomy--bakery) · [Bilingual](#bilingual-children--family-learning) · [Catholic](#catholic--faith-based) · [Colouring](#colouring--creative) · [Representative products](#representative-product-shortlist) · [References](../../knowledge/references.md)
+**Jump to:** [Invitations](#invitations--celebrations) · [Café](#café--gastronomy--bakery) · [Bilingual](#bilingual-children--family-learning) · [Catholic](#catholic--faith-based) · [Colouring](#colouring--creative) · [Stickers](#printable--personalised-stickers) · [Representative products](#representative-product-shortlist) · [References](../../knowledge/references.md)
 
 ### Competitor-entry standard
 
@@ -550,6 +550,70 @@ Evidence not yet collected includes more critical reviews on line quality, resol
 
 ---
 
+# Printable & Personalised Stickers
+
+## Kumii369 — editable Canva school-label benchmark
+
+**Shop / product:** [Editable School Labels in Canva — Character Outline #2](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98)
+
+**Why selected:** concrete digital sticker/label product where the buyer receives an editable Canva workflow rather than a physical sticker sheet.
+
+**Relevant offering:** personalised school labels with themed artwork and editable fields.
+
+**Price / format:** promotion-sensitive low single-digit price; the product is a digital download delivered through two PDFs and Canva. [[98]](../../knowledge/references.md#ref-98)
+
+**Positive review findings:** item reviews repeatedly mention easy download, easy upload/editing in Canva, quality and ease of use. [[98]](../../knowledge/references.md#ref-98)
+
+**Critical review findings:** a larger critical-review sample has not yet been collected.
+
+**What it teaches us:** demonstrates the complete buyer workflow for a low-cost editable label product: Etsy download → Canva edit → print.
+
+**Hands-on research value:** **Very high.** Direct inspection can show how the Canva template is structured, which fields are editable, how artwork is positioned and how the seller handles instructions and print layout.
+
+---
+
+## yosmyshop — multi-size school-label architecture
+
+**Shop / product:** [40 Editable School Labels in Canva](https://www.etsy.com/listing/4528223533/editable-school-labels-in-canva-animated) [[107]](../../knowledge/references.md#ref-107)
+
+**Why selected:** useful example of a single visual theme expanded into several practical sticker/label sizes rather than hundreds of unrelated designs.
+
+**Relevant offering:** 40 labels delivered through one PDF with a Canva template link: eight large, eight square, eight round, eight small and eight long labels. The listing positions them for notebooks, pencils, crayons, lunch boxes, water bottles, folders and other school supplies. [[107]](../../knowledge/references.md#ref-107)
+
+**Price / format:** one PDF with Canva template link; exact live price is promotion-sensitive. [[107]](../../knowledge/references.md#ref-107)
+
+**Positive review findings:** this specific listing had no item reviews in the captured snapshot; shop-level evidence is limited. [[107]](../../knowledge/references.md#ref-107)
+
+**Critical review findings:** not yet collected.
+
+**What it teaches us:** demonstrates how one original theme can become a practical product through **size architecture and repeated layout**, without requiring hundreds of separate illustrations.
+
+**Hands-on research value:** **High** for understanding print dimensions, template organisation and efficient reuse of artwork.
+
+---
+
+## FaithDust — faith × printable-stickers specialist
+
+**Shop / product:** [Ruth — Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99)
+
+**Why selected:** strong cross-category example linking the sticker opportunity with the existing Faith-based research.
+
+**Relevant offering:** themed printable Bible-journaling sticker sets using illustrations, scripture/faith text and matching visual elements.
+
+**Price / format:** low single-digit digital product delivered as three JPG and two PDF files. [[99]](../../knowledge/references.md#ref-99)
+
+**Positive review findings:** visible listing evidence describes attractive artwork, easy download/printing and use in Bible/journal decoration. [[99]](../../knowledge/references.md#ref-99)
+
+**Critical review findings:** broader critical-review evidence has not yet been collected.
+
+**What it teaches us:** demonstrates a coherent **theme-led product family** rather than generic stickers: one subject/visual direction can be extended across related faith-journaling products.
+
+**Hands-on research value:** **High.** Direct inspection can reveal artwork resolution, page organisation, printable margins, file structure and how much content feels sufficient at a low single-digit price.
+
+### Sticker category review gap
+
+Evidence not yet collected includes broader product-specific reviews across kawaii/bookish/personalised directions, direct inspection of a Canva-editable label product and a finished printable sticker product, and production-time estimates for a small original-art collection.
+
 # Representative product shortlist
 
 The products below were selected as representative examples because each adds a distinct model, product structure or research question to the current competitor analysis.
@@ -565,6 +629,18 @@ The products below were selected as representative examples because each adds a 
 | **Colouring / creative** | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) · [QuirkyFindsPH — Cozy Room Coloring Book](https://www.etsy.com/listing/4610535810/cozy-room-coloring-book-nook-coloring) · [CocoWyoColoring — Girl Moments](https://www.etsy.com/listing/1831007226/girl-moments-cute-cozy-daily-activities) | Directly compares the three operating models: small original hand-drawn catalogue, higher-output themed catalogue, and recognisable branded product family. `Hobby Girl` is especially relevant to testing the small original hand-drawn model. |
 
 **Status:** these are representative research candidates. Purchase decisions remain open.
+
+## Seasonal / cross-category research-purchase candidates — December 2026
+
+| Product | Category / crossover | Price signal | Why inspect it |
+|---|---|---:|---|
+| [PipiPrintables — Hand-drawn New Year's Eve Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Invitations × Seasonal | `new years eve invite` median ~$7.99 | Tests the workflow **original hand-drawn artwork → editable digital invitation → higher perceived value**. |
+| DesignItFor — Snowy Pine Tree Christmas Menu, surfaced in [Etsy UK menu templates](https://www.etsy.com/uk/c/paper-and-party-supplies/paper/stationery/design-and-templates/templates/menu-templates) [[106]](../../knowledge/references.md#ref-106) | Café × Seasonal | Current marketplace snapshot ~£1.63 sale | Very inexpensive way to inspect a high-review Canva menu product and compare delivery/editability against the existing café candidates. |
+| [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98) | Stickers × Personalisation | Low single-digit | Directly relevant to the January/name-label workflow. |
+| [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Stickers × Faith | Low single-digit | Tests a small themed printable-sticker product family rather than a volume bundle. |
+| Personalised Christmas colouring page — marketplace benchmark [[110]](../../knowledge/references.md#ref-110) | Colouring × Personalisation × Seasonal | Low single-digit digital examples | Tests how much buyer value can come from one compact personalised activity rather than dozens of pages. |
+
+**Purchase status:** open. These candidates answer different research questions and do not imply a required purchase sequence.
 
 ## Direct product inspection checklist
 
