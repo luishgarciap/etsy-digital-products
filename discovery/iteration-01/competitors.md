@@ -24,9 +24,9 @@ These are reference products, not our product candidates. See [source snapshots,
 
 ## How the competitor research works
 
-**Input:** prioritised segments, search terms and market-level evidence from [Activity 2.1 — Market & Demand](market-demand.md#evidence-collected).
+Start with [Table 11 — Market segments for competitor research](market-demand.md#market-segments) in Activity 2.1: product types, search terms, market evidence and reference listings to investigate.
 
-**Output:** commercially strong reference products, listing-level evidence, buyer findings and original product briefs.
+Select commercially successful reference products, analyse their buyer reviews and use the findings to define our original product briefs.
 
 ### Evidence collected
 
@@ -57,7 +57,7 @@ flowchart TD
 
 ### Search for leading digital products
 
-Use the search terms and market evidence from Activity 2.1. For each segment, use at least three relevant search phrases where available. Inspect up to 20 organic results per phrase; record date, market, filter, query, sort, number inspected and listing URLs. Confirm digital delivery; remove duplicates and unrelated items. Explore successful sellers' other relevant listings. Target three distinct shops and three strong products per shop per category where evidence supports it; do not fill quotas with weak products. Record weaker references separately. Repeat or expand when coverage is inadequate.
+Use the product types, search terms and discovered reference listings in Table 11 of Activity 2.1. Open those listings and search Etsy for additional comparable products using at least three relevant search terms per segment where available. Inspect up to 20 organic results per phrase; record date, market, filter, query, sort, number inspected and listing URLs. Confirm digital delivery; remove duplicates and unrelated items. Explore successful sellers' other relevant listings. Target three distinct shops and three strong products per shop per category where evidence supports it; do not fill quotas with weak products. Record weaker references separately. Repeat or expand when coverage is inadequate.
 
 ### Select by commercial performance and quality
 
