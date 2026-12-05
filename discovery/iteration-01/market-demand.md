@@ -214,7 +214,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 
 Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the selected search terms from [Table 9](#weekly-search-selection). Record 30-day searches, search results, reported search growth, conversion rating, median purchase price range and relevant related searches. Save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
-For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Record relevant related searches and promising listings for [Activity 2.2 — Competitors](competitors.md).
+For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Review related terms after every search, especially High or Very high conversion and relevant buyer needs. Record promising listings for [Activity 2.2 — Competitors](competitors.md). Preserve the supplied screenshots, 30-day, 90-day and 12-month trends, related terms and product results in linked evidence records; keep this page concise.
 
 ### Etsy validation results
 
@@ -225,6 +225,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `matcha menu` | 5 Dec 2026 | 53 | 5.7k | +116.7% | Low | Not enough data | Not yet inspected |
 | `editable coffee menu` | 5 Dec 2026 | 0 | 0 | 0.0% | Error | Not reported | Not yet inspected |
 | `letter to santa coloring page` | 5 Dec 2026 | 163 | 8k | −46.9% | Very high | Not reported | 6 relevant printable-style products visible; full sample pending |
+| `recipe cost calculator spreadsheet` | 5 Dec 2026 | 262 | 5.4k | +23.6% | Low | Not enough data | 17 relevant spreadsheet titles; delivery not yet checked |
 
 ### Findings
 
@@ -250,9 +251,13 @@ Related searches (30-day searches / results / conversion): `christmas coloring p
 
 Reference listings to investigate in [Activity 2.2 — Competitors](competitors.md): YourFrugalFriend (£1.35; 4.9; 2.7k displayed reviews), CreamartiPrintable (£3.86; 4.8; 880 displayed reviews), and MNLPrintsShop (£2.54; 4.9; 671 displayed reviews). All three display Bestseller badges. These are search-card observations, not confirmed item-review counts. Source: partner's two Etsy screenshots and copied detailed results, 5 December 2026.
 
+**Recipe cost calculator spreadsheet:** 262 searches, 5.4k results, +23.6% growth and Low conversion in the detailed comparison. Other views report 523/4.9k and 635/4.7k; the discrepancy remains unresolved. Monthly searches rose from 21 in July to 244 in November. The 17 supplied product cards range from £3.30 to £24.14. Related terms `business expense tracker`, `expense tracker spreadsheet` and `budgeting spreadsheet` show Very high conversion and merit further investigation. [Full search evidence: trend history, all 9 related terms, 17 listings and screenshot references](evidence/recipe-cost-calculator-spreadsheet.md).
+
+Original Santa letter and recipe calculator screenshots: [Etsy research evidence folder](https://chatgpt.com/library/d/6b142922262081918f70ed8b4dfd9410) in the user's ChatGPT Library.
+
 ### Result
 
-3 of 15 selected searches measured.
+4 of 15 selected searches measured.
 
 ## 5. Identify market segments for competitor research
 
