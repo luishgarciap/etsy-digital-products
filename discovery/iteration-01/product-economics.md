@@ -12,11 +12,27 @@ The recorded invitation and café search medians are generally higher than those
 
 ## How the product economics are assessed
 
-**Purpose:** determine whether we can produce and sell the products profitably and efficiently. Using the [criteria defined in Step 1](define-opportunities.md#evaluation-criteria), we estimate contribution (C3), measure creation effort (C4) and measure time saved when making variants (C5).
+**Purpose:** determine whether we can produce and sell our proposed products profitably and efficiently.
+
+**Input:** market price benchmarks from [Activity 2.1 — Market & Demand](market-demand.md#evidence-collected); comparable digital listing prices, product briefs, observed file requirements and reuse opportunities from [Activity 2.2 — Competitors](competitors.md#evidence-collected); UK fee baseline and our own production tests.
+
+**Output:** candidate-specific prices, contribution estimates, production measurements and variant effort.
+
+### Evidence collected
+
+| Criterion | Evidence collected in Activity 2.3 |
+|---|---|
+| [C3 — Economics](define-opportunities.md#evaluation-criteria) | Our proposed GBP price, applicable fees and costs, contribution per order and contribution per creation hour under stated sales assumptions. |
+| C4 — Production feasibility | Our measured creation time, estimated or measured support time, editable/printable delivery tests and checks for language, content and file quality. |
+| C5 — Repeatability | Our reusable illustrations, content and layouts, related product ideas and measured effort to create a variant. |
+
+Reuse broad market benchmarks from Activity 2.1 and specific comparable prices from Activity 2.2. Do not repeat the price survey; request a targeted recheck only if comparability, currency, date or coverage is inadequate. Competitor formats inform our tests but do not establish our own feasibility or production time. Pass the resulting evidence to Steps 3–4 for evaluation, without assigning separate scores here.
+
+### Operating procedure
 
 Market price benchmarks originate in the [RankHero screening](market-demand.md#cross-category-screening) and [competitor research](competitors.md). The UK Etsy fee rules come from the [economics baseline](../../knowledge/economics-baseline.md). These inputs allow an initial price comparison. Candidate-specific economics require the following sequence. The sections below present the recorded price benchmarks, model assumptions, production measurements and contribution worksheet in that order:
 
-1. Select comparable digital listings with similar contents and delivery format. Record price, currency, date and discount; use the historical keyword median as context.
+1. Select relevant comparable digital listings from Activity 2.2's existing evidence register. Reuse recorded price, currency, date, discount, contents and format; use Activity 2.1's market benchmark as context. Request a targeted recheck for any missing or stale comparable data.
 2. Propose a GBP selling price for the candidate. Convert foreign benchmarks using a documented exchange rate and date.
 3. Time an actual creation test from sketch/content to checked export, including editing, packaging and instructions. Record any assets that can be reused, expected support time and incremental variant effort.
 4. Estimate contribution per order: selling revenue excluding buyer-collected tax less listing/renewal allocation, transaction, payment, regulatory and any other applicable variable costs, including fee VAT and advertising where applicable. Follow the fee baseline and record assumptions.
