@@ -10,6 +10,8 @@
 
 ## Current commercial shortlist
 
+**Table 1. Reference products and commercial signals**
+
 | Product | Shop | Item rating | Reviews | Commercial signal |
 |---|---|---:|---:|---|
 | [Letter to Santa](https://www.etsy.com/listing/1805680668) | MNLPrintsShop | 5.0 | 125 | Bestseller; Christmas product |
@@ -27,6 +29,8 @@ These are reference products, not our product candidates. See [source snapshots,
 **Output:** commercially strong reference products, listing-level evidence, buyer findings and original product briefs.
 
 ### Evidence collected
+
+**Table 2. Evidence collected by evaluation criterion**
 
 | Criterion | Evidence collected in Activity 2.2 |
 |---|---|
@@ -49,11 +53,15 @@ flowchart TD
  F --> G["Pass briefs to Activity 2.3 and Steps 3–4"]
 ```
 
+*Figure 1. Competitor research procedure.*
+
 ### Search for leading digital products
 
 Use the search terms and market evidence from Activity 2.1. For each segment, use at least three relevant search phrases where available. Inspect up to 20 organic results per phrase; record date, market, filter, query, sort, number inspected and listing URLs. Confirm digital delivery; remove duplicates and unrelated items. Explore successful sellers' other relevant listings. Target three distinct shops and three strong products per shop per category where evidence supports it; do not fill quotas with weak products. Record weaker references separately. Repeat or expand when coverage is inadequate.
 
 ### Select by commercial performance and quality
+
+**Table 3. Reference product selection factors**
 
 | Factor | Evidence |
 |---|---|
@@ -67,6 +75,8 @@ Compare within the same segment. Shop sales are context only, never item sales. 
 Aim for all accessible reviews for each selected item. If 100 or fewer are published, aim for all. If more than 100, aim for at least 100 systematically selected reviews across the full available period, plus all accessible 1–3-star reviews; keep the targeted low-rating supplement separate from the main sample. Prefer full coverage when practical. Use chronological ordering, collect across periods (including the latest 90 days), and include all rating levels; where full rating distribution and ordered pages are available, select proportionally by rating/time or use a systematic interval after recording the population. Record sampling method, total published, unique collected, dates, rating mix and inaccessible pages. These are practical targets, not a guarantee of statistical representativeness.
 
 Where Etsy only exposes suggested reviews, treat that subset as exploratory. Partners may copy item reviews through the ordinary Etsy interface and provide them privately for analysis. Do not bypass access restrictions; anonymise and paraphrase feedback in the shared repository. Keep shop reviews and Etsy AI summaries separate. Use one unique ID per item review.
+
+**Table 4. Item review record**
 
 | Review ID | Listing ID | Date | Stars | Feedback / paraphrase | Theme | Source |
 |---|---|---|---:|---|---|---|
@@ -96,6 +106,8 @@ The following sections preserve earlier exploratory findings. The original query
 
 ### Invitations / Celebrations
 
+**Table 5. Invitation reference products**
+
 | Candidate | Product / model | Why it matters |
 |---|---|---|
 | [InvitationDesignStd](https://www.etsy.com/shop/InvitationDesignStd) [[38]](../../knowledge/references.md#ref-38) | [Luxury Burgundy Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) [[39]](../../knowledge/references.md#ref-39) | Coordinated suite; inspect Canva structure and value from matching pieces |
@@ -110,6 +122,8 @@ The following sections preserve earlier exploratory findings. The original query
 
 ### Café / Gastronomy / Bakery
 
+**Table 6. Café and bakery reference products**
+
 | Candidate | Product / model | Why it matters |
 |---|---|---|
 | [BizTemplateZone](https://www.etsy.com/shop/BizTemplateZone) [[45]](../../knowledge/references.md#ref-45) | [Coffee Menu / Cafe Price List](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) [[46]](../../knowledge/references.md#ref-46) | Menu → price list → loyalty/social → business-kit path |
@@ -121,6 +135,8 @@ The following sections preserve earlier exploratory findings. The original query
 **Comparison focus:** focused menu, multi-layout template, coordinated business kit.
 
 ### Bilingual Children / Family Learning
+
+**Table 7. Bilingual learning reference products**
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -135,6 +151,8 @@ The following sections preserve earlier exploratory findings. The original query
 
 ### Catholic / Faith-based
 
+**Table 8. Catholic and faith-based reference products**
+
 | Candidate | Product / model | Why it matters |
 |---|---|---|
 | [AveliaCreative](https://www.etsy.com/it/shop/AveliaCreative) [[59]](../../knowledge/references.md#ref-59) | [How to Pray the Rosary](https://www.etsy.com/listing/1415956417/how-to-pray-the-rosary-instant-download) [[60]](../../knowledge/references.md#ref-60) | Compact practical resource |
@@ -148,6 +166,8 @@ The following sections preserve earlier exploratory findings. The original query
 
 ### Colouring / Creative
 
+**Table 9. Colouring reference products**
+
 | Candidate | Product / model | Why it matters |
 |---|---|---|
 | [KomfiKatColoring](https://www.etsy.com/shop/KomfiKatColoring) [[67]](../../knowledge/references.md#ref-67) | [Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue |
@@ -160,6 +180,8 @@ The following sections preserve earlier exploratory findings. The original query
 **Comparison focus:** frequent releases and bundles, compact original-art catalogue, recognisable product family.
 
 ### Printable & Personalised Stickers
+
+**Table 10. Printable and personalised sticker reference products**
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -175,6 +197,8 @@ Sub-niches still worth testing: **personalised/name · kawaii/cute · bookish/Ki
 
 ### Seasonal references
 
+**Table 11. Seasonal reference products**
+
 | Product / market | Why it matters |
 |---|---|
 | [PipiPrintables — New Year's invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation |
@@ -185,6 +209,8 @@ Sub-niches still worth testing: **personalised/name · kawaii/cute · bookish/Ki
 ## Research-purchase shortlist
 
 Historical purchase candidates from the exploratory findings. These are not ranked by verified commercial performance. Reassess them alongside newly discovered products using the two selection factors above, then choose purchases after analysing item reviews.
+
+**Table 12. Research purchase candidates**
 
 | Status | Product | Model | Why consider it |
 |---|---|---|---|
@@ -204,6 +230,8 @@ Historical purchase candidates from the exploratory findings. These are not rank
 Product-level commercial evidence and systematic review coverage are incomplete. Repeat the search, compare leading products, collect positive, mixed and negative reviews, and record review coverage before finalising the purchase shortlist. Record current prices at purchase. 
 
 ## Purchase and inspection record
+
+**Table 13. Product inspection record**
 
 | Product | Date / price paid (C3) | Files and editing workflow (C4) | Buyer experience and differentiation (C2) | Creation and reuse implications (C4–C5) |
 |---|---|---|---|---|
