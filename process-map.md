@@ -1,59 +1,31 @@
-# Process Map
+# Process Map — Inputs, Activities and Outputs
 
-[Home](README.md) · [Define opportunities](discovery/iteration-01/define-opportunities.md) · [Demand](discovery/iteration-01/market-demand.md) · [Competitors](discovery/iteration-01/competitors.md) · [Comparison](discovery/iteration-01/product-comparison.md) · [Pilot decision](discovery/iteration-01/pilot-decision.md)
+[Home and decision diagram](README.md) · [Strategic decisions](decisions/strategic-decision-log.md)
 
----
+## Executive summary
 
-## End-to-end decision process
+Each stage produces information for a specific business decision. This map defines the work, its sources and the conditions for progressing. The README shows the decision flow and the current iteration status.
 
-```mermaid
-flowchart TD
-    A[1. DEFINE OPPORTUNITIES<br/>Define opportunities and decision question] --> B[2. RESEARCH MARKET<br/>Demand + competitors + economics]
-    B --> C[3. ASSESS OPPORTUNITIES<br/>Assess the evidence]
-    C --> D[4. COMPARE CANDIDATES<br/>Compare candidate product models]
-    D --> E[5. SELECT PILOT<br/>Select pilot]
-    E --> F[6. BUILD & LAUNCH<br/>Build and launch]
-    F --> G[7. MEASURE RESULTS<br/>Collect market and production evidence]
-    G --> H[8. REVIEW LEARNING<br/>Interpret results]
-    H --> I{9. DECIDE NEXT MOVE}
-    I -->|More evidence needed| J[NEXT ITERATION]
-    J --> A
-    I -->|Evidence supports expansion| K[OPERATE / EXPAND]
-    I -->|Direction changes| L[PIVOT]
-    I -->|Evidence is weak| M[STOP]
-```
+| Stage / working document | Inputs | Activity | Output / completion criterion |
+|---|---|---|---|
+| 1. [Define Opportunities](discovery/iteration-01/define-opportunities.md) | Partners' ideas, experience, preliminary observations, strategic decisions, previous iteration results | Group related ideas by buyer need; define the business choice and scope | Traceable opportunity set, decision question and evaluation criteria |
+| 2a. [Market & demand](discovery/iteration-01/market-demand.md) | Opportunity set and buyer use cases | Select seed searches; discover related terms; compare search volume, supply, price and seasonality; validate shortlisted terms in Etsy | Search register with sources, metrics, rationale and evidence gaps |
+| 2b. [Competitors](discovery/iteration-01/competitors.md) | Search terms, relevant Etsy results and opportunity set | Inspect representative shops, listings, formats, prices and reviews; select products for hands-on inspection | Candidate shops and products, buyer evidence and purchase shortlist |
+| 2c. [Product economics](discovery/iteration-01/product-economics.md) | Listings, market prices, UK fee baseline and production tests | Estimate contribution, production time, reuse and support costs | Comparable economics for leading product models |
+| 3. [Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) | Demand, competitor and economics findings | Identify promising buyer needs, risks and remaining material questions | Refined directions with supporting evidence |
+| 4. [Compare Candidates](discovery/iteration-01/product-comparison.md) | Assessment and research results | Compare specific product concepts by demand, competition, price, feasibility and differentiation | Candidate comparison and judgement about evidence sufficiency |
+| 5. [Select Pilot](discovery/iteration-01/pilot-decision.md) | Candidate comparison | Agree a product, audience, price hypothesis and success measures | Recorded pilot decision with rationale |
+| 6. [Build and Launch](discovery/iteration-01/pilot-plan.md) | Pilot decision, platform and risk baselines | Create, test, package and publish the digital product | Live listing and measurement plan |
+| 7. [Measure Results](discovery/iteration-01/measurement.md) | Live pilot and production records | Capture visibility, buyer response, sales, fees and effort | Observed results over agreed period |
+| 8. [Evaluate Pilot](discovery/iteration-01/learning-review.md) | Pilot hypotheses and measured results | Compare expectations with observations and explain material differences | Findings on demand, economics, production and buyer needs |
+| 9. [Decide Business Direction](discovery/iteration-01/iteration-outcome.md) | Evaluation and strategic objectives | Agree whether to expand, iterate, pivot or stop | Recorded decision, rationale and next action |
 
-## What each step produces
+## Decision points
 
-| Step | Output | File |
-|---|---|---|
-| **1. Define Opportunities** | Decision question + opportunity set | [Define opportunities](discovery/iteration-01/define-opportunities.md) |
-| **2. Research Market — Demand** | Search terms, demand, competition, seasonality | [Market & demand](discovery/iteration-01/market-demand.md) |
-| **2. Research Market — Competitors** | Candidate shops/products + buyer evidence | [Competitors](discovery/iteration-01/competitors.md) |
-| **2. Research Market — Economics** | Price and production-economics evidence | [Product economics](discovery/iteration-01/product-economics.md) |
-| **3. Assess Opportunities** | Executive assessment of the six opportunities | [Opportunity assessment](discovery/iteration-01/opportunity-assessment.md) |
-| **4. Compare Candidates** | Side-by-side candidate product models | [Product comparison](discovery/iteration-01/product-comparison.md) |
-| **5. Select Pilot** | Selected pilot product family | [Pilot decision](discovery/iteration-01/pilot-decision.md) |
-| **6. Build & Launch** | Build and launch plan | [Pilot plan](discovery/iteration-01/pilot-plan.md) |
-| **7. Measure Results** | Buyer, commercial and production results | [Measurement](discovery/iteration-01/measurement.md) |
-| **8. Review Learning** | Conclusions from the pilot | [Learning review](discovery/iteration-01/learning-review.md) |
-| **9. Decide Next Move** | Expand / iterate / pivot / stop | [Iteration outcome](discovery/iteration-01/iteration-outcome.md) |
+**Before selecting the pilot:** identify the product choice that the evidence supports and the uncertainties that could materially change it. Return to the relevant research activity when further evidence is needed.
 
-## Current position
+**After the pilot:** expansion follows sufficient evidence of buyer value and workable economics; another iteration investigates a specific unresolved hypothesis; a pivot changes the product direction; stopping closes the opportunity. An iteration or pivot starts with a revised opportunity definition and carries forward applicable findings.
 
-We are working across **Steps 2–4**.
+## Documentation standard
 
-Current inputs being completed:
-
-1. Etsy Marketplace Insights for the **18 selected searches**;
-2. direct inspection of **2–3 representative competitor products**;
-3. creation-time evidence using the sketch / AI / Canva workflow;
-4. side-by-side comparison of demand, competition, price, differentiation and production effort.
-
-These inputs feed **Step 5 — Pilot decision**.
-
-## Iteration loop
-
-When the outcome is **More evidence needed**, the next iteration starts with a new decision question in a new Define Opportunities file. Existing market, competitor and operational evidence stays available as shared knowledge.
-
-When the outcome is **Operate / Expand**, the selected product family moves into normal operation and future research focuses on expansion decisions.
+Each working file starts with a concise executive summary, then records the inputs, method, findings and next action relevant to its stage. External evidence links to the [source registry](knowledge/references.md); partner proposals and agreed decisions identify their origin; assumptions and pending measurements are labelled directly.
