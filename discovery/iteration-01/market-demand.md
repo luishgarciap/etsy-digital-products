@@ -53,7 +53,7 @@ The seasonal calendar provides additional product types and search phrases for t
 
 ## 2. Compare market indicators
 
-Look up the search terms from Step 1 in a keyword research tool. RankHero's public keyword pages report estimated monthly search volume, competing Etsy listings, search trends and price benchmarks. Use the figures to compare broad and specific searches and identify terms worth measuring directly in Etsy.
+Look up the terms in the [search register](#search-discovery-by-opportunity) in a keyword research tool. RankHero's public keyword pages report estimated monthly search volume, competing Etsy listings, search trends and price benchmarks. Use the figures to compare broad and specific searches and identify terms worth measuring directly in Etsy.
 
 ### Cross-category screening
 
@@ -82,7 +82,7 @@ The comparison also identifies questions for direct Etsy research: for example, 
 
 ## 3. Select searches for Etsy
 
-Use the product types and search terms from Step 1 and the market indicators from Step 2. Select phrases that express a relevant digital-product need, cover distinct buyer uses and help assess demand, competition or seasonal timing. Include promising specific phrases even when third-party estimates are unavailable.
+Use the product types and search terms from the [search register](#search-discovery-by-opportunity) and the [market indicators](#cross-category-screening). Select phrases that express a relevant digital-product need, cover distinct buyer uses and help assess demand, competition or seasonal timing. Include promising specific phrases even when third-party estimates are unavailable.
 
 ### Candidate searches for validation
 
@@ -101,7 +101,7 @@ The following pairs connect observed market indicators or product evidence to mo
 
 Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the agreed search terms and record the searches and listings reported for the previous 30 days, together with trends and related searches. Etsy provides 15 free keyword searches per week; save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
-For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Use related searches to extend Step 1 where useful.
+For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related searches to the search register.
 
 ### Etsy validation results
 
@@ -117,6 +117,8 @@ Compare the validated search counts, competing listings, digital relevance and t
 
 ### Market segments
 
+Complete after Etsy validation.
+
 | Opportunity | Segment / buyer need | Validated search terms | Market evidence | Research decision |
 |---|---|---|---|---|
 | | | | | |
@@ -125,8 +127,8 @@ Compare the validated search counts, competing listings, digital relevance and t
 
 | Criterion | Evidence in this activity |
 |---|---|
-| [C1 — Buyer demand](define-opportunities.md#evaluation-criteria) | Buyer needs and search terms (Steps 1 and 3); search volumes and trends (Steps 2 and 4). |
-| C2 — Competition and differentiation | Competing listing counts (Steps 2 and 4); relevance of digital search results (Step 4). |
-| C3 — Economics | Broad market price benchmarks (Step 2), passed to [Activity 2.3 — Product Economics](product-economics.md). |
+| [C1 — Buyer demand](define-opportunities.md#evaluation-criteria) | Buyer needs and search terms (sections 1 and 3); search volumes and trends (sections 2 and 4). |
+| C2 — Competition and differentiation | Competing listing counts (sections 2 and 4); relevance of digital search results (section 4). |
+| C3 — Economics | Broad market price benchmarks (section 2), passed to [Activity 2.3 — Product Economics](product-economics.md). |
 
 [Next: Activity 2.2 — Competitors](competitors.md) · [References](../../knowledge/references.md)
