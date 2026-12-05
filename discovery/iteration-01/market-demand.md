@@ -184,11 +184,18 @@ RankHero data for the 42 search terms from Tables 1–7 (5 December 2026). A das
 
 ## 3. Select searches for Etsy
 
-Review the product types and search terms in [Tables 1–7](#search-discovery-by-opportunity) and the RankHero results in [Table 8](#cross-category-screening). Select the search terms to enter in Etsy Marketplace Insights.
+The standard Etsy seller account allows 15 free Marketplace Insights searches per week. Check the remaining searches at the top of Marketplace Insights before selecting a batch. [Etsy Marketplace Insights guidance](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
-Reuse the existing search terms. If a search is too broad, add a more specific term describing the digital product. For example, compare `coffee menu` with `editable coffee menu` (both in Table 8). Keep relevant terms with partial or missing RankHero data so that their demand can be measured directly in Etsy.
+Review the 42 search terms and their RankHero indicators in [Table 8](#cross-category-screening). Select the most commercially relevant terms within the available weekly allowance, considering:
 
-**Table 9. Search terms for Etsy Marketplace Insights**
+- **Buyer demand and competition:** use the estimated search volume and competing listing counts together.
+- **Digital-product relevance:** favour terms that describe the intended digital product, such as `editable coffee menu` rather than a general menu search.
+- **Seasonality:** consider when buyers need the product and whether there is enough time to launch it.
+- **Missing information:** include relevant terms with partial or missing RankHero data when Etsy can resolve an important question about buyer demand.
+
+Reuse the existing search terms and refine them where necessary. Review all six opportunities when selecting each batch.
+
+**Table 9. Available search terms for Etsy Marketplace Insights**
 
 | Opportunity | Search terms | Number of terms |
 |---|---|---:|
@@ -200,13 +207,25 @@ Reuse the existing search terms. If a search is too broad, add a more specific t
 | Printable & Personalised Stickers | `custom name stickers`; `editable school labels`; `printable name labels`; `etiquetas escolares canva`; `printable stickers`; `printable kawaii stickers`; `printable bookish stickers`; `printable christmas stickers`; `printable christmas gift tags` | 9 |
 | **Total** | | **42** |
 
+### Weekly search selection
+
+**Current allowance:** 15 searches remaining, as shown in our Etsy Shop Manager on 5 December 2026.
+
+Select up to 15 terms from Table 9 for the first batch. Record the exact search term and the reason for selecting it. Carry the remaining terms forward for subsequent batches.
+
+**Table 10. Selected Etsy searches for the first batch**
+
+| Search term | Opportunity | Reason for selection |
+|---|---|---|
+| | | |
+
 ### Result
 
-Table 9 contains all 42 existing search terms across the six opportunities for direct Etsy research in section 4. Review the list and agree the order in which to run the searches.
+Table 9 contains 42 available search terms across the six opportunities. The first batch of up to 15 terms will be recorded in Table 10 and used in section 4.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
-Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the search terms from [Table 9](#3-select-searches-for-etsy) in the agreed order and record the searches and listings reported for the previous 30 days, together with trends and related searches. Etsy provides 15 free keyword searches per week; save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
+Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the selected search terms from [Table 10](#weekly-search-selection) and record the searches and listings reported for the previous 30 days, together with trends and related searches. Save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
 For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related search terms to Tables 1–7 and include them in Table 9 for further measurement.
 
@@ -214,7 +233,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 
 Pending agreed search batch and seller-account data.
 
-**Table 10. Etsy Marketplace Insights results**
+**Table 11. Etsy Marketplace Insights results**
 
 | Exact search | Observation date | Searches (30 days) | Listings (30 days) | Trend | Relevant digital results / inspected | Evidence |
 |---|---|---:|---:|---|---|---|
@@ -222,7 +241,7 @@ Pending agreed search batch and seller-account data.
 
 ### Result
 
-Etsy search and listing counts, trends and digital relevance: pending seller-account measurements in Table 10.
+Etsy search and listing counts, trends and digital relevance: pending seller-account measurements in Table 11.
 
 ## 5. Identify market segments for competitor research
 
@@ -232,7 +251,7 @@ Compare the validated search counts, competing listings, digital relevance and t
 
 Complete after Etsy validation.
 
-**Table 11. Market segments for competitor research**
+**Table 12. Market segments for competitor research**
 
 | Opportunity | Segment / buyer need | Validated search terms | Market evidence | Research decision |
 |---|---|---|---|---|
@@ -240,11 +259,11 @@ Complete after Etsy validation.
 
 ### Result
 
-Market segments and their search terms for Activity 2.2: pending the results in Table 10.
+Market segments and their search terms for Activity 2.2: pending the results in Table 11.
 
 ## Evidence collected
 
-**Table 12. Evidence collected by evaluation criterion**
+**Table 13. Evidence collected by evaluation criterion**
 
 | Criterion | Evidence in this activity |
 |---|---|
