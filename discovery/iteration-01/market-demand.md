@@ -36,7 +36,7 @@ RankHero is used for screening. Etsy Marketplace Insights is the next validation
 | Stickers | `custom name stickers` | ~3.6k | ~88.2k | ~$4.50 | Personalisation/use-case niche [[92]](../../knowledge/references.md#ref-92) |
 | Faith × Stickers | `bible journaling stickers` | ~390 | ~17.3k | ~$4.00 | Small but specific long-tail [[95]](../../knowledge/references.md#ref-95) |
 
-**Important:** monthly searches and competing listings are different measures. Use them to compare searches, not as a literal buyer/listing ratio.
+**Interpretation:** monthly searches and competing listings are separate screening measures. Compare search terms using both indicators.
 
 ## Etsy Marketplace Insights — 18 searches
 
@@ -87,6 +87,6 @@ Historical December peaks were much higher for these seasonal terms, so timing m
 - Nativity colour-and-stick / activity scene.
 - January personalised name / school labels.
 
-These are candidates to compare, not selections.
+These candidates feed the comparison stage.
 
 [Next: Competitors →](competitors.md)
