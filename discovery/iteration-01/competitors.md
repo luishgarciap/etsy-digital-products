@@ -19,13 +19,13 @@ We keep only competitors that represent a useful product model.
 | Priority | Product | Model | Why buy it |
 |---|---|---|---|
 | **High** | [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98) | Editable Canva labels | Direct match to personalised stickers; inspect delivery, editability and print layout |
-| **High** | [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Small themed printable sticker set | Tests a focused sticker product without mass-volume production |
+| **High** | [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Small themed printable sticker set | Tests a focused sticker product built around a compact original-art set |
 | **High** | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue | Best current reference for the original-art model |
 | **High** | [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) [[46]](../../knowledge/references.md#ref-46) | Practical Canva business template | Inspect a simple product that can expand into a business-product family |
 | **High** | [InvitationDesignStd — Luxury Burgundy Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) [[39]](../../knowledge/references.md#ref-39) | Coordinated editable event suite | Shows how one visual theme becomes several higher-value pieces |
 | **Seasonal** | [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation | Direct example of simple illustration becoming an editable product |
 
-**Current purchase decision:** buy **2–3 products representing different models**, not several variants of the same model.
+**Current purchase decision:** buy **2–3 products representing different product models**.
 
 ## Invitations / Celebrations
 
@@ -76,7 +76,7 @@ We keep only competitors that represent a useful product model.
 | [CocoWyoColoring](https://www.etsy.com/ie/shop/CocoWyoColoring) [[70]](../../knowledge/references.md#ref-70) | [Girl Moments](https://www.etsy.com/listing/1831007226/girl-moments-cute-cozy-daily-activities) [[71]](../../knowledge/references.md#ref-71) | Recognisable visual identity/product family |
 | [QuirkyFindsPH](https://www.etsy.com/ca/shop/QuirkyFindsPH) [[65]](../../knowledge/references.md#ref-65) | [Cozy Room Coloring Book](https://www.etsy.com/listing/4610535810/cozy-room-coloring-book-nook-coloring) [[66]](../../knowledge/references.md#ref-66) | Larger catalogue/bundle model |
 
-**Decision question:** can a small original-art catalogue compete without high-volume production?
+**Decision question:** can a small original-art catalogue generate enough buyer value and repeat-purchase potential?
 
 ## Printable & Personalised Stickers
 
@@ -88,7 +88,7 @@ We keep only competitors that represent a useful product model.
 
 Sub-niches still worth testing: **personalised/name · kawaii/cute · bookish/Kindle · faith · colouring/activity · celebration**.
 
-**Decision question:** which sub-niche gives enough demand without forcing a mass-volume model?
+**Decision question:** which sub-niche gives the best combination of demand, differentiation and manageable production effort?
 
 ## Seasonal references
 
