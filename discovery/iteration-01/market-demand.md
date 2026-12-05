@@ -212,23 +212,27 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
-Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the selected search terms from [Table 9](#weekly-search-selection) and record the searches and listings reported for the previous 30 days, together with trends and related searches. Save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
+Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the selected search terms from [Table 9](#weekly-search-selection). Record 30-day searches, search results, reported search growth, conversion rating, median purchase price range and relevant related searches. Save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
 For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related search terms to Tables 1–7 for subsequent research.
 
 ### Etsy validation results
 
-Awaiting Etsy search results.
-
 **Table 10. Etsy Marketplace Insights results**
 
-| Exact search | Observation date | Searches (30 days) | Listings (30 days) | Trend | Relevant digital results / inspected | Evidence |
-|---|---|---:|---:|---|---|---|
-| | | | | | | |
+| Exact search | Observation date | Searches (30 days) | Search results | Search growth | Conversion rate | Median purchase price range | Digital relevance |
+|---|---|---:|---:|---:|---|---|---|
+| `matcha menu` | 5 Dec 2026 | 53 | 5.7k | +116.7% | Low | Not enough data | Not yet inspected |
+
+### Findings
+
+**Matcha menu:** Etsy reports 53 searches and approximately 5,700 results, compared with RankHero's recorded estimates of 4,400 searches and 191 listings (Table 8). The sources may measure different search populations. Etsy shows low conversion and limited demand despite positive growth. The visible related terms largely concern matcha accessories and physical products. Compare with `editable coffee menu` before assessing the café menu opportunity.
+
+Source: partners' Etsy Marketplace Insights result copied on 5 December 2026; daily search history 5 November–4 December 2026, peak 9 searches on 14 November. Related terms displayed include matcha bowl, matcha bowl set, matcha kit, matcha gifts and matcha tea set.
 
 ### Result
 
-Etsy search and listing counts, trends and digital relevance: pending seller-account measurements in Table 10.
+1 of 15 selected searches measured.
 
 ## 5. Identify market segments for competitor research
 
