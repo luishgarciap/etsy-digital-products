@@ -10,7 +10,7 @@ Each step produces information for a specific business decision. This map define
 |---|---|---|---|
 | Step 1 — [Define Opportunities](discovery/iteration-01/define-opportunities.md) | Partners' ideas, experience, preliminary observations, strategic decisions, previous iteration results | Group related ideas by buyer need; define or refine the business question and scope | Traceable opportunity set, decision question and evaluation criteria |
 | Step 2 — Activity 2.1: [Market & Demand](discovery/iteration-01/market-demand.md) | Opportunity set and buyer use cases | Select seed searches; discover related terms; compare search volume, supply, price and seasonality; validate shortlisted terms in Etsy | Search register with sources, metrics, rationale and evidence gaps |
-| Step 2 — Activity 2.2: [Competitors](discovery/iteration-01/competitors.md) | Search terms, relevant Etsy results and opportunity set | Inspect representative shops, listings, formats, prices and reviews; select products for hands-on inspection | Candidate shops and products, buyer evidence and purchase shortlist |
+| Step 2 — Activity 2.2: [Competitors](discovery/iteration-01/competitors.md) | Search terms, relevant Etsy results and opportunity set | Select leading digital products by commercial performance and quality; collect and analyse positive, mixed and negative item reviews; propose improvements; select purchases | Leading reference products, review evidence, differentiation proposals and purchase shortlist |
 | Step 2 — Activity 2.3: [Product Economics](discovery/iteration-01/product-economics.md) | Listings, market prices, UK fee baseline and production tests | Estimate contribution, production time, reuse and support costs | Comparable economics for leading product models |
 | Step 3 — [Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) | Demand, competitor and economics findings | Identify promising buyer needs, risks and remaining material questions | Refined directions with supporting evidence |
 | Step 4 — [Compare Candidates](discovery/iteration-01/product-comparison.md) | Assessment and research results | Compare specific product concepts by demand, competition, price, feasibility and differentiation | Candidate comparison and judgement about evidence sufficiency |
@@ -27,7 +27,7 @@ The five criteria (C1–C5) are defined in [Step 1](discovery/iteration-01/defin
 | Research activity | Main evidence | Additional evidence |
 |---|---|---|
 | 2.1 — Market & Demand | C1: buyer demand | C2: listing counts; C3: price benchmarks |
-| 2.2 — Competitors | C2: competition and differentiation | C3: prices; C4: product formats; C5: related products |
+| 2.2 — Competitors | C2: competition, buyer feedback and differentiation | C3: prices; C4: product formats; C5: related products |
 | 2.3 — Product Economics | C3: economics; C4: feasibility; C5: repeatability | — |
 
 Step 3 uses the evidence to retain, narrow or close broad opportunities. Step 4 applies the [product scoring method](discovery/iteration-01/define-opportunities.md#how-we-score-products). Step 5 records the pilot choice and reasons. Missing evidence is not a low score.
