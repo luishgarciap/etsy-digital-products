@@ -4,6 +4,8 @@
 
 ---
 
+**Source registry only.** This file is not part of the executive reading path. Historical sources are retained for traceability even when a later strategic decision supersedes the operating assumption they originally supported.
+
 Sources are numbered in IEEE style. Official first-party sources are preferred for platform rules and corporate figures; third-party keyword tools are used only for market screening.
 
 <a id="ref-1"></a>
