@@ -1,6 +1,6 @@
 # Iteration 01 — Competitors
 
-**Step 3: COMPETITORS — in progress**
+**Step 2: RESEARCH MARKET — Competitors — in progress**
 
 [Home](../../README.md) · [Demand](market-demand.md) · [Economics](product-economics.md) · [Comparison](product-comparison.md) · [References](../../knowledge/references.md)
 
