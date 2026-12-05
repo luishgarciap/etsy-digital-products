@@ -256,7 +256,7 @@ Reference listings to investigate in [Activity 2.2 — Competitors](competitors.
 
 ## 5. Identify market segments for competitor research
 
-Compare the validated search counts, competing listings, digital relevance and trends. Group related searches by buyer need and product type. Consider the launch window for seasonal products. Select segments for [Activity 2.2 — Competitors](competitors.md) with their exact search phrases and supporting evidence.
+Compare Etsy searches, competing listings, conversion ratings, digital relevance and trends in Table 10. Group related search terms by product type and buyer need. Select the product types worth investigating in [Activity 2.2 — Competitors](competitors.md), with the search terms, market evidence and any competitor listings discovered during the searches.
 
 ### Market segments
 
@@ -264,13 +264,13 @@ Complete after Etsy validation.
 
 **Table 11. Market segments for competitor research**
 
-| Opportunity | Segment / buyer need | Validated search terms | Market evidence | Research decision |
-|---|---|---|---|---|
-| | | | | |
+| Opportunity | Product type / buyer need | Search terms | Market evidence | Reference listings to investigate | Research decision |
+|---|---|---|---|---|---|
+| | | | | | |
 
 ### Result
 
-Market segments and their search terms for Activity 2.2: pending the results in Table 10.
+Table 11 will identify the product types, search terms, market evidence and reference listings to investigate in Activity 2.2 after completing the market comparison.
 
 ## Evidence collected
 
