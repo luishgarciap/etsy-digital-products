@@ -44,6 +44,16 @@ These concepts originate in the [seasonal search indicators and product ideas](m
 | Nativity colour-and-stick activity | Related Nativity offers [[105]](../../knowledge/references.md#ref-105); exact-term demand pending | Proposed faith/colouring/sticker crossover; compare relevant digital offers | Comparable price and contribution pending | Check religious accuracy, artwork and print/cut instructions | Reuse illustrations for faith activity sheets | December timing; further evidence |
 | January school/name labels | Name-sticker screening [[92]](../../knowledge/references.md#ref-92); January timing is a hypothesis | Editable Canva examples [[98]](../../knowledge/references.md#ref-98); original theme and sizes | $4.50 broad historical median; digital price pending | Time editing and print checks | Reuse artwork across sizes and themes | Prepare for January if validated |
 
+## Product scorecard — pending evidence
+
+Apply the [scoring method in Step 1](define-opportunities.md#how-we-score-products) after agreeing the targets and weights. The table below is a template, not a ranking. Add one row per candidate selected for detailed assessment, including seasonal products where relevant.
+
+| Product | C1 | C2 | C3 | C4 | C5 | Total / 25 | Evidence and reason |
+|---|---|---|---|---|---|---|---|
+| Candidate to assess | NE | NE | NE | NE | NE | — | Pending |
+
+NE = not enough evidence. Do not calculate totals until all five scores are supported. Link the evidence and explain each score; record critical failures separately.
+
 ## Evidence sufficiency before pilot selection
 
 Review the following planned inputs and identify which gaps could materially change the choice:
