@@ -10,6 +10,8 @@ The UK shop determines the payment-processing and regulatory fees used in this m
 
 ## UK Etsy cost baseline
 
+**Table 1. UK Etsy cost baseline**
+
 | Cost | Current rule |
 |---|---|
 | Shop set-up | Already incurred when the UK shop was opened; Etsy states the fee varies by location [[17]](references.md#ref-17) |
@@ -25,6 +27,8 @@ Seller fees may also be subject to VAT where applicable.
 ## Simple £5 digital-product illustration
 
 Ignoring the US$0.20 listing fee conversion, VAT on seller fees, tax, software, ads and labour:
+
+**Table 2. Contribution illustration for a £5 digital product**
 
 | Item | Amount |
 |---|---:|
