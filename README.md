@@ -17,17 +17,18 @@ flowchart TD
     G --> H["8. Evaluate Pilot"]
     H --> I{"9. Decide Business Direction"}
     I -->|Expand| K["Operate and Expand"]
-    I -->|Test another hypothesis| A
-    I -->|Change direction| L["Pivot"]
+    I -->|Iterate| J["Refine current opportunity"]
+    J --> A
+    I -->|Pivot| L["Close current opportunity<br/>Explore other opportunities"]
     L --> A
-    I -->|Stop| M["Close this opportunity"]
+    I -->|Stop| M["End Etsy business project"]
 ```
 
 ### How the process works
 
 The process starts with product ideas from the project partners, their interests and experience, and preliminary market observations. We organise these into opportunities and define the business decision that the investigation must support. Market research then tests the ideas through search demand, competing offers, buyer reviews and economics. Assessment identifies credible directions; comparison brings specific product candidates together using common criteria.
 
-Once the evidence supports a choice, we select a pilot, create the product and publish it on Etsy. We measure market response and production costs, evaluate the results against the pilot hypotheses, and choose whether to expand, investigate another question, change direction or stop. Each new iteration uses the relevant evidence from earlier work.
+Once the evidence supports a choice, we select a pilot, create the product and publish it on Etsy. We measure market response and production costs and evaluate the results against the pilot hypotheses. Four outcomes follow: expand the current opportunity, iterate to test another hypothesis within it, pivot by closing it and exploring other opportunities, or stop the Etsy business project. Iteration and pivot return to Step 1 and carry forward relevant evidence.
 
 The [process map](process-map.md) specifies the inputs, method, outputs and completion criteria for each stage.
 
