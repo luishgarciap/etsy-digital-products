@@ -107,61 +107,78 @@ Explore [RankHero](https://www.rankhero.com/) related keywords, Etsy search sugg
 
 ## 2. Compare market indicators
 
-Use the 42 distinct search terms in [Tables 1–6](#search-discovery-by-opportunity) and [Table 7](#seasonal-product-ideas). For each term, collect four market indicators from RankHero:
+Use the 42 distinct search terms in [Tables 1–7](#search-discovery-by-opportunity). Collect the following four indicators from [RankHero](https://www.rankhero.com/).
 
-- **Monthly search volume:** estimated average monthly searches.
-- **Competition:** number of competing Etsy listings.
-- **Search trend:** monthly search history and seasonal peaks.
-- **Median price:** the middle price reported for the market sample, in USD.
+- **Monthly search volume:** estimate interest in each search term.
+- **Competition:** compare competing listing counts and identify less crowded segments.
+- **Search trend:** identify year-round, growing, declining or seasonal demand and plan launch timing.
+- **Median price:** establish a market price benchmark for Activity 2.3.
 
-### How to research a search term
+### How to use RankHero
 
-1. Copy an exact search term from Tables 1–7.
-2. Open [Google](https://www.google.com/) and type `site:rankhero.com/keywords` followed by the term. For example, `site:rankhero.com/keywords christmas coloring pages`.
-3. Open the RankHero result whose keyword heading matches the exact term.
-4. Record **Monthly search volume** and **Competition** from Keyword overview, the peak and recent values from the search trend section, and the reported median from the pricing guidance or FAQ.
-5. Inspect Top Etsy listings to establish whether the displayed products match the intended digital product. Record the source URL, provider update date and observation date.
-6. If no exact keyword page can be found, record the missing data and carry that exact term forward for Etsy Marketplace Insights. Related keywords can be investigated as separate searches.
+Copy a search term from Tables 1–7. Open this [example Google search](https://www.google.com/search?q=site%3Arankhero.com%2Fkeywords+christmas+coloring+pages) and replace `christmas coloring pages` with the next search term, keeping `site:rankhero.com/keywords`. Open the matching RankHero page. Record monthly search volume and competition from Keyword overview, the peak and latest values from Search trend, and the median from Pricing guidance. Inspect the displayed Etsy products to check their relevance to our digital offer.
 
-### Worked example — Christmas colouring
-
-Both terms come from [Table 7](#seasonal-product-ideas).
-
-**Search 1:** `christmas coloring pages`
-
-Enter `site:rankhero.com/keywords christmas coloring pages` in Google. The [matching RankHero page](https://www.rankhero.com/keywords/christmas-coloring-pages) reports 201,000 average monthly searches, 36,966 competing listings in its dashboard (34,993 in the narrative), a $2.99 median price and a December 2025 peak of 1,500,000 searches. October 2026 shows 60,500 searches. The page displays an update date of 23 September 2026; its trend table extends to October 2026. Observed 5 December 2026. The displayed product examples include printable PDFs and colouring books.
-
-**Search 2:** `letter to santa coloring page`
-
-Enter `site:rankhero.com/keywords letter to santa coloring page` in Google. No matching public keyword page was located on 5 December 2026. A related page, [santa coloring page](https://www.rankhero.com/keywords/santa-coloring-page), was found, but its metrics belong to that different phrase. Retain the original term for direct Etsy measurement.
-
-Repeat the procedure for the remaining terms. Record the results in Table 8.
+For example, [christmas coloring pages](https://www.rankhero.com/keywords/christmas-coloring-pages) has 201,000 estimated monthly searches, 36,966 competing listings, a $2.99 median price and a December 2025 peak of 1.5 million. For `letter to santa coloring page`, the exact page could not be retrieved. Keep that search for Etsy Marketplace Insights.
 
 ### Cross-category screening
 
-Source: RankHero public pages, retrieved 5 December 2026. Search volumes are third-party estimates; the underlying search channel and digital-only scope are not established. Listing counts use the dashboard metric; where the page narrative reports a different count, both are shown. Median prices are broad listing benchmarks in USD.
-
 **Table 8. Market indicators by search term**
 
-| Opportunity | Search | Estimated monthly searches | Competing listings | Median price (USD) | Source |
-|---|---|---:|---:|---:|---|
-| Invitations | `wedding invite` | 301,000 | 409,652 / 348,756 | 8.99 | [[75]](../../knowledge/references.md#ref-75) |
-| Invitations | `new years eve invite` | 4,400 | 3,304 | — | [[102]](../../knowledge/references.md#ref-102) |
-| Café | `matcha menu` | 4,400 | 191 | 6.85 | [[25]](../../knowledge/references.md#ref-25) |
-| Café | `christmas menu` | 14,800 | 11,075 | 6.25 | [[101]](../../knowledge/references.md#ref-101) |
-| Bilingual learning | `spanish alphabet` | 135,000 | 2,534 | 4.99 | [[80]](../../knowledge/references.md#ref-80) |
-| Bilingual learning | `spanish flashcards` | 6,600 | 3,675 | 4.99 | [[28]](../../knowledge/references.md#ref-28) |
-| Catholic / Faith | `catholic prayer` | 60,500 | 152,496 / 133,645 | 6.99 | [[81]](../../knowledge/references.md#ref-81) |
-| Colouring | `cute coloring pages` | 110,000 | 81,758 | 2.99 | [[84]](../../knowledge/references.md#ref-84) |
-| Colouring | `cozy coloring book` | 40,500 | 53,394 / 47,668 | 4.72 | [[85]](../../knowledge/references.md#ref-85) |
-| Colouring | `christmas coloring pages` | 201,000 | 36,966 / 34,993 | 2.99 | [[100]](../../knowledge/references.md#ref-100) |
-| Colouring | `letter to santa coloring page` | — | — | — | Exact public RankHero page not located (5 December 2026) |
-| Stickers | `printable stickers` | 40,500 | 430,557 / 360,342 | 4.00 | [[96]](../../knowledge/references.md#ref-96) |
-| Stickers | `custom name stickers` | 3,600 | 88,154 | 4.50 | [[92]](../../knowledge/references.md#ref-92) |
+All 42 terms from Tables 1–7 are included. RankHero observations: 5 December 2026. Search volumes are estimates; use Etsy Marketplace Insights to measure Etsy demand. Use the dashboard competition value consistently; conflicting narrative counts are noted in the source column. Prices are in USD.
 
-The retrieved RankHero trend series for `new years eve invite` rises from 6,600 in November 2025 to 33,100 in December 2025, then drops to 1,900 in January 2026. This identifies a seasonal search to measure separately from year-round invitations. [[102]](../../knowledge/references.md#ref-102)
+| Opportunity | Search | Monthly searches | Competing listings | Search trend | Median price (USD) | Source / data availability |
+|---|---|---:|---:|---|---:|---|
+| Invitations / Celebrations | `wedding invite` | 301,000 | 409,652 | Peak Jan 2026: 450,000; Oct: 301,000 | 8.99 | [RankHero](https://www.rankhero.com/keywords/wedding-invite); Narrative: 348,756 listings |
+|  | `editable wedding invitation` | 720 | 358,170 | 880 in several months; Sep 2026: 320 | 6.00 | [RankHero](https://www.rankhero.com/keywords/editable-wedding-invitation); Narrative: 291,829 listings |
+|  | `birthday invitation template` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `baby shower invitation template` | — | 323,054 | — | 6.00 | [RankHero](https://www.rankhero.com/keywords/baby-shower-invitation-template); Partial data |
+|  | `christmas party invitation template` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `new years eve invite` | 2,900 | 3,304 | Dec 2025: 27,100; Jan 2026: 1,600; Oct: 880 | 7.99 | [RankHero](https://www.rankhero.com/keywords/new-years-eve-invite); Seasonal |
+| Café / Gastronomy / Bakery | `coffee menu` | 18,100 | 4,368 | Peak May 2026: 33,100; Aug: 14,800 | 7.00 | [RankHero](https://www.rankhero.com/keywords/coffee-menu) |
+|  | `matcha menu` | 4,400 | 191 | 3,600–4,400, Sep 2025–Aug 2026 | 6.85 | [RankHero](https://www.rankhero.com/keywords/matcha-menu) |
+|  | `editable coffee menu` | — | — | — | — | [RankHero](https://www.rankhero.com/keywords/editable-coffee-menu); Page found; indicators unavailable |
+|  | `bakery price list template` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `recipe cost calculator spreadsheet` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `christmas menu` | 14,800 | 11,075 | Dec 2025: 90,500; Jan 2026: 1,600; Oct: 12,100 | 6.25 | [RankHero](https://www.rankhero.com/keywords/christmas-menu); Seasonal |
+|  | `editable christmas menu` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+| Bilingual Children / Family Learning | `spanish flashcards` | 6,600 | 3,675 | Nov 2025: 6,600; Oct 2026: 8,100 | 4.99 | [RankHero](https://www.rankhero.com/keywords/spanish-flashcards) |
+|  | `printable spanish flashcards` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `portuguese english flashcards` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `spanish alphabet` | 135,000 | 2,534 | Peak Sep 2026: 301,000 | 4.99 | [RankHero](https://www.rankhero.com/keywords/spanish-alphabet); Broad learning intent |
+|  | `spanish worksheets` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `bilingual christmas activities` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+| Catholic / Faith-based | `catholic prayer` | 60,500 | 152,496 | Peak Jul 2026: 110,000; Oct: 60,500 | 6.99 | [RankHero](https://www.rankhero.com/keywords/catholic-prayer); Narrative: 133,645 listings |
+|  | `catholic prayer card` | 5,400 | 12,427 | Peak Jan–Feb 2026: 6,600; Aug: 4,400 | — | [RankHero](https://www.rankhero.com/keywords/catholic-prayer-card); Partial data |
+|  | `printable rosary guide` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `first communion activity` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `bible coloring pages` | 8,100 | 32,304 | Oct 2025: 9,900; Sep 2026: 8,100 | 2.99 | [RankHero](https://www.rankhero.com/keywords/bible-coloring-pages) |
+|  | `nativity activity printable` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `nativity coloring pages` | 1,900 | 5,204 | Dec 2025: 18,100; Jan 2026: 720; Oct: 720 | — | [RankHero](https://www.rankhero.com/keywords/nativity-coloring-pages); Partial data |
+| Colouring / Creative | `cute coloring pages` | 110,000 | 81,758 | Nov 2025: 90,500; Oct 2026: 110,000 | 2.99 | [RankHero](https://www.rankhero.com/keywords/cute-coloring-pages) |
+|  | `cozy coloring book` | 40,500 | 53,394 | 27,100–49,500, Nov 2025–Oct 2026 | 4.72 | [RankHero](https://www.rankhero.com/keywords/cozy-coloring-book); Narrative: 47,668 listings |
+|  | `printable coloring pages` | 135,000 | 512,456 | Peak Jan 2026: 165,000; Oct: 110,000 | 3.99 | [RankHero](https://www.rankhero.com/keywords/printable-coloring-pages); Narrative: 399,715 listings |
+|  | `mermaid coloring pages` | 27,100 | 4,965 | Sep 2025: 27,100; Aug 2026: 33,100 | 2.95 | [RankHero](https://www.rankhero.com/keywords/mermaid-coloring-pages) |
+|  | `mandala coloring pages` | 33,100 | 24,524 | Oct 2025: 40,500; Sep 2026: 33,100 | 3.49 | [RankHero](https://www.rankhero.com/keywords/mandala-coloring-pages); Narrative: 19,183 listings |
+|  | `christmas coloring pages` | 201,000 | 36,966 | Dec 2025: 1,500,000; Jan 2026: 33,100; Oct: 60,500 | 2.99 | [RankHero](https://www.rankhero.com/keywords/christmas-coloring-pages); Seasonal |
+|  | `letter to santa coloring page` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+| Printable & Personalised Stickers | `custom name stickers` | 3,600 | 88,154 | Peak Jun/Aug 2026: 5,400; Oct: 3,600 | 4.50 | [RankHero](https://www.rankhero.com/keywords/custom-name-stickers); Includes physical products |
+|  | `editable school labels` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable name labels` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `etiquetas escolares canva` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable stickers` | 40,500 | 430,557 | 33,100–40,500, Nov 2025–Oct 2026 | 4.00 | [RankHero](https://www.rankhero.com/keywords/printable-stickers); Narrative: 360,342 listings |
+|  | `printable kawaii stickers` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable bookish stickers` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable christmas stickers` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable christmas gift tags` | — | — | — | — | Exact page inaccessible; measure in Etsy |
 
-The comparison also identifies questions for direct Etsy research: for example, `spanish alphabet` includes educational resources and physical alphabet products, and `custom name stickers` can refer to finished physical labels. Measure more specific digital terms alongside these broad searches.
+### Findings
+
+- **Demand and competition:** `matcha menu` (4,400 searches, 191 listings) and `mermaid coloring pages` (27,100 searches, 4,965 listings) have a more favourable relationship between estimated interest and competing supply than broad terms such as `printable stickers` (40,500 searches, 430,557 listings). Investigate their digital-product demand in Etsy alongside the other opportunities.
+- **Timing:** New Year invitations, Christmas menus and Christmas/Nativity colouring show a sharp December peak followed by a decline in January. Plan any seasonal launch before its demand peak; compare with year-round products such as cosy colouring and printable stickers.
+- **Buyer intent:** `spanish alphabet` can include general educational searches, and `custom name stickers` includes physical items. Compare the more specific digital searches in Table 8 in Etsy before interpreting these volumes as digital-product demand.
+- **Prices:** the observed medians range from $2.95 for mermaid colouring pages to $8.99 for wedding invites. Use these as initial benchmarks; Activity 2.2 provides prices of individual comparable digital products.
+
+**Result:** 42 search terms investigated: 18 with all four indicators, 3 with partial data, one exact page with no usable indicators, and 20 exact pages inaccessible through public retrieval. All six opportunities remain in the search register. Use Table 8 and these findings to select searches for Etsy in the next step.
 
 <a id="select-searches-for-etsy"></a>
 
@@ -171,7 +188,7 @@ Use the product types and search terms from the [search register](#search-discov
 
 ### Candidate searches for validation
 
-The following pairs connect observed market indicators or product evidence to more specific digital searches. Review this register to agree the next search batch.
+The following pairs connect observed market indicators or product evidence to more specific digital searches. Review this register against Table 8 and agree the next search batch. Include specific terms with missing RankHero data where they address a distinct buyer need.
 
 **Table 9. Candidate searches for Etsy validation**
 
@@ -183,6 +200,10 @@ The following pairs connect observed market indicators or product evidence to mo
 | Catholic / Faith-based | `catholic prayer` | `printable rosary guide`; `nativity activity printable`; `bible coloring pages` | Compare devotional and children's activity products |
 | Colouring / Creative | `cute coloring pages`; `cozy coloring book`; `christmas coloring pages` | `printable coloring pages`; `letter to santa coloring page`; `mermaid coloring pages`; `mandala coloring pages` | Compare styles, printable formats and seasonal themes |
 | Printable & Personalised Stickers | `custom name stickers`; `printable stickers` | `editable school labels`; `etiquetas escolares canva`; `printable name labels`; `printable kawaii stickers`; `printable bookish stickers`; `printable christmas gift tags` | Separate editable labels, decorative stickers and seasonal uses |
+
+### Result
+
+The candidate searches in Table 9 are available for review. The search batch has not been agreed; use the complete 42-term register in Table 8 to finalise it.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
@@ -200,6 +221,10 @@ Pending agreed search batch and seller-account data.
 |---|---|---:|---:|---|---|---|
 | | | | | | | |
 
+### Result
+
+Etsy search and listing counts, trends and digital relevance: pending seller-account measurements in Table 10.
+
 ## 5. Identify market segments for competitor research
 
 Compare the validated search counts, competing listings, digital relevance and trends. Group related searches by buyer need and product type. Consider the launch window for seasonal products. Select segments for [Activity 2.2 — Competitors](competitors.md) with their exact search phrases and supporting evidence.
@@ -213,6 +238,10 @@ Complete after Etsy validation.
 | Opportunity | Segment / buyer need | Validated search terms | Market evidence | Research decision |
 |---|---|---|---|---|
 | | | | | |
+
+### Result
+
+Market segments and their search terms for Activity 2.2: pending the results in Table 10.
 
 ## Evidence collected
 
