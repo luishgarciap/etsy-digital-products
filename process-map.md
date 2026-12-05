@@ -18,13 +18,22 @@ Each stage produces information for a specific business decision. This map defin
 | 6. [Build and Launch](discovery/iteration-01/pilot-plan.md) | Pilot decision, platform and risk baselines | Create, test, package and publish the digital product | Live listing and measurement plan |
 | 7. [Measure Results](discovery/iteration-01/measurement.md) | Live pilot and production records | Capture visibility, buyer response, sales, fees and effort | Observed results over agreed period |
 | 8. [Evaluate Pilot](discovery/iteration-01/learning-review.md) | Pilot hypotheses and measured results | Compare expectations with observations and explain material differences | Findings on demand, economics, production and buyer needs |
-| 9. [Decide Business Direction](discovery/iteration-01/iteration-outcome.md) | Evaluation and strategic objectives | Agree whether to expand, iterate, pivot or stop | Recorded decision, rationale and next action |
+| 9. [Decide Business Direction](discovery/iteration-01/iteration-outcome.md) | Evaluation and strategic objectives | Choose expansion, further testing of the current opportunity, exploration of alternative opportunities, or closure of the Etsy project | Recorded decision, rationale and next action |
 
 ## Decision points
 
 **Before selecting the pilot:** identify the product choice that the evidence supports and the uncertainties that could materially change it. Return to the relevant research activity when further evidence is needed.
 
-**After the pilot:** expansion follows sufficient evidence of buyer value and workable economics; another iteration investigates a specific unresolved hypothesis; a pivot changes the product direction; stopping closes the opportunity. An iteration or pivot starts with a revised opportunity definition and carries forward applicable findings.
+**After the pilot:** choose one of four outcomes.
+
+| Outcome | Decision | Next step |
+|---|---|---|
+| Expand | Continue developing the validated opportunity | Operate and expand the product family |
+| Iterate | Continue investigating the current opportunity through a new or refined hypothesis | Return to Step 1 with the same opportunity |
+| Pivot | Close the current opportunity and explore one or more alternative opportunities on Etsy | Return to Step 1 with a revised opportunity set |
+| Stop | End the Etsy business project | Close the project |
+
+Iteration and pivot carry forward applicable findings from earlier work.
 
 ## Documentation standard
 
