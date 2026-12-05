@@ -54,11 +54,11 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 | Step 8 — Evaluate Pilot | Pending | [Evaluate Pilot](discovery/iteration-01/learning-review.md) |
 | Step 9 — Decide Business Direction | Pending | [Decide Business Direction](discovery/iteration-01/iteration-outcome.md) |
 
-### Next actions
+### Next actions — first commercial sprint
 
-1. Run the [shortlisted Etsy searches](discovery/iteration-01/market-demand.md#etsy-marketplace-insights--18-searches), prioritising the terms relevant to the current seasonal window and leading candidates.
-2. Choose products from the [competitor purchase shortlist](discovery/iteration-01/competitors.md#research-purchase-shortlist) for direct inspection. Initial proposal: 2–3 complementary examples.
-3. Test the sketch/AI/Canva production workflow, estimate UK economics and complete the [Compare Candidates](discovery/iteration-01/product-comparison.md) to support the pilot decision.
+1. Run [Activity 2.1's first Etsy validation batch](discovery/iteration-01/market-demand.md#proposed-first-validation-batch--15-searches); focus on Christmas children's printables and editable school labels.
+2. Open the [verified competitor shortlist and review evidence](discovery/iteration-01/competitor-evidence.md). Collect item-specific reviews for priority references and compare alternatives; agree which products to purchase.
+3. Refine the [initial product briefs](discovery/iteration-01/competitor-evidence.md#initial-product-briefs--hypotheses-not-approved-products). Create and time a small original prototype, estimate UK economics in Activity 2.3, and compare candidates before selecting the pilot.
 
 ## Shared knowledge
 
