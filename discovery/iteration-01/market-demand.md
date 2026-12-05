@@ -184,70 +184,43 @@ RankHero data for the 42 search terms from Tables 1–7 (5 December 2026). A das
 
 ## 3. Select searches for Etsy
 
-The standard Etsy seller account allows 15 free Marketplace Insights searches per week. Check the remaining searches at the top of Marketplace Insights before selecting a batch. [Etsy Marketplace Insights guidance](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
+Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool). From the 42 terms in [Table 8](#cross-category-screening), we selected 15 across the six opportunities based on promising demand and competition, digital-product relevance, seasonality and uncertain or missing RankHero data.
 
-Review the 42 search terms and their RankHero indicators in [Table 8](#cross-category-screening). Select the most commercially relevant terms within the available weekly allowance, considering:
+<a id="weekly-search-selection"></a>
 
-- **Buyer demand and competition:** use the estimated search volume and competing listing counts together.
-- **Digital-product relevance:** favour terms that describe the intended digital product, such as `editable coffee menu` rather than a general menu search.
-- **Seasonality:** consider when buyers need the product and whether there is enough time to launch it.
-- **Missing information:** include relevant terms with partial or missing RankHero data when Etsy can resolve an important question about buyer demand.
+**Table 9. Selected Etsy search terms — first batch**
 
-Reuse the existing search terms and refine them where necessary. Review all six opportunities when selecting each batch.
-
-**Table 9. Available search terms for Etsy Marketplace Insights**
-
-| Opportunity | Search terms | Number of terms |
-|---|---|---:|
-| Invitations / Celebrations | `wedding invite`; `editable wedding invitation`; `birthday invitation template`; `baby shower invitation template`; `christmas party invitation template`; `new years eve invite` | 6 |
-| Café / Gastronomy / Bakery | `coffee menu`; `matcha menu`; `editable coffee menu`; `bakery price list template`; `recipe cost calculator spreadsheet`; `christmas menu`; `editable christmas menu` | 7 |
-| Bilingual Children / Family Learning | `spanish flashcards`; `printable spanish flashcards`; `portuguese english flashcards`; `spanish alphabet`; `spanish worksheets`; `bilingual christmas activities` | 6 |
-| Catholic / Faith-based | `catholic prayer`; `catholic prayer card`; `printable rosary guide`; `first communion activity`; `bible coloring pages`; `nativity activity printable`; `nativity coloring pages` | 7 |
-| Colouring / Creative | `cute coloring pages`; `cozy coloring book`; `printable coloring pages`; `mermaid coloring pages`; `mandala coloring pages`; `christmas coloring pages`; `letter to santa coloring page` | 7 |
-| Printable & Personalised Stickers | `custom name stickers`; `editable school labels`; `printable name labels`; `etiquetas escolares canva`; `printable stickers`; `printable kawaii stickers`; `printable bookish stickers`; `printable christmas stickers`; `printable christmas gift tags` | 9 |
-| **Total** | | **42** |
-
-### Weekly search selection
-
-**Current allowance:** 15 searches remaining, as shown in our Etsy Shop Manager on 5 December 2026.
-
-Select up to 15 terms from Table 9 for the first batch. Record the exact search term and the reason for selecting it. Carry the remaining terms forward for subsequent batches.
-
-**Table 10. Proposed Etsy searches for the first batch**
-
-| Search term | Opportunity | Reason for selection |
+| Opportunity | Search term | Reason for selection |
 |---|---|---|
-| `editable wedding invitation` | Invitations / Celebrations | Check the recorded low demand (720) against high competition (358,170) for an explicitly editable product. |
-| `baby shower invitation template` | Invitations / Celebrations | Partial RankHero data; establish demand for a distinct invitation occasion. |
-| `matcha menu` | Café / Gastronomy / Bakery | Check the unusually favourable recorded figures: 4,400 searches and 191 listings. |
-| `editable coffee menu` | Café / Gastronomy / Bakery | No RankHero data; measure demand for an explicitly editable menu. |
-| `recipe cost calculator spreadsheet` | Café / Gastronomy / Bakery | No RankHero data; investigate a practical business tool rather than a design template. |
-| `spanish alphabet` | Bilingual Children / Family Learning | Check the recorded 135,000 searches and 2,534 listings and the relevance to digital learning resources. |
-| `printable spanish flashcards` | Bilingual Children / Family Learning | No RankHero data; measure demand for a specific printable learning product. |
-| `catholic prayer card` | Catholic / Faith-based | Partial data; measure Etsy demand for a specific devotional product. |
-| `first communion activity` | Catholic / Faith-based | No RankHero data; investigate demand for a distinct sacramental occasion. |
-| `cute coloring pages` | Colouring / Creative | Check the recorded high interest (110,000 searches) against competing supply. |
-| `mermaid coloring pages` | Colouring / Creative | Check the recorded 27,100 searches and 4,965 listings for a specific theme. |
-| `letter to santa coloring page` | Colouring / Creative | No RankHero data; investigate a specific seasonal activity. |
-| `custom name stickers` | Printable & Personalised Stickers | Check whether demand for this broad term relates to physical or digital products. |
-| `editable school labels` | Printable & Personalised Stickers | No RankHero data; investigate demand for a directly relevant editable product. |
-| `printable bookish stickers` | Printable & Personalised Stickers | No RankHero data; investigate a distinct decorative sticker niche. |
+| Invitations / Celebrations | `editable wedding invitation` | Check low demand and high competition. |
+|  | `baby shower invitation template` | Measure demand; partial RankHero data. |
+| Café / Gastronomy / Bakery | `matcha menu` | Check 4,400 searches against just 191 listings. |
+|  | `editable coffee menu` | Test demand for editable menus; no RankHero data. |
+|  | `recipe cost calculator spreadsheet` | Test demand for a practical business tool; no data. |
+| Bilingual Children / Family Learning | `spanish alphabet` | Check unusually favourable demand and competition. |
+|  | `printable spanish flashcards` | Test demand for printable learning resources; no data. |
+| Catholic / Faith-based | `catholic prayer card` | Measure demand; partial RankHero data. |
+|  | `first communion activity` | Test demand for a sacramental activity; no data. |
+| Colouring / Creative | `cute coloring pages` | Check the high estimated search volume. |
+|  | `mermaid coloring pages` | Check favourable demand and competition. |
+|  | `letter to santa coloring page` | Test seasonal demand; no data. |
+| Printable & Personalised Stickers | `custom name stickers` | Check digital versus physical product relevance. |
+|  | `editable school labels` | Test demand for editable labels; no data. |
+|  | `printable bookish stickers` | Test a specific sticker niche; no data. |
 
-### Result
-
-Table 10 identifies 15 searches covering all six opportunities, combining promising market signals, figures to check and gaps in RankHero data. Use these searches in section 4 once agreed. The remaining 27 terms in Table 9 are available for later batches.
+**Result:** 15 search terms for section 4. The other 27 remain available for subsequent batches.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
-Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the selected search terms from [Table 10](#weekly-search-selection) and record the searches and listings reported for the previous 30 days, together with trends and related searches. Save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
+Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the selected search terms from [Table 9](#weekly-search-selection) and record the searches and listings reported for the previous 30 days, together with trends and related searches. Save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
-For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related search terms to Tables 1–7 and include them in Table 9 for further measurement.
+For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related search terms to Tables 1–7 for subsequent research.
 
 ### Etsy validation results
 
-Pending agreed search batch and seller-account data.
+Awaiting Etsy search results.
 
-**Table 11. Etsy Marketplace Insights results**
+**Table 10. Etsy Marketplace Insights results**
 
 | Exact search | Observation date | Searches (30 days) | Listings (30 days) | Trend | Relevant digital results / inspected | Evidence |
 |---|---|---:|---:|---|---|---|
@@ -255,7 +228,7 @@ Pending agreed search batch and seller-account data.
 
 ### Result
 
-Etsy search and listing counts, trends and digital relevance: pending seller-account measurements in Table 11.
+Etsy search and listing counts, trends and digital relevance: pending seller-account measurements in Table 10.
 
 ## 5. Identify market segments for competitor research
 
@@ -265,7 +238,7 @@ Compare the validated search counts, competing listings, digital relevance and t
 
 Complete after Etsy validation.
 
-**Table 12. Market segments for competitor research**
+**Table 11. Market segments for competitor research**
 
 | Opportunity | Segment / buyer need | Validated search terms | Market evidence | Research decision |
 |---|---|---|---|---|
@@ -273,11 +246,11 @@ Complete after Etsy validation.
 
 ### Result
 
-Market segments and their search terms for Activity 2.2: pending the results in Table 11.
+Market segments and their search terms for Activity 2.2: pending the results in Table 10.
 
 ## Evidence collected
 
-**Table 13. Evidence collected by evaluation criterion**
+**Table 12. Evidence collected by evaluation criterion**
 
 | Criterion | Evidence in this activity |
 |---|---|
