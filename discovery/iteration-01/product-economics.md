@@ -26,7 +26,7 @@ The recorded invitation and café search medians are generally higher than those
 | C4 — Production feasibility | Our measured creation time, estimated or measured support time, editable/printable delivery tests and checks for language, content and file quality. |
 | C5 — Repeatability | Our reusable illustrations, content and layouts, related product ideas and measured effort to create a variant. |
 
-Reuse broad market benchmarks from Activity 2.1 and specific comparable prices from Activity 2.2. Do not repeat the price survey; request a targeted recheck only if comparability, currency, date or coverage is inadequate. Competitor formats inform our tests but do not establish our own feasibility or production time. Pass the resulting evidence to Steps 3–4 for evaluation, without assigning separate scores here.
+Reuse broad market benchmarks from Activity 2.1 and specific comparable prices from Activity 2.2. Recheck incomplete or outdated price data where necessary. Use competitor formats to inform our production tests. Pass the results to Steps 3–4.
 
 ### Operating procedure
 
