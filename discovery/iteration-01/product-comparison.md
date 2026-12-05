@@ -8,7 +8,7 @@
 
 ## Current candidate models
 
-This is the decision view. It is **not a final ranking** because Etsy Marketplace Insights and direct product inspection are still pending.
+This is the **preliminary decision view**. Ranking follows the Etsy Marketplace Insights results and direct product inspection.
 
 | Candidate model | Demand signal | Production fit | Differentiation path | Current view |
 |---|---|---|---|---|
