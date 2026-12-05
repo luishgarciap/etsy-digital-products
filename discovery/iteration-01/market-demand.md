@@ -208,7 +208,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 |  | `editable school labels` | Test demand for editable labels; no data. |
 |  | `printable bookish stickers` | Test a specific sticker niche; no data. |
 
-**Result:** 11 searches measured so far. Four searches remain available in the first batch. Proposed remaining tests: `cute coloring pages`, `etiquetas escolares editáveis`, `portuguese english flashcards` and `catholic prayer card`. Preserve related high-conversion terms, including `reading journal printable` and `digital planner stickers`, for competitor research and future direct validation.
+**Result:** 12 searches measured so far, including the added princess stickers and bakery price list template searches. Three searches remain. Proposed tests: `cute coloring pages`, `etiquetas escolares editáveis` and `catholic prayer card`; `portuguese english flashcards` remains an alternative. Preserve high-conversion related terms for competitor research and future direct validation.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
@@ -233,6 +233,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `princess stickers` | 5 Dec 2026 | 394 | 35.8k | +15.7% | High | £2.08–£2.54 | 4 digital-file leads among 20 supplied cards; mostly physical or mixed results |
 | `mermaid coloring pages` | 5 Dec 2026 | 221 | 8.2k | +86.5% | High | £0.69–£0.85 | 18 printable/digital titles among 20 supplied cards |
 | `printable bookish stickers` | 5 Dec 2026 | 17 | 23.4k | −25.0% | Very low | Not enough data | 7 relevant digital/printable product titles supplied |
+| `bakery price list template` | 5 Dec 2026 | 93 | 6.2k | +11.1% | Very low | Not enough data | 16 bakery-related and 4 adjacent service-business product cards |
 
 ### Findings
 
@@ -276,9 +277,11 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 **Printable bookish stickers:** 17 searches, 23.4k results, −25.0% growth and Very low conversion. Related terms `reading journal printable` (2.7k searches, 45.2k results) and `digital planner stickers` (3.1k, 231.6k) both have Very high conversion and direct digital-product relevance. Seven supplied digital product cards from seven shops include three Bestseller badges. Observed prices range from £1.14 to £12.24. Digital reading stickers for GoodNotes/Noteful and printable reading journals are potential complementary product models. [Full search evidence](evidence/printable-bookish-stickers.md).
 
+**Bakery price list template:** 93 searches, 6.2k results, +11.1% growth and Very low conversion. Annual overview shows 531 searches and 3.8k results; monthly values total 514, peaking in October–November (90–96). Related terms `price list template` (1.2k searches, 26.9k results, High), `bakery menu template` (174, 9.1k, High) and `bakery order form template` (111, 6.2k, Very high) merit further investigation. The 20 cards identify 16 shops and two Bestseller badges. Three listings also appeared in the recipe calculator search; deduplicate by URL in Activity 2.2. Consider coordinated bakery stationery and operational tools. [Full search evidence](evidence/bakery-price-list-template.md).
+
 ### Result
 
-11 of 15 searches measured.
+12 of 15 searches measured.
 
 ## 5. Identify market segments for competitor research
 
