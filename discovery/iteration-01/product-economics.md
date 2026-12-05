@@ -32,6 +32,14 @@ Economic viability also depends on creation effort, reusable assets, support bur
 | Colouring | `cute coloring pages` | ~$2.99 | RankHero screening [[84]](../../knowledge/references.md#ref-84) |
 | Colouring | `cozy coloring book` | ~$3.85–4.72 | RankHero screening range [[85]](../../knowledge/references.md#ref-85) |
 | Colouring | `printable coloring pages` | ~$3.99 | RankHero screening [[86]](../../knowledge/references.md#ref-86) |
+| Stickers | `custom name stickers` | ~$4.50 | RankHero screening [[92]](../../knowledge/references.md#ref-92) |
+| Stickers | `kawaii sticker` | ~$4.00 | RankHero screening [[93]](../../knowledge/references.md#ref-93) |
+| Stickers | `bookish sticker` | ~$4.00 | RankHero screening [[94]](../../knowledge/references.md#ref-94) |
+| Stickers | `bible journaling stickers` | ~$4.00 | RankHero screening [[95]](../../knowledge/references.md#ref-95) |
+| Seasonal / Colouring | `christmas coloring pages` | ~$2.99 | RankHero screening [[100]](../../knowledge/references.md#ref-100) |
+| Seasonal / Café | `christmas menu` | ~$6.25 | RankHero screening [[101]](../../knowledge/references.md#ref-101) |
+| Seasonal / Invitations | `new years eve invite` | ~$7.99 | RankHero screening [[102]](../../knowledge/references.md#ref-102) |
+| Seasonal / Activities | `xmas activities` | ~$3.99 | RankHero screening [[103]](../../knowledge/references.md#ref-103) |
 
 ## Illustrative contribution at those prices
 
@@ -105,7 +113,20 @@ These were proposed before deeper market research and remain preliminary price h
 - Original hand-drawn work has a very different cost structure from high-volume/reused-asset models.
 - A relevant production metric for an original hand-drawn model is **credible pages/products per hour** while maintaining quality and originality.
 
+### Printable & Personalised Stickers
+
+- Current screening prices cluster around roughly US$4 for several sticker searches, so production efficiency and reuse of original artwork are important.
+- Editable Canva labels can reuse one illustration/theme across several label sizes and personalisation fields.
+- Finished printable sticker products remove the buyer-editing step but require careful file preparation, print testing and clear organisation.
+- A useful comparison is **small curated original-art set vs multi-size editable template vs large-volume bundle**.
+- Relevant production metrics include **original assets per hour**, **finished product variants per asset**, **QA/print-test time**, and **support time for editable templates**.
+
 ## Economics not yet measured
+
+- production time for a small original sticker collection;
+- time saved by reusing one illustration/theme across several label sizes or related products;
+- Canva-editable template support burden versus finished-PDF/PNG delivery;
+- contribution per creation hour for compact seasonal products compared with large bundles;
 
 | Category / product concept | Market price | Creation hours | Reusable assets | Support effort | Bundle / family path | Contribution/hour |
 |---|---:|---:|---|---|---|---:|
