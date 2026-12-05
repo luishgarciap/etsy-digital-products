@@ -4,7 +4,7 @@
 
 ---
 
-**Source registry only.** This file is not part of the executive reading path. Historical sources are retained for traceability even when a later strategic decision supersedes the operating assumption they originally supported.
+**Source registry.** The executive reading path is in the README and process files. Historical sources remain here for traceability when later strategic decisions supersede earlier assumptions.
 
 Sources are numbered in IEEE style. Official first-party sources are preferred for platform rules and corporate figures; third-party keyword tools are used only for market screening.
 
