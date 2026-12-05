@@ -14,7 +14,7 @@ Business direction: pending pilot evaluation.
 
 Review the [hypothesis evaluation](learning-review.md), the [measurement record](measurement.md) and the [business question](define-opportunities.md). The partners consider the strength of the evidence, commercial viability, remaining uncertainty and the resources required for further work. Record the outcome for each tested opportunity where a pilot covers several directions, and agree the overall project decision.
 
-Expand where the evidence supports further development. Iterate where a material question remains within a promising opportunity. Pivot by closing the opportunity under investigation and returning to explore alternatives on Etsy. Stop when the partners decide to end the Etsy business project. Record the supporting evidence and why the chosen outcome is appropriate.
+Expand where the evidence supports further development. Iterate where a material question remains within a promising opportunity. Pivot by closing the opportunity under investigation and returning to explore alternatives on Etsy. Stop when the partners decide to end the Etsy business project. Record the supporting evidence and why the chosen outcome is appropriate, linking the tested hypotheses and relevant evaluation criteria from Step 8 — Evaluate Pilot.
 
 ## Available outcomes
 

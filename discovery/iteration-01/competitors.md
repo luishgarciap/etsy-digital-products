@@ -20,7 +20,7 @@ This activity collects [C2 — Competition and differentiation](define-opportuni
 
 Start with the buyer use cases in [Step 1 — Define Opportunities](define-opportunities.md) and the seed/related phrases in [Activity 2.1 — Market & Demand](market-demand.md). The earlier AI-assisted research explored publicly accessible Etsy listings, shop pages and search results, using keywords and product examples to identify candidate shops. Use Etsy's digital-item filter where available and inspect the listing description to confirm how the product is delivered. Follow a listing to its shop to see related products and bundles.
 
-The earlier research retained links and observations, but the full original query-by-query discovery log, search positions and selection counts are unavailable. The category mapping below provides a practical route to reproduce and extend the search; it is a proposed rerun procedure.
+The earlier research retained links and observations, but the full original query-by-query discovery log, search positions and selection counts are unavailable. The category mapping below gives the starting searches for repeating and extending the research. The competitor findings later in this document record the observed offers.
 
 | Opportunity | Search starting points | Product models to compare |
 |---|---|---|
@@ -43,22 +43,11 @@ The purchase shortlist was proposed through AI-assisted comparison of the observ
 
 Use the purchase and inspection record below to capture the actual buyer experience. Link the findings to [Activity 2.3 — Product Economics](product-economics.md) for creation/support estimates and [Step 3 — Assess Opportunities](opportunity-assessment.md) for differentiation and feasibility.
 
-## Research-purchase shortlist
+## Competitor findings by opportunity
 
-| Priority | Product | Model | Why buy it |
-|---|---|---|---|
-| **High** | [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98) | Editable Canva labels | Direct match to personalised stickers; inspect delivery, editability and print layout |
-| **High** | [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Small themed printable sticker set | Tests a focused sticker product built around a compact original-art set |
-| **High** | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue | Inspect a 40-page original-art PDF/PNG product |
-| **High** | [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) [[46]](../../knowledge/references.md#ref-46) | Practical Canva business template | Inspect a simple product that can expand into a business-product family |
-| **High** | [InvitationDesignStd — Luxury Burgundy Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) [[39]](../../knowledge/references.md#ref-39) | Coordinated editable event suite | Shows how one visual theme becomes several higher-value pieces |
-| **High — bilingual** | [DoodleSafari — 300+ Spanish Flashcards](https://www.etsy.com/listing/1566158593/learning-spanish-bundle-300-spanish) [[52]](../../knowledge/references.md#ref-52) | Structured learning bundle | Inspect content organisation, linguistic quality and reusable teaching assets |
-| **High — Catholic** | [AveliaCreative — How to Pray the Rosary](https://www.etsy.com/listing/1415956417/how-to-pray-the-rosary-instant-download) [[60]](../../knowledge/references.md#ref-60) | Compact printable guide | Inspect how one sheet delivers practical value |
-| **Seasonal** | [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation | Direct example of simple illustration becoming an editable product |
+The following six sections record the results of the discovery and offer-comparison work described above. These findings provide the basis for the purchase shortlist that follows.
 
-**Proposed purchase scope:** 2–3 products representing different models. Selection and expenditure: pending.
-
-## Invitations / Celebrations
+### Invitations / Celebrations
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -72,7 +61,7 @@ Use the purchase and inspection record below to capture the actual buyer experie
 
 **Comparison focus:** single invitation, coordinated suite, specialist occasion.
 
-## Café / Gastronomy / Bakery
+### Café / Gastronomy / Bakery
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -84,7 +73,7 @@ Use the purchase and inspection record below to capture the actual buyer experie
 
 **Comparison focus:** focused menu, multi-layout template, coordinated business kit.
 
-## Bilingual Children / Family Learning
+### Bilingual Children / Family Learning
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -97,7 +86,7 @@ Use the purchase and inspection record below to capture the actual buyer experie
 
 **Comparison focus:** small thematic resource, reusable multilingual system, large bundle.
 
-## Catholic / Faith-based
+### Catholic / Faith-based
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -110,7 +99,7 @@ Use the purchase and inspection record below to capture the actual buyer experie
 
 **Comparison focus:** concise guide, children's activity, sacramental product, faith/journaling.
 
-## Colouring / Creative
+### Colouring / Creative
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -123,7 +112,7 @@ Use the purchase and inspection record below to capture the actual buyer experie
 
 **Comparison focus:** frequent releases and bundles, compact original-art catalogue, recognisable product family.
 
-## Printable & Personalised Stickers
+### Printable & Personalised Stickers
 
 | Candidate | Product / model | Why it matters |
 |---|---|---|
@@ -137,7 +126,7 @@ Sub-niches still worth testing: **personalised/name · kawaii/cute · bookish/Ki
 
 **Comparison focus:** editable labels, compact themed printable packs; further kawaii/bookish competitor research.
 
-## Seasonal references
+### Seasonal references
 
 | Product / market | Why it matters |
 |---|---|
@@ -145,6 +134,23 @@ Sub-niches still worth testing: **personalised/name · kawaii/cute · bookish/Ki
 | DesignItFor — Christmas menu (~£1.63 sale snapshot, Dec 2026) [[106]](../../knowledge/references.md#ref-106) | Low-cost seasonal Canva-menu reference |
 | [Personalised digital colouring](https://www.etsy.com/market/personalized_digital_coloring_books) [[110]](../../knowledge/references.md#ref-110) | Personalisation × colouring |
 | [Nativity colouring](https://www.etsy.com/market/coloring_nativity) [[105]](../../knowledge/references.md#ref-105) | Faith × colouring × Christmas |
+
+## Research-purchase shortlist
+
+The shortlist is derived from the product models in the preceding competitor findings. It proposes complementary examples for testing delivery, editing, print quality and product structure. The partners will select the purchases.
+
+| Priority | Product | Model | Why buy it |
+|---|---|---|---|
+| **High** | [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98) | Editable Canva labels | Direct match to personalised stickers; inspect delivery, editability and print layout |
+| **High** | [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Small themed printable sticker set | Tests a focused sticker product built around a compact original-art set |
+| **High** | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue | Inspect a 40-page original-art PDF/PNG product |
+| **High** | [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) [[46]](../../knowledge/references.md#ref-46) | Practical Canva business template | Inspect a simple product that can expand into a business-product family |
+| **High** | [InvitationDesignStd — Luxury Burgundy Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) [[39]](../../knowledge/references.md#ref-39) | Coordinated editable event suite | Shows how one visual theme becomes several higher-value pieces |
+| **High — bilingual** | [DoodleSafari — 300+ Spanish Flashcards](https://www.etsy.com/listing/1566158593/learning-spanish-bundle-300-spanish) [[52]](../../knowledge/references.md#ref-52) | Structured learning bundle | Inspect content organisation, linguistic quality and reusable teaching assets |
+| **High — Catholic** | [AveliaCreative — How to Pray the Rosary](https://www.etsy.com/listing/1415956417/how-to-pray-the-rosary-instant-download) [[60]](../../knowledge/references.md#ref-60) | Compact printable guide | Inspect how one sheet delivers practical value |
+| **Seasonal** | [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation | Direct example of simple illustration becoming an editable product |
+
+**Proposed purchase scope:** 2–3 products representing different models. Selection and expenditure: pending.
 
 ## Evidence gaps and direct inspection
 

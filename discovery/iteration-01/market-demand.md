@@ -14,7 +14,7 @@ The research has produced a proposed shortlist of three terms per opportunity (1
 
 ## How the demand research works
 
-This activity supplies evidence for **Buyer demand**, the search-based part of **Competition and differentiation**, and preliminary price benchmarks for **Economics**, as defined in [Step 1 — Evaluation criteria](define-opportunities.md#evaluation-criteria).
+This activity supplies evidence for **C1 — Buyer demand**, the search-based part of **C2 — Competition and differentiation**, and preliminary price benchmarks for **C3 — Economics**, as defined in [Step 1 — Evaluation criteria](define-opportunities.md#evaluation-criteria).
 
 ```mermaid
 flowchart TD
@@ -76,6 +76,8 @@ Search for a starting phrase on RankHero, examine related terms and relevant Ets
 | Catholic / Faith-based / Children / activities | Children / activities branch | `catholic kids` · `kids bible activity` · `kids bible printable` · `sunday school printable` · `sunday school craft` · `bible coloring pages` · `bible coloring book` · `religious coloring`. [[83]](../../knowledge/references.md#ref-83) | RankHero-related terms (recorded) |
 | Colouring / Creative / Cute | cute coloring pages | `cute coloring pages` · `cute coloring page` · `kids coloring pages` · `coloring book` · `adult coloring book` · `digital coloring` · `kids coloring book` · `adult coloring pages` · `relaxing coloring` · `cute coloring book` · `kawaii coloring` · `coloring book pdf` · `cozy coloring pages`. [[84]](../../knowledge/references.md#ref-84) | RankHero-related terms (recorded) |
 | Colouring / Creative / Cozy | cozy coloring book | `printable coloring` · `relaxing coloring` · `coloring book` · `adult coloring book` · `digital coloring` · `coloring pages` · `cute coloring book` · `cute coloring pages` · `adult coloring pages` · `bold easy coloring` · `cozy coloring pages` · `stress relief` · `easy coloring pages` · `kawaii coloring` · `cozy coloring` · `coloring bundle` · `kawaii coloring book` · `cozy girl coloring` · `bold and easy`. [[85]](../../knowledge/references.md#ref-85) | RankHero-related terms (recorded) |
+| Colouring / Creative / Broad printable | `printable coloring pages` | Printable colouring benchmark; related terms require further lookup | Recorded RankHero estimate [[86]](../../knowledge/references.md#ref-86) |
+| Printable & Personalised Stickers / Broad printable | `printable stickers` | Printable sticker benchmark; related terms require further lookup | Recorded RankHero estimate [[96]](../../knowledge/references.md#ref-96) |
 | Printable & Personalised Stickers / Personalised / school | `custom name stickers` | `kids name stickers`, `school supply labels`, `editable school labels`, `printable name labels`, `personalised notebook stickers` | AI-suggested related terms; starting term has a recorded RankHero estimate [[92]](../../knowledge/references.md#ref-92) |
 | Printable & Personalised Stickers / Cute / aesthetic | `kawaii sticker` | `cute sticker sheet`, `kawaii sticker sheet`, `pastel sticker pack`, `girly stickers` | AI-suggested related terms; starting term has a recorded RankHero estimate [[93]](../../knowledge/references.md#ref-93) |
 | Printable & Personalised Stickers / Bookish / journal | `bookish sticker` | `kindle stickers`, `cute book sticker`, `reading journal stickers`, `printable book stickers` | AI-suggested related terms; starting term has a recorded RankHero estimate [[94]](../../knowledge/references.md#ref-94) |
@@ -136,6 +138,16 @@ Historical estimates transcribed into the research record. Individual capture da
 
 Earlier research recorded higher historical December peaks for these terms. Recheck the trend before treating any seasonal estimate as current. [[100]](../../knowledge/references.md#ref-100) [[101]](../../knowledge/references.md#ref-101) [[102]](../../knowledge/references.md#ref-102) [[103]](../../knowledge/references.md#ref-103)
 
+### Seasonal product ideas
+
+- Christmas menu mini-suite.
+- Hand-drawn New Year's Eve invitation.
+- Personalised Christmas colouring page / placemat.
+- Nativity colour-and-stick / activity scene.
+- January personalised name / school labels.
+
+These preliminary ideas were generated from the seasonal indicators above and the cross-category product concepts in [Step 1 — Define Opportunities](define-opportunities.md). They feed [Step 4 — Compare Candidates](product-comparison.md).
+
 ## Select searches for Etsy
 
 To keep the initial direct Etsy research manageable, the AI-assisted analysis proposed three representative terms for each of the six opportunities. The selection covers different buyer needs, promising preliminary indicators and gaps requiring measurement. The resulting 18 terms are a proposed research shortlist for partner review. Seasonal terms and other related phrases remain available for targeted follow-up.
@@ -157,7 +169,7 @@ The table records why each of the three phrases was selected and whether a preli
 
 Marketplace Insights provides Etsy's own search and listing counts for the previous 30 days, with trends and related terms. In the seller account, open Shop Manager → Stats → Marketplace Insights, enter each exact shortlisted phrase and record the results and observation date. Save the supporting evidence where available. [[11]](../../knowledge/references.md#ref-11)
 
-The recorded free allowance is 15 searches per week. Confirm the allowance in the account and run the shortlist in batches as necessary. Check relevant digital listings separately for product formats, price and buyer intent; explore more specific phrases when results include unrelated or physical products.
+Etsy's official guidance confirms 15 free searches per week, with results available for seven days. Save results as each search is completed. Run the shortlist in two weekly batches if using the free allowance; Etsy Plus currently offers unlimited keyword searches. [[11]](../../knowledge/references.md#ref-11) Check relevant digital listings separately for product formats, price and buyer intent; explore more specific phrases when results include unrelated or physical products.
 
 ### Etsy validation results
 
@@ -187,15 +199,5 @@ The recorded free allowance is 15 searches per week. Confirm the allowance in th
 ## Research findings
 
 Direct Etsy results are pending. Once available, compare each term's demand, listing count, trend and relevance to digital products with the recorded preliminary estimates. Flag seasonal patterns and additional searches required. Pass the findings to [Activity 2.2 — Competitors](competitors.md), [Activity 2.3 — Product Economics](product-economics.md) and [Step 3 — Assess Opportunities](opportunity-assessment.md). If material gaps remain, return to Discover related terms and investigate further.
-
-### Seasonal product ideas
-
-- Christmas menu mini-suite.
-- Hand-drawn New Year's Eve invitation.
-- Personalised Christmas colouring page / placemat.
-- Nativity colour-and-stick / activity scene.
-- January personalised name / school labels.
-
-These preliminary ideas were generated from the seasonal indicators above and the cross-category product concepts in Step 1. They feed [Step 4 — Compare Candidates](product-comparison.md).
 
 [Next: Activity 2.2 — Competitors](competitors.md)

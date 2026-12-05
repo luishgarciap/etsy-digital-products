@@ -16,7 +16,7 @@ Copy the agreed hypothesis IDs, measures, evidence requirements and observation 
 
 Record production effort in hours from a timed work log, including revisions and support. Capture buyer questions and feedback in anonymised form. Define the denominator before calculating conversion; use orders divided by visits when both cover the same scope and period. Calculate contribution from actual revenue less applicable variable fees and costs, using the [UK economics baseline](../../knowledge/economics-baseline.md).
 
-For each hypothesis, record the observed value, source and any gaps. Log material price, listing or advertising changes with their dates so that the evaluation can interpret the results.
+For each hypothesis, record the observed value, source and any gaps. Use its ID to trace the result back to the hypothesis and the relevant C1–C5 criterion in [Step 5 — Select Pilot](pilot-decision.md). Log material price, listing or advertising changes with their dates so that the evaluation can interpret the results.
 
 ## What we will measure
 

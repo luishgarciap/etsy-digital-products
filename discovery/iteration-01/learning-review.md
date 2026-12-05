@@ -16,7 +16,7 @@ For each hypothesis in [Step 5 — Select Pilot](pilot-decision.md), retrieve it
 
 Record Supported, Rejected or Inconclusive for each hypothesis, with a brief explanation and the evidence link. For example, if a conversion test receives too few visits, the result may be inconclusive; investigate visibility or collect further observations. Where a production-time test has adequate observations, compare the actual hours with the agreed threshold.
 
-Summarise what the findings imply for each tested product and for the [business question](define-opportunities.md). Identify remaining uncertainties and useful further tests. The partners use this evaluation to decide the next business direction.
+Summarise what the findings imply for each tested product, its relevant [evaluation criteria C1–C5](define-opportunities.md#evaluation-criteria) and the [business question](define-opportunities.md). Identify remaining uncertainties and useful further tests. The partners use this evaluation to decide the next business direction.
 
 ## Hypothesis evaluation
 
