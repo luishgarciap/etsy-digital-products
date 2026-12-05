@@ -1,6 +1,6 @@
 # Iteration 01 — Product Economics
 
-**Step 3: ECONOMICS — in progress**
+**Step 2: RESEARCH MARKET — Economics — in progress**
 
 [Home](../../README.md) · [UK fee baseline](../../knowledge/economics-baseline.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Comparison](product-comparison.md)
 
