@@ -26,7 +26,24 @@ These are reference products, not our product candidates. See [source snapshots,
 
 ## How the competitor research works
 
-Input: prioritised segments and search terms from [Activity 2.1 — Market & Demand](market-demand.md). Output: selected references, buyer findings and original product briefs. This supports C2 primarily; prices, formats and related products inform C3–C5.
+**Input:** prioritised segments, search terms and market-level evidence from [Activity 2.1 — Market & Demand](market-demand.md#evidence-collected).
+
+**Output:** commercially strong reference products, listing-level evidence, buyer findings and original product briefs.
+
+### Evidence collected
+
+| Criterion | Evidence collected in Activity 2.2 |
+|---|---|
+| [C2 — Competition and differentiation](define-opportunities.md#evaluation-criteria) | Leading reference products, commercial performance and quality signals, item reviews, strengths, complaints and unmet needs; original product improvement proposals. |
+| C3 — Economics | Actual comparable digital listing prices, currency, date, discount, contents and delivery format. |
+| C4 — Production feasibility | Observed files, editing and delivery requirements; usability and quality issues from buyer reviews and direct product inspection. |
+| C5 — Repeatability | Observed collections, product families and variants; potential reuse opportunities for our original products. |
+
+Reuse market search and listing-count evidence from Activity 2.1. Record each reference listing once, linking to it from review analysis and product briefs. Pass comparable prices, observed requirements and reuse ideas to [Activity 2.3 — Product Economics](product-economics.md#evidence-collected), where we test our own production and economics.
+
+Commercial performance and product quality are the two factors for selecting reference products. C1–C5 evaluate our own opportunities and product candidates in Steps 3–4, not the competitors here.
+
+### Operating procedure
 
 ```mermaid
 flowchart TD
