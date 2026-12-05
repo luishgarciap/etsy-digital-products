@@ -6,14 +6,14 @@
 
 ```mermaid
 flowchart TD
-    A[1. FRAME<br/>Define opportunities and decision question] --> B[2. INVESTIGATE<br/>Demand + competitors + economics]
-    B --> C[3. SYNTHESISE / REFINE<br/>Assess the evidence]
-    C --> D[4. COMPARE<br/>Compare candidate product models]
-    D --> E[5. DECIDE<br/>Select pilot]
-    E --> F[6. IMPLEMENT / PILOT<br/>Build and launch]
-    F --> G[7. MEASURE<br/>Collect market and production evidence]
-    G --> H[8. LEARN<br/>Interpret results]
-    H --> I{9. OUTCOME}
+    A[1. DEFINE OPPORTUNITIES<br/>Define opportunities and decision question] --> B[2. RESEARCH MARKET<br/>Demand + competitors + economics]
+    B --> C[3. ASSESS OPPORTUNITIES<br/>Assess the evidence]
+    C --> D[4. COMPARE CANDIDATES<br/>Compare candidate product models]
+    D --> E[5. SELECT PILOT<br/>Select pilot]
+    E --> F[6. BUILD & LAUNCH<br/>Build and launch]
+    F --> G[7. MEASURE RESULTS<br/>Collect market and production evidence]
+    G --> H[8. REVIEW LEARNING<br/>Interpret results]
+    H --> I{9. DECIDE NEXT MOVE}
     I -->|More evidence needed| J[NEXT ITERATION]
     J --> A
     I -->|Evidence supports expansion| K[OPERATE / EXPAND]
@@ -23,15 +23,15 @@ flowchart TD
 
 ### How to read the process
 
-1. **Frame** defines the opportunities and the decision we need to make.
-2. **Investigate** collects demand, competitor and economic evidence.
-3. **Synthesise / Refine** turns that evidence into a smaller, clearer set of credible opportunities.
-4. **Compare** puts the strongest product models side by side.
-5. **Decide** selects the first pilot.
-6. **Implement / Pilot** creates and launches the selected product.
-7. **Measure** captures buyer behaviour, sales, fees and production effort.
-8. **Learn** converts the pilot results into business learning.
-9. **Outcome** determines the next move: expand, run another iteration, pivot or stop.
+1. **Define Opportunities** sets the opportunity set and the decision question.
+2. **Research Market** collects demand, competitor and economic evidence.
+3. **Assess Opportunities** identifies which opportunities remain credible and what evidence still matters.
+4. **Compare Candidates** puts the strongest product models side by side.
+5. **Select Pilot** chooses the first product family and product to test.
+6. **Build & Launch** creates and publishes the selected product.
+7. **Measure Results** captures buyer behaviour, sales, fees and production effort.
+8. **Review Learning** converts the pilot results into business learning.
+9. **Decide Next Move** determines whether to expand, run another iteration, pivot or stop.
 
 A new iteration starts with a **new decision question** and reuses the evidence already collected.
 
@@ -39,13 +39,13 @@ A new iteration starts with a **new decision question** and reuses the evidence 
 
 ## Where we are now
 
-**Current stage:** Steps **2–4 — Investigate, Synthesise and Compare**.
+**Current stage:** Steps **2–4 — Research Market, Assess Opportunities and Compare Candidates**.
 
 | Item | Current status |
 |---|---|
 | Etsy shop | **Created in the UK** |
 | Discovery iteration | **Iteration 01** |
-| Opportunity frame | **Complete** |
+| Opportunity definition | **Complete** |
 | Product opportunities | **6** |
 | Demand research | **In progress** |
 | Competitor research | **In progress** |
@@ -55,7 +55,7 @@ A new iteration starts with a **new decision question** and reuses the evidence 
 
 ## Opportunity set
 
-**Source in process:** **Step 1 — Frame** → [Opportunity frame](discovery/iteration-01/opportunity-frame.md)
+**Source in process:** **Step 1 — Define Opportunities** → [Define opportunities](discovery/iteration-01/define-opportunities.md)
 
 | Opportunity | Current focus |
 |---|---|
@@ -70,7 +70,7 @@ Cross-category opportunities identified during framing include **Catholic × Inv
 
 ## Current demand work
 
-**Source in process:** **Step 2 — Investigate / Demand** → [Market & demand](discovery/iteration-01/market-demand.md)
+**Source in process:** **Step 2 — Research Market / Demand** → [Market & demand](discovery/iteration-01/market-demand.md)
 
 The next Etsy Marketplace Insights work covers **18 selected searches** across the six opportunities.
 
@@ -78,7 +78,7 @@ The next Etsy Marketplace Insights work covers **18 selected searches** across t
 
 ## Products selected for direct inspection
 
-**Source in process:** **Step 2 — Investigate / Competitors** → [Competitors](discovery/iteration-01/competitors.md#research-purchase-shortlist)
+**Source in process:** **Step 2 — Research Market / Competitors** → [Competitors](discovery/iteration-01/competitors.md#research-purchase-shortlist)
 
 | Product | Model | Research value |
 |---|---|---|
@@ -93,7 +93,7 @@ Current action: choose **2–3** of these for purchase and inspection.
 
 ## Product hypotheses for the current seasonal window
 
-**Source in process:** **Steps 2–4 — Demand + Competitors + Comparison** → [Market & demand](discovery/iteration-01/market-demand.md#current-seasonal-window) · [Product comparison](discovery/iteration-01/product-comparison.md#immediate-seasonal-candidates)
+**Source in process:** **Steps 2–4 — Research Market + Assess Opportunities + Compare Candidates** → [Market & demand](discovery/iteration-01/market-demand.md#current-seasonal-window) · [Product comparison](discovery/iteration-01/product-comparison.md#immediate-seasonal-candidates)
 
 | Candidate | Current rationale |
 |---|---|
@@ -105,7 +105,7 @@ Current action: choose **2–3** of these for purchase and inspection.
 
 ## Decision gate for the first pilot
 
-**Source in process:** **Step 4 — Compare** → [Product comparison](discovery/iteration-01/product-comparison.md)
+**Source in process:** **Step 4 — Compare Candidates** → [Product comparison](discovery/iteration-01/product-comparison.md)
 
 Pilot selection begins after these four inputs are available:
 
