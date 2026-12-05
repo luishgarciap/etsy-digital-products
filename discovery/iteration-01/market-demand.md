@@ -6,28 +6,49 @@
 
 ---
 
-## Executive summary
+## Executive summary — 5 December 2026
 
-The six opportunities from [Step 1 — Define Opportunities](define-opportunities.md) provide the starting point. AI-assisted research generated initial search phrases, expanded them using RankHero and Etsy, and compared recorded estimates of search demand, competition and prices. Coffee and matcha menus, Spanish learning, occasion-specific invitations and cute/cozy colouring are among the directions worth checking further.
+**Decision:** which digital-product segments should we investigate first? Prioritise Christmas children's activities and colouring, then personalised school labels for the upcoming school season. Keep all six opportunities open. These are working priorities, not validated demand rankings.
 
-The initial 18-term shortlist is retained as historical exploration. The updated approach starts with current market signals as well as our ideas, prioritises digital buyer intent and seasonal timing, and uses Etsy's own data to validate the most promising searches. Direct Marketplace Insights results remain pending.
+**Current position:** first-party Etsy search volumes are pending; [Activity 2.2 — Competitors](competitors.md#current-commercial-shortlist) has verified reference listings for these segments. Run the first validation batch below; do not delay a small, reversible prototype solely to complete all six categories.
 
 ## How the demand research works
 
-**Purpose:** establish whether buyers search for our products. We collect demand (C1), listing counts (C2) and preliminary prices (C3), using the [criteria defined in Step 1](define-opportunities.md#evaluation-criteria). This is evidence collection, not scoring.
+Input: the six opportunities in [Step 1 — Define Opportunities](define-opportunities.md), buyer needs, current trends and product discoveries from Activity 2.2. Output: prioritised market segments and exact terms for competitor searches; evidence for C1, C2 and C3.
 
 ```mermaid
 flowchart TD
-    A["Generate initial search terms from ideas and market signals"] --> B["Discover related terms"]
-    B --> C["Compare available market indicators"]
-    C --> D["Prioritise searches for Etsy"]
-    D --> E["Check Etsy Marketplace Insights"]
-    E --> F{"Enough relevant evidence?"}
-    F -->|Further research| B
-    F -->|Yes| G["Prioritised market segments"]
+ A["Generate initial search terms"] --> B["Discover related terms"]
+ B --> C["Compare market indicators"]
+ C --> D["Prioritise searches for Etsy"]
+ D --> E["Check Etsy Marketplace Insights"]
+ E --> F["Prioritise segments for Activity 2.2"]
+ F -->|New product discoveries| A
 ```
 
-The sections below follow this sequence. Historical results are retained; new terms and priorities are provisional until validated.
+| Action | How | Output |
+|---|---|---|
+| Generate initial terms | Check current Etsy trend reports, upcoming events in target countries, partners' ideas and successful products | Dated seed terms with source and rationale |
+| Discover related terms | Etsy suggested searches, Marketplace Insights, RankHero or other accessible sources | Search register with distinct terms and intent |
+| Compare indicators | Record recent searches, listings, trend, digital relevance and prices; do not mix providers or time windows | Comparable evidence, gaps flagged |
+| Prioritise and validate | Use up to 15 free Etsy searches weekly; allocate by commercial potential, not equal category quotas | Direct Etsy counts and trend where available |
+| Prioritise segments | Compare demand, competing supply, digital relevance and launch window | Advance, revisit or defer, with reason |
+
+**Operating rules:** start with a small batch; use Etsy's actual 30-day counts as primary evidence. Search/listing ratio is a screening indicator, not conversion or sales. Inspect up to 20 organic search results for digital relevance and note sample size. Keep seasonal and evergreen segments separate; check language and geography, and record the remaining launch window. A term with missing evidence is a hypothesis, not a low-demand result. Advance a segment to Activity 2.2 when there is a credible demand signal and relevant digital offers; mark provisional when exact Etsy demand is pending.
+
+[Official Etsy Marketplace Insights guidance](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool) confirms 30-day search/listing data and 15 free weekly searches. [Etsy Fall/Winter 2026 trend report](https://www.etsy.com/seller-handbook/article/1521255894814) supports investigating personal gifts and celebrations; its underlying data are dated 14 September 2026 and are not December digital-product sales.
+
+### Current work queue
+
+| Priority | Segment | Why now | Next action |
+|---|---|---|---|
+| 1 | Christmas letter and children's printable activities (Colouring / Creative; faith crossover) | Immediate occasion; verified reference products with recent activity | Validate exact terms and compare competing letters/activities |
+| 2 | Editable school labels (Printable & Personalised Stickers) | Upcoming school buying season in target markets is a hypothesis; existing practical buyer need | Validate English and Portuguese terms separately; collect item reviews |
+| 3 | Small original colouring packs (Colouring / Creative) | Established reference model, usable year-round | Validate focused terms and test differentiated themes |
+| 4 | Christmas decorative stickers | Seasonal; reference is a digital planner bundle, not proof of printable sticker demand | Validate printable vs planner intent separately |
+| Later / parallel if capacity | Invitations, bilingual learning, café/bakery, other Catholic products | All remain open; avoid forcing a ranking without comparable data | Use the next search batch, prioritising actual buyer signals |
+
+The original research and detailed keyword evidence below are retained for traceability. Follow the current queue and [first validation batch](#proposed-first-validation-batch--15-searches), not the historical 18-term list.
 
 ## Generate initial search terms
 
@@ -215,7 +236,27 @@ Etsy's official guidance confirms 15 free searches per week, with results availa
 
 ### Etsy validation results
 
-**Status:** results pending. Add rows for the new 15-term batch; the historical 18 terms below remain available for follow-up. Record exact search, date, 30-day searches, listings, trend, related terms and evidence link. Record digital relevance and visible product prices separately. Do not equate searches or listings with sales.
+**Status:** results pending. Record the first batch here before continuing with historical terms.
+
+| First-batch search | Date | 30-day searches | 30-day listings | Trend | Digital relevance / sample | Source |
+|---|---|---:|---:|---|---|---|
+| `christmas coloring pages` | Pending | — | — | — | — | — |
+| `letter to santa coloring page` | Pending | — | — | — | — | — |
+| `mermaid coloring pages` | Pending | — | — | — | — | — |
+| `mandala coloring pages` | Pending | — | — | — | — | — |
+| `printable christmas stickers` | Pending | — | — | — | — | — |
+| `editable school labels` | Pending | — | — | — | — | — |
+| `etiquetas escolares canva` | Pending | — | — | — | — | — |
+| `printable christmas gift tags` | Pending | — | — | — | — | — |
+| `nativity activity printable` | Pending | — | — | — | — | — |
+| `nativity coloring pages` | Pending | — | — | — | — | — |
+| `new years eve invitation 2027` | Pending | — | — | — | — | — |
+| `christmas party invitation template` | Pending | — | — | — | — | — |
+| `spanish alphabet coloring pages` | Pending | — | — | — | — | — |
+| `bilingual christmas activities` | Pending | — | — | — | — | — |
+| `recipe cost calculator spreadsheet` | Pending | — | — | — | — | — |
+
+Historical follow-up: the historical 18 terms below remain available for follow-up. Record exact search, date, 30-day searches, listings, trend, related terms and evidence link. Record digital relevance and visible product prices separately. Do not equate searches or listings with sales.
 
 | Search | Date | Etsy searches (30 days) | Etsy listings | Trend / related terms | Evidence link |
 |---|---|---:|---:|---|---|
