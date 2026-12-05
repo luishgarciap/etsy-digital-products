@@ -14,7 +14,9 @@
 
 Item ratings are Etsy's recency-weighted ratings, not arithmetic means. Shop sales are cumulative across products. Etsy's Bestseller badge signals high sales volume over six months, not exact item sales. Latest visible review means latest among the displayed sample, not necessarily the actual latest review.
 
-## Discovery log — 5 December 2026
+## Discovery log
+
+**Observation date:** 5 December 2026.
 
 Direct listing rechecks used the five URLs above. Follow-up public web searches used the exact queries below. This is not a systematic in-account Etsy search; positions, total results and digital relevance sample counts were not captured.
 
