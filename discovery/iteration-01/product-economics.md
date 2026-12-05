@@ -16,7 +16,7 @@ The shop is UK-based. Shared Etsy fees are in [Economics Baseline](../../knowled
 
 ## Current market-price signals
 
-These are market screening medians, not recommended prices.
+These market screening medians provide price benchmarks for comparison.
 
 | Opportunity | Current price signal |
 |---|---:|
@@ -60,7 +60,7 @@ We should collect this from direct product inspection and our first creation tes
 
 ## Economic rule for the pilot
 
-Do not choose a product because its price or search volume looks attractive in isolation.
+Select products using the combined evidence on price, demand, creation effort, reuse and support.
 
 Choose a product where we can plausibly achieve:
 
