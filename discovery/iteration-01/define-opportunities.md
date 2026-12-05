@@ -6,9 +6,9 @@
 
 ## Executive summary
 
-The project partners developed six digital-product directions through discussions, creative interests, practical experience and initial market exploration. Iteration 01 investigates these directions to choose the first product family and a manageable Etsy pilot. The UK shop has already been created.
+The project partners developed six digital-product directions through discussions, creative interests, practical experience and initial market exploration. Iteration 01 investigates these directions to choose promising product opportunities and a manageable set of products for an Etsy pilot. The UK shop has already been created.
 
-**Business question:** Which digital-product family and first product should we test on Etsy, given buyer demand, competition, differentiation, selling price and creation effort?
+**Business question:** Which digital-product opportunities should we pursue on Etsy, and which products should we select for initial market validation?
 
 ## Inputs and origin
 
@@ -29,9 +29,11 @@ The starting point was the partners' aim to develop a digital-products business.
 
 The initial business choices concerned the sales channel, operating base and product direction. The partners agreed on Etsy on 14 November, subject to market evidence; on 16 November they agreed to operate from the UK. The UK shop has since been created. See [Strategic decisions](../../decisions/strategic-decision-log.md). Product choice remains the active decision.
 
-The six directions create several possible paths: launch a focused invitation, a business template, a learning resource, a faith product, a colouring product or a sticker product. Each path requires different artwork, content, editing and production effort. The first pilot must therefore identify both a **product family** and a **specific product** that can test its commercial potential.
+The six directions create several possible paths: launch a focused invitation, a business template, a learning resource, a faith product, a colouring product or a sticker product. Each path requires different artwork, content, editing and production effort. The first pilot will identify one or more product families and the specific products to test, according to the research findings and available resources.
 
-Two levels of choice follow from these alternatives: which product direction is commercially credible, and which specific product provides a useful first test. This explains the wording of the business question and the evidence required to answer it. The question is the working formulation of the partners' objective and candidate set. The following criteria determine the comparison:
+The business question brings together two decisions: which opportunities are commercially credible and which products provide useful initial tests. It guides the market research and comparison. Other business questions may concern buyer segments, sales growth or profitability, depending on the stage of the project. Subsequent iterations may retain, refine or replace the question in light of the evidence. The pilot hypotheses will be defined during [Step 5](pilot-decision.md).
+
+The following criteria determine the comparison:
 
 | Criterion | Evidence to collect |
 |---|---|
