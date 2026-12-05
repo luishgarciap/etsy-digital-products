@@ -26,6 +26,8 @@ flowchart TD
     I -->|Stop| M["End Etsy business project"]
 ```
 
+*Figure 1. Business decision process.*
+
 ### How the process works
 
 The process starts with product ideas from the project partners, their interests and experience, and preliminary market observations. We organise these into opportunities and define the business decision that the investigation must support. Market research then explores buyer search terms, checks demand and competing offers, examines buyer reviews and estimates economics. Each working document explains the sources, methods and selection criteria used to produce its findings. Assessment identifies credible directions; comparison brings specific product candidates together using common criteria.
@@ -41,6 +43,8 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 ## Current position — Iteration 01
 
 **Shop:** created in the UK. **Current work:** Step 2 — Research Market; [Step 3 — Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) and [Step 4 — Compare Candidates](discovery/iteration-01/product-comparison.md) have preliminary findings for the six opportunities. **Pilot selection:** pending.
+
+**Table 1. Iteration status and working documents**
 
 | Step | Status | Working document |
 |---|---|---|
