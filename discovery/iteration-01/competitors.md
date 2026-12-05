@@ -37,8 +37,6 @@ These are reference products, not our product candidates. See [source snapshots,
 
 Reuse market search and listing-count evidence from Activity 2.1. Record each reference listing once, linking to it from review analysis and product briefs. Pass comparable prices, observed requirements and reuse ideas to [Activity 2.3 — Product Economics](product-economics.md#evidence-collected), where we test our own production and economics.
 
-Commercial performance and product quality are the two factors for selecting reference products. C1–C5 evaluate our own opportunities and product candidates in Steps 3–4, not the competitors here.
-
 ### Operating procedure
 
 ```mermaid
