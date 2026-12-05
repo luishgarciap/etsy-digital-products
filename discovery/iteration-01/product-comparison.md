@@ -22,6 +22,8 @@ Compare the concepts against the five criteria from [Step 1 — Define Opportuni
 
 The matrix applies [C1–C5](define-opportunities.md#evaluation-criteria) to each product concept using the evidence from [Step 3 — Assess Opportunities](opportunity-assessment.md) and the three research activities. The figures are historical keyword indicators, with source rechecks where recorded. Proposed design features, costs and production assumptions need validation. The current view records research priority; final ranking and selection require sufficient evidence across the five criteria.
 
+**Table 1. Product candidate comparison against C1–C5**
+
 | Candidate | C1 — Buyer demand | C2 — Competition and differentiation | C3 — Economics | C4 — Production feasibility | C5 — Repeatability | Current view |
 |---|---|---|---|---|---|---|
 | Café / matcha menu | `matcha menu` ~4.4k monthly (recorded) [[25]](../../knowledge/references.md#ref-25) | 191 reported listings; proposed distinct menu style; digital relevance pending | $6.85 recorded median; GBP contribution pending | Editable Canva layout; timed test pending | Matching menus and business assets; variant time pending | Prioritise validation |
@@ -36,6 +38,8 @@ The matrix applies [C1–C5](define-opportunities.md#evaluation-criteria) to eac
 
 These concepts originate in the [seasonal search indicators and product ideas](market-demand.md#seasonal-product-ideas). Apply the same five criteria; timing adds urgency to checking the evidence.
 
+**Table 2. Seasonal product candidate comparison**
+
 | Candidate | C1 — Buyer demand | C2 — Competition and differentiation | C3 — Economics | C4 — Production feasibility | C5 — Repeatability | Current view |
 |---|---|---|---|---|---|---|
 | Christmas menu mini-suite | ~14.8k searches recorded [[101]](../../knowledge/references.md#ref-101) | ~11.1k listings reported; coordinated seasonal layouts | $6.25 historical median; contribution pending | Canva build time and usability pending | Reuse menu layouts for future events | December timing; check current demand |
@@ -47,6 +51,8 @@ These concepts originate in the [seasonal search indicators and product ideas](m
 ## Product scorecard — pending evidence
 
 Apply the [scoring method in Step 1](define-opportunities.md#how-we-score-products) after agreeing the targets and weights. The table below is a template, not a ranking. Add one row per candidate selected for detailed assessment, including seasonal products where relevant.
+
+**Table 3. Product candidate scorecard**
 
 | Product | C1 | C2 | C3 | C4 | C5 | Total / 25 | Evidence and reason |
 |---|---|---|---|---|---|---|---|
