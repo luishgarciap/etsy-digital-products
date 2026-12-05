@@ -1,83 +1,129 @@
 # Etsy Digital Products — Decision Dashboard
 
-**Goal:** choose and validate a small set of digital products that have real buyer demand, workable competition, acceptable economics and a repeatable creation process.
+**Goal:** choose and validate a small set of digital products with buyer demand, workable competition, viable economics and a repeatable creation process.
 
-## Where we are now
+## Decision process
 
-| Item | Status |
-|---|---|
-| Etsy shop | **Created in the UK** |
-| Discovery iteration | **Iteration 01 — INVESTIGATE** |
-| Product categories | **6 under investigation** |
-| Pilot product | **Not selected yet** |
-| Immediate decision | **Choose 2–3 competitor products to inspect, validate the 18 selected searches in Etsy Marketplace Insights, then select the first product to build** |
+```mermaid
+flowchart TD
+    A[1. FRAME<br/>Define opportunities and decision question] --> B[2. INVESTIGATE<br/>Demand + competitors + economics]
+    B --> C[3. SYNTHESISE / REFINE<br/>Assess the evidence]
+    C --> D[4. COMPARE<br/>Compare candidate product models]
+    D --> E[5. DECIDE<br/>Select pilot]
+    E --> F[6. IMPLEMENT / PILOT<br/>Build and launch]
+    F --> G[7. MEASURE<br/>Collect market and production evidence]
+    G --> H[8. LEARN<br/>Interpret results]
+    H --> I{9. OUTCOME}
+    I -->|More evidence needed| J[NEXT ITERATION]
+    J --> A
+    I -->|Evidence supports expansion| K[OPERATE / EXPAND]
+    I -->|Direction changes| L[PIVOT]
+    I -->|Evidence is weak| M[STOP]
+```
 
-## Process and current status
+### How to read the process
 
-Follow the files in this order.
+1. **Frame** defines the opportunities and the decision we need to make.
+2. **Investigate** collects demand, competitor and economic evidence.
+3. **Synthesise / Refine** turns that evidence into a smaller, clearer set of credible opportunities.
+4. **Compare** puts the strongest product models side by side.
+5. **Decide** selects the first pilot.
+6. **Implement / Pilot** creates and launches the selected product.
+7. **Measure** captures buyer behaviour, sales, fees and production effort.
+8. **Learn** converts the pilot results into business learning.
+9. **Outcome** determines the next move: expand, run another iteration, pivot or stop.
 
-| Step | Status | Open | What we need from it |
-|---|---|---|---|
-| **1. Frame** | ✅ Done | [Opportunity frame](discovery/iteration-01/opportunity-frame.md) | What categories are in scope |
-| **2. Demand** | 🟡 In progress | [Market & demand](discovery/iteration-01/market-demand.md) | Which searches show demand and manageable competition |
-| **3. Competitors** | 🟡 In progress | [Competitors](discovery/iteration-01/competitors.md) | Which shops/products are worth learning from |
-| **4. Economics** | 🟡 In progress | [Product economics](discovery/iteration-01/product-economics.md) | Price and production-effort implications |
-| **5. Assess** | 🟡 Preliminary | [Opportunity assessment](discovery/iteration-01/opportunity-assessment.md) | Which opportunities remain credible |
-| **6. Compare** | 🟡 Preliminary | [Product comparison](discovery/iteration-01/product-comparison.md) | Side-by-side decision view |
-| **7. Decide pilot** | ⬜ Pending | [Pilot decision](discovery/iteration-01/pilot-decision.md) | Select first product family and pilot products |
-| **8. Build / measure / learn** | ⬜ Pending | [Pilot plan](discovery/iteration-01/pilot-plan.md) · [Measurement](discovery/iteration-01/measurement.md) · [Learning](discovery/iteration-01/learning-review.md) | Run the test and learn from real buyers |
+A new iteration starts with a **new decision question** and reuses the evidence already collected.
 
 [Full process map](process-map.md)
 
-## Six opportunities still in play
+## Where we are now
 
-| Opportunity | Why it is still a candidate | Main question |
-|---|---|---|
-| **Invitations / celebrations** | Very large demand; specialist and event-specific niches exist | Which occasion/niche avoids the worst generic competition? |
-| **Café / gastronomy / bakery** | Some searches show focused demand and higher typical prices than low-cost printables | Is a simple menu or a small coordinated business kit the better first product? |
-| **Bilingual children / family learning** | Strong search signals in Spanish-learning products and reusable content structures | Can we create useful, accurate products without excessive content/QA effort? |
-| **Catholic / faith-based** | Clear use cases around prayer, sacraments, children and activities | Which focused product solves a real buyer need at useful value? |
-| **Colouring / creative** | Strong demand in cute/cozy colouring and several proven product models | Can original art justify the production effort? |
-| **Printable & personalised stickers** | Broad market plus narrower personalised, kawaii, bookish and faith directions | Which sticker sub-niche gives the best demand/differentiation/production balance? |
+**Current stage:** Steps **2–4 — Investigate, Synthesise and Compare**.
 
-## Products worth buying for direct inspection
-
-These are **research purchases**, not pilot selections.
-
-| Product | Category | Why buy it |
-|---|---|---|
-| [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) | Stickers / personalisation | See the real Canva-editable delivery, instructions and print layout |
-| [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) | Stickers × faith | See how a small themed printable sticker set is packaged and valued |
-| [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) | Invitations / seasonal | Study hand-drawn art turned into an editable digital invitation |
-| [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) | Café | Inspect a practical Canva business product |
-| [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) | Colouring | Inspect the small-catalogue, original hand-drawn model |
-
-More candidates and evidence: [Competitors](discovery/iteration-01/competitors.md).
-
-## Products worth considering creating now
-
-Current seasonal / near-term hypotheses:
-
-| Candidate | Why it is interesting now |
+| Item | Current status |
 |---|---|
-| **Christmas menu mini-suite** | Current seasonal demand + simple Canva production + higher price signal than many printables |
-| **Hand-drawn New Year's Eve invitation** | Focused seasonal search + direct fit with sketch → AI/Canva workflow |
-| **Personalised Christmas colouring page / placemat** | Strong Christmas-colouring demand; personalisation may distinguish a compact product |
-| **Nativity colour-and-stick activity** | Crosses Catholic × Colouring × Stickers; exact keyword demand still needs validation |
-| **January personalised name / school labels** | Clear practical use; editable Canva workflow; relevant January/back-to-school window |
+| Etsy shop | **Created in the UK** |
+| Discovery iteration | **Iteration 01** |
+| Opportunity frame | **Complete** |
+| Product opportunities | **6** |
+| Demand research | **In progress** |
+| Competitor research | **In progress** |
+| Economics | **In progress** |
+| Pilot selection | **Pending** |
+| Immediate work | **Validate 18 Etsy searches + inspect 2–3 representative products + compare creation effort** |
 
-## Next three actions
+## Opportunity set
 
-1. **Validate the 18 selected searches in Etsy Marketplace Insights** → [Market & demand](discovery/iteration-01/market-demand.md#etsy-marketplace-insights--18-searches).
-2. **Buy 2–3 research products** from the shortlist and record what the buyer actually receives → [Competitors](discovery/iteration-01/competitors.md#research-purchase-shortlist).
-3. **Choose one product family for the first pilot** → [Product comparison](discovery/iteration-01/product-comparison.md) → [Pilot decision](discovery/iteration-01/pilot-decision.md).
+**Source in process:** **Step 1 — Frame** → [Opportunity frame](discovery/iteration-01/opportunity-frame.md)
+
+| Opportunity | Current focus |
+|---|---|
+| **Invitations / celebrations** | Wedding, birthday, baby shower, sacramental and seasonal invitations; coordinated suites |
+| **Café / gastronomy / bakery** | Menus, price lists and small business template families |
+| **Bilingual children / family learning** | Spanish-English learning resources and reusable content structures |
+| **Catholic / faith-based** | Prayer, sacraments, children, activities and faith-related crossovers |
+| **Colouring / creative** | Cute/cozy colouring and small original-art product families |
+| **Printable & personalised stickers** | Personalised/name, kawaii, bookish, faith and activity sticker niches |
+
+Cross-category opportunities identified during framing include **Catholic × Invitations**, **Catholic × Stickers**, **Catholic × Colouring**, **Stickers × Colouring** and **Stickers × Personalisation**.
+
+## Current demand work
+
+**Source in process:** **Step 2 — Investigate / Demand** → [Market & demand](discovery/iteration-01/market-demand.md)
+
+The next Etsy Marketplace Insights work covers **18 selected searches** across the six opportunities.
+
+[Open the 18-search table](discovery/iteration-01/market-demand.md#etsy-marketplace-insights--18-searches)
+
+## Products selected for direct inspection
+
+**Source in process:** **Step 2 — Investigate / Competitors** → [Competitors](discovery/iteration-01/competitors.md#research-purchase-shortlist)
+
+| Product | Model | Research value |
+|---|---|---|
+| [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) | Editable Canva labels | Delivery, editability and print layout |
+| [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) | Small themed printable sticker set | Content quantity, file structure and perceived value |
+| [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) | Original hand-drawn colouring | Production scope and original-art product model |
+| [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) | Practical Canva business template | Editing workflow and product-family potential |
+| [InvitationDesignStd — Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) | Coordinated editable suite | Theme reuse and higher-value bundle structure |
+| [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) | Hand-drawn seasonal invitation | Sketch/artwork → editable digital product workflow |
+
+Current action: choose **2–3** of these for purchase and inspection.
+
+## Product hypotheses for the current seasonal window
+
+**Source in process:** **Steps 2–4 — Demand + Competitors + Comparison** → [Market & demand](discovery/iteration-01/market-demand.md#current-seasonal-window) · [Product comparison](discovery/iteration-01/product-comparison.md#immediate-seasonal-candidates)
+
+| Candidate | Current rationale |
+|---|---|
+| **Christmas menu mini-suite** | Seasonal menu demand + Canva-friendly production |
+| **Hand-drawn New Year's Eve invitation** | Focused seasonal search + direct fit with sketch/AI/Canva workflow |
+| **Personalised Christmas colouring page / placemat** | Strong Christmas-colouring demand + compact personalised format |
+| **Nativity colour-and-stick activity** | Catholic × Colouring × Stickers crossover |
+| **January personalised name / school labels** | Practical personalisation use case + January/back-to-school timing |
+
+## Decision gate for the first pilot
+
+**Source in process:** **Step 4 — Compare** → [Product comparison](discovery/iteration-01/product-comparison.md)
+
+Pilot selection begins after these four inputs are available:
+
+- [ ] Etsy Marketplace Insights results for the 18 selected searches;
+- [ ] direct inspection of 2–3 representative products;
+- [ ] one creation-time test using our sketch / AI / Canva workflow;
+- [ ] UK economics estimate for the leading candidates.
+
+Then continue to [Pilot decision](discovery/iteration-01/pilot-decision.md).
 
 ## Operating baseline
 
+**Source in process:** shared knowledge used across every step.
+
 - **Shop base:** United Kingdom.
 - **Initial channel:** Etsy.
-- **Market:** international; product choice follows demand rather than shop location.
-- **Production:** digital only.
+- **Market:** international.
+- **Production:** digital products.
 - **Creation model:** original idea / sketch → AI-assisted refinement where useful → Canva layout/personalisation → QA → Etsy delivery.
 
 [Platform](knowledge/platform-baseline.md) · [Economics](knowledge/economics-baseline.md) · [Risks](knowledge/risk-baseline.md) · [Decisions](decisions/strategic-decision-log.md) · [References](knowledge/references.md)
