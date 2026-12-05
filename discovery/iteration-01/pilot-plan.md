@@ -10,15 +10,19 @@
 
 Build and launch: pending pilot selection. The selected products, intended buyers and test scope will be taken from the pilot decision.
 
-## Inputs and method
+## How the pilot is designed and launched
 
-Use the [pilot decision](pilot-decision.md), [platform baseline](../../knowledge/platform-baseline.md), [UK economics](../../knowledge/economics-baseline.md) and [risks](../../knowledge/risk-baseline.md). Design the experiment for each hypothesis agreed in the pilot decision. Specify the data source, measurement method, success criterion, minimum evidence and observation period before launch. Create the original artwork/content, configure delivery, test the files, publish the listings and record launch details.
+Use the selected products and hypothesis IDs from [Pilot decision](pilot-decision.md), with the [platform](../../knowledge/platform-baseline.md), [economics](../../knowledge/economics-baseline.md) and [risk](../../knowledge/risk-baseline.md) guidance. For each hypothesis, specify the product, test procedure, source of data, success threshold, minimum evidence and observation period before launch.
+
+For example, a production-time hypothesis can be tested by timing a complete creation cycle, including artwork, editing, export and quality checks. A conversion hypothesis requires a defined traffic denominator and sufficient observations at the proposed price. A claim about the effect of a design feature requires a suitable comparison, with other material differences recorded.
+
+Create and test the products using the agreed procedure. Record each listing ID, version, price and publication date, then use the measurement register during the pilot. The partners approve the experiment and criteria before publication.
 
 ## Pilot scope
 
 | Item | Plan |
 |---|---|
-| Product family | TBD |
+| Product families | TBD |
 | Product(s) | TBD |
 | Buyer / use case | TBD |
 | Search term(s) | TBD |
