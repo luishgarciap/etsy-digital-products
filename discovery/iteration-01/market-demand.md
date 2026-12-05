@@ -256,7 +256,7 @@ Reference listings to investigate in [Activity 2.2 — Competitors](competitors.
 
 Original Santa letter and recipe calculator screenshots: [Etsy research evidence folder](https://chatgpt.com/library/d/6b142922262081918f70ed8b4dfd9410) in the user's ChatGPT Library.
 
-**First communion activity:** 7 searches, 9.5k results and Very low conversion. No strong conversion signal among the nine related terms supplied. Baptism gift (13.3k searches, 277.4k results, Typical conversion) is broad; digital relevance requires checking. Two printable activity products were identified at £2.54 and £3.38. Review the annual demand trend before deciding whether to pursue the seasonal product type. [Full search evidence](evidence/first-communion-activity.md).
+**First communion activity:** 7 searches, 9.5k results and Very low conversion. No strong conversion signal among the nine related terms supplied. Baptism gift (13.3k searches, 277.4k results, Typical conversion) is broad; digital relevance requires checking. Two printable activity products were identified at £2.54 and £3.38. The annual chart shows modest peaks in March–April (about 30–31 searches) and September (about 25); the screenshot header shows 139 searches and 10.7k results, inconsistent with the detailed report. Current evidence suggests weak demand for this exact term. [Full search evidence](evidence/first-communion-activity.md).
 
 ### Result
 
