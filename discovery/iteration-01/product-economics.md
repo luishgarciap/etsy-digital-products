@@ -6,13 +6,13 @@
 
 ---
 
-## Decision use
+## Executive summary
 
-This file answers:
+The recorded invitation and café search medians are generally higher than those for colouring, learning resources and stickers. The economic comparison remains preliminary until candidate-level prices, creation time, support and contribution have been estimated using UK Etsy fees.
 
-**Can a candidate make economic sense once price, creation effort, reuse and support are considered?**
+## Inputs and method
 
-The shop is UK-based. Shared Etsy fees are in [Economics Baseline](../../knowledge/economics-baseline.md).
+Use the historical price estimates from [Market & demand](market-demand.md), observed digital-product formats and prices from [Competitors](competitors.md), and the [UK fee baseline](../../knowledge/economics-baseline.md). Market prices are recorded in their source currencies; model candidate costs and contribution in GBP using a dated exchange rate where needed. Estimate time and support from our own creation tests and product inspection. Calculate contribution as selling price less Etsy charges and other variable costs; compare creation effort, reuse and potential sales separately.
 
 ## Current market-price signals
 
@@ -29,7 +29,7 @@ These market screening medians provide price benchmarks for comparison.
 
 Current seasonal benchmarks: **Christmas menu ~$6.25** and **New Year's Eve invite ~$7.99**. [[101]](../../knowledge/references.md#ref-101) [[102]](../../knowledge/references.md#ref-102)
 
-## What matters more than price alone
+## Product-model economics
 
 | Product model | Economic advantage | Main risk |
 |---|---|---|
@@ -58,12 +58,6 @@ We should collect this from direct product inspection and our first creation tes
 | Original colouring product | | | | | |
 | Editable labels / small sticker set | | | | | |
 
-## Economic rule for the pilot
-
-Select products using the combined evidence on price, demand, creation effort, reuse and support.
-
-Choose a product where we can plausibly achieve:
-
-**buyer value + manageable creation time + asset reuse + acceptable UK Etsy fees + room for related products.**
+The completed candidate estimates feed [Opportunity assessment](opportunity-assessment.md) and [Product comparison](product-comparison.md).
 
 [Next: Opportunity assessment →](opportunity-assessment.md)
