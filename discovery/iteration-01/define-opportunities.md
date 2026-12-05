@@ -14,6 +14,8 @@ The project partners developed six digital-product directions through discussion
 
 The partners identified five initial product directions through their interests, experience and preliminary market exploration. They agreed to investigate recurring demand, unmet buyer needs and buyer feedback, including the potential to develop original artwork from simple sketches using AI-assisted tools. Further market exploration led to the addition of printable and personalised stickers as a sixth opportunity.
 
+**Table 1. Product opportunities and rationale**
+
 | Opportunity | Origin and rationale for investigation | Examples to explore |
 |---|---|---|
 | Invitations / celebrations | Partners' interest in invitations for celebrations, including baby showers and Catholic occasions | Birthdays, baby showers, weddings, First Communion, baptism, coordinated stationery |
@@ -43,6 +45,8 @@ The five criteria follow from the business question: we need evidence of buyer i
 
 Each activity contributes a distinct part of the evidence. Read across a row to see how a criterion is supported; read down a column to see what an activity collects. A dash means the activity does not collect separate evidence for that criterion.
 
+**Table 2. Evidence collected by activity and evaluation criterion**
+
 | Criterion | [Activity 2.1 — Market & Demand](market-demand.md#evidence-collected) | [Activity 2.2 — Competitors](competitors.md#evidence-collected) | [Activity 2.3 — Product Economics](product-economics.md#evidence-collected) |
 |---|---|---|---|
 | **C1 — Buyer demand** | Buyer need; search counts over a stated period; trends, seasonality and relevance to digital products | — | — |
@@ -60,6 +64,8 @@ See the [research activity–criterion map](../../process-map.md#research-eviden
 ## How we score products
 
 **Proposed method — to be agreed by the partners before scoring.** Step 3 assesses broad opportunities; Step 4 scores specific products.
+
+**Table 3. Product evaluation scoring criteria**
 
 | Criterion | 1 — Poor | 3 — Acceptable | 5 — Strong |
 |---|---|---|---|
