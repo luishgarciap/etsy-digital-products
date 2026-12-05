@@ -12,7 +12,15 @@ Evaluation: pending measured results.
 
 ## Inputs and method
 
-Compare the [pilot decision](pilot-decision.md) hypotheses and success measures with the [measured results](measurement.md). Identify the buyer, economic and production findings, and the factors that may explain the results. Use this evaluation to support the next business decision.
+Compare the [pilot decision](pilot-decision.md) hypotheses and success measures with the [measured results](measurement.md). Assess each hypothesis against the agreed criteria and the quantity and quality of the evidence. Record whether the evidence supports it, contradicts it or remains inconclusive. Identify the implications for the business question and any material uncertainty. Use this evaluation to support the next business decision.
+
+## Hypothesis evaluation
+
+| Hypothesis ID | Success criterion | Observed evidence | Conclusion | Implication / further evidence needed |
+|---|---|---|---|---|
+| H1 | TBD | TBD | Pending | TBD |
+
+Conclusions: **Supported**, **Rejected** (evidence contradicts the hypothesis), or **Inconclusive** (insufficient evidence). For example, very low traffic can leave a conversion hypothesis inconclusive.
 
 ## Decision questions after the pilot
 
