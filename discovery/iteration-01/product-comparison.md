@@ -1,6 +1,6 @@
 # Iteration 01 — Product Comparison
 
-**Step 5: COMPARE — preliminary**
+**Step 4: COMPARE CANDIDATES — preliminary**
 
 [Home](../../README.md) · [Assessment](opportunity-assessment.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Pilot decision](pilot-decision.md)
 
