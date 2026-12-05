@@ -208,7 +208,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 |  | `editable school labels` | Test demand for editable labels; no data. |
 |  | `printable bookish stickers` | Test a specific sticker niche; no data. |
 
-**Result:** 13 searches measured so far, including `bakery order form template`, discovered through Etsy related searches. Two searches remain. Proposed tests: `cute coloring pages` and `etiquetas escolares editáveis`; `catholic prayer card` and `portuguese english flashcards` remain alternatives. Preserve all promising related terms for competitor research and future direct validation.
+**Result:** 13 searches completed: ten from the original selection, plus `princess stickers`, `bakery price list template` and `bakery order form template`. The partners ended the batch with two searches unused. Defer the five untested original terms and other candidates to future research.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
@@ -284,25 +284,39 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 ### Result
 
-13 of 15 searches measured.
+13 searches measured; first batch complete.
 
 ## 5. Identify market segments for competitor research
 
-Compare Etsy searches, competing listings, conversion ratings, digital relevance and trends in Table 10. Group related search terms by product type and buyer need. Select the product types worth investigating in [Activity 2.2 — Competitors](competitors.md), with the search terms, market evidence and any competitor listings discovered during the searches.
+Compare the 13 direct Etsy results in Table 10 with the related-search evidence in section 4 and its linked records. Consider demand, competition, conversion, digital-product relevance, seasonality and observed product models. Use Etsy figures in preference to the earlier RankHero estimates. Compare the 30-day detailed views consistently; preserve the differing overview totals in the evidence files.
 
 ### Market segments
 
-Complete after Etsy validation.
-
 **Table 11. Market segments for competitor research**
+
+Market evidence is shown as searches / search results / conversion. Related-search figures are not independent exact-search observations. Displayed prices are listing prices, not verified revenue, and conversion ratings are qualitative.
 
 | Opportunity | Product type / buyer need | Search terms | Market evidence | Reference listings to investigate | Research decision |
 |---|---|---|---|---|---|
-| | | | | | |
+| Café / Gastronomy / Bakery | Home bakery business tools: order forms, coordinated stationery, costing and tracking | `bakery order form template`; `recipe cost calculator spreadsheet`; `bakery menu template`; `price list template`; `business expense tracker` | Direct: order forms 111 / 6.2k / Very high; costing 262 / 5.4k / Low. Related: bakery menu 174 / 9.1k / High; price list 1.2k / 26.9k / High; expense tracker 446 / 38.3k / Very high. Selected bundle cards £12–£24. | [Order forms](evidence/bakery-order-form-template.md); [costing](evidence/recipe-cost-calculator-spreadsheet.md); [price lists](evidence/bakery-price-list-template.md). ShopRShop, SaltAirEdits, SavvyandThriving, HibaDesignau, HeyMorning, intentionalmamaco, ProjectPismo. | Proposed first wave |
+| Colouring / Creative; Printable & Personalised Stickers | Original illustrated collections: children's colouring, princess/fairytale stickers; separate adult colouring models | `mermaid coloring pages`; `princess stickers`; `cute coloring pages`; `printable princess stickers`; `adult coloring book`; `coloring pages for kids`; `coloring pages for adults` | Direct: mermaids 221 / 8.2k / High, 18 of 20 cards indicate digital/printable; median purchase range £0.69–£0.85. Princesses 394 / 35.8k / High, only 4 digital-file cards among 20. Related: adult colouring 6.2k / 178k / High; children's colouring pages 1.8k / 387.4k / High. | [Mermaids](evidence/mermaid-coloring-pages.md); [princesses](evidence/princess-stickers.md). QuirkyFindsPH, ItsGigil, PrintablePaperPlane, AnnDesignHomeDecor, TheCreativePrintAu, EvvaDigitalStore. | Proposed first wave; compare formats and price pressure |
+| Printable & Personalised Stickers | Reading journals, book trackers and digital planner stickers | `reading journal printable`; `digital planner stickers`; `printable planner stickers`; `printable bookish stickers` | Direct: bookish stickers 17 / 23.4k / Very low. Related: reading journal 2.7k / 45.2k / Very high; digital planner stickers 3.1k / 231.6k / Very high; printable planner stickers 2k / 156.3k / High. Related journal product demand needs direct listing research. | [Bookish stickers](evidence/printable-bookish-stickers.md). DigitalCamyArts, MomentsOfGlamour, NexaPrintable, DaynaAshfortStudio; discover actual journal sellers separately. | Proposed first wave; exploratory related-term leads |
+| Invitations / Celebrations | Baby shower games, new baby cards and coordinated event collections | `baby shower games`; `new baby card`; `baby shower card`; `baby shower invitation template`; `baby shower welcome sign`; `wedding menu template` | Direct: invitation template 3k / 361.9k / Very low; median purchase £3.47–£4.24. Related: games 24.3k / 302.8k / High; new baby card 7.2k / 61.6k / Very high; baby shower card 7.3k / 308k / Very high. Check digital share; interactive websites are a separate model. | [Baby shower](evidence/baby-shower-invitation-template.md). FreyaEvents, DesignItFor, HoneydesignStore, BigDayOut; find game and card specialists separately. | Proposed second wave |
+| Colouring / Creative; Invitations / Celebrations | Seasonal Christmas activity packs and Santa letters | `letter to santa coloring page`; `christmas coloring pages`; `santa letter template` | Direct: Santa letter 163 / 8k / Very high; related Christmas colouring 10.6k / 72.7k / Very high; Santa template 3.5k / 26.3k / Very high. Strong seasonal demand; current Christmas launch window is short. | YourFrugalFriend, CreamartiPrintable, MNLPrintsShop (observations in section 4). | Seasonal research; plan ahead for 2027 unless a feasible immediate release emerges |
+| Bilingual Children / Family Learning; Printable & Personalised Stickers | Learning resources and editable school labels, including Portuguese variants | `spanish alphabet`; `spanish alphabet poster`; `spanish alphabet chart`; `printable spanish flashcards`; `editable school labels`; `etiquetas escolares editáveis`; `portuguese english flashcards` | Direct: alphabet 191 / 8.3k / Low; school labels 14 / 43.2k / Very low, July–August peak. Related: alphabet poster 55 / 6.2k / High; chart 34 / 6.9k / Very high. Portuguese demand not measured; global trend is not evidence of Brazilian demand. | [Alphabet](evidence/spanish-alphabet.md); [labels](evidence/editable-school-labels.md). MyLamaMoon, LarkPrintables, BeautifulAndChosen, Kumii369, elandesignsStudioCo, theessentialdigital. | Keep open; test specific digital products and localisation |
+| Catholic / Faith-based | Faith learning resources, prayer cards and sacramental activities | `first communion activity`; `catholic prayer card`; `first communion printable` | Direct: communion activity 7 / 9.5k / Very low; modest annual peaks. No High/Very high related term in supplied suggestions. Prayer card not directly measured. | [Communion](evidence/first-communion-activity.md). IMMIClassroomCo, PixelClipCozy. | Keep open; focused exploratory research rather than broad review collection now |
+
+### Findings
+
+- Bakery tools offer a mix of practical needs, higher-priced bundles and complementary templates. Compare standalone order forms, coordinated Canva kits and operational spreadsheets; broader expense trackers are a related lead.
+- Original illustrations support reuse across colouring, stickers and labels. Mermaid colouring has directly observed digital relevance and High conversion; princess stickers have High conversion but mostly physical search results. Compare children's and adult formats separately.
+- Reading journals and digital planner stickers are promising discoveries through related searches. Find actual journal listings before comparing their commercial performance; do not transfer general search conversion to any individual product.
+- Baby shower games and cards have stronger conversion signals than invitation templates. Check digital relevance and compare products by use, including event bundles.
+- Seasonal Christmas products show strong conversion but a short current launch window. Educational products, Portuguese localisation and faith products need more targeted evidence.
 
 ### Result
 
-Table 11 will identify the product types, search terms, market evidence and reference listings to investigate in Activity 2.2 after completing the market comparison.
+The first market-research batch is complete (13 searches). Table 11 identifies seven product groups for [Activity 2.2 — Competitors](competitors.md), covering all six opportunities. Proposed first research wave: home bakery business tools, original illustrated collections, and reading journals/digital planner stickers. Investigate baby shower games/cards next; retain the seasonal, educational and faith groups for targeted research. This sequence is proposed for efficient competitor investigation; no launch products have been selected.
 
 ## Evidence collected
 
