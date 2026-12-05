@@ -227,6 +227,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `letter to santa coloring page` | 5 Dec 2026 | 163 | 8k | −46.9% | Very high | Not reported | 6 relevant printable-style products visible; full sample pending |
 | `recipe cost calculator spreadsheet` | 5 Dec 2026 | 262 | 5.4k | +23.6% | Low | Not enough data | 17 relevant spreadsheet titles; delivery not yet checked |
 | `first communion activity` | 5 Dec 2026 | 7 | 9.5k | Not reported | Very low | Not enough data | 2 relevant printable product titles supplied |
+| `editable school labels` | 5 Dec 2026 | 14 | 43.2k | +50.0% | Very low | Not enough data | 4 directly relevant editable labels; 2 adjacent digital products and 5 likely physical products |
 
 ### Findings
 
@@ -258,9 +259,11 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 **First communion activity:** 7 searches, 9.5k results and Very low conversion. No strong conversion signal among the nine related terms supplied. Baptism gift (13.3k searches, 277.4k results, Typical conversion) is broad; digital relevance requires checking. Two printable activity products were identified at £2.54 and £3.38. The annual chart shows modest peaks in March–April (about 30–31 searches) and September (about 25); the screenshot header shows 139 searches and 10.7k results, inconsistent with the detailed report. Current evidence suggests weak demand for this exact term. [Full search evidence](evidence/first-communion-activity.md).
 
+**Editable school labels:** 14 searches, 43.2k results, +50% growth and Very low conversion. The annual overview shows 397 searches and 49.7k results; retain this separately from the 30-day detailed report. Monthly searches peak in July (139) and August (93). Eleven supplied product cards mix physical and digital products, including four directly relevant editable school-label leads (£2.89–£5.99). Related terms `printable planner stickers` (2k searches, 156.3k results, High conversion) and `custom name stickers` (2.3k, 148.2k, Very high) merit further investigation; the latter is already in Table 9. [Full search evidence: monthly history, all 9 related terms and 11 product cards](evidence/editable-school-labels.md).
+
 ### Result
 
-5 of 15 selected searches measured.
+6 of 15 selected searches measured.
 
 ## 5. Identify market segments for competitor research
 
