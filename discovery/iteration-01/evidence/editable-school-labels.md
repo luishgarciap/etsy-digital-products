@@ -32,7 +32,7 @@ The overview shows different totals; its search period is not independently esta
 | Nov | 15 |
 | Dec (partial) | 0 |
 
-Demand peaks in July (139) and August (93), with a smaller rise in June (50). December is incomplete. The 12 monthly values total 371; this does not reconcile with the overview's 397. The pasted data are retained as supplied. Annual screenshot not yet accessible as an attachment.
+Demand peaks in July (139) and August (93), with a smaller rise in June (50). December is incomplete. The 12 monthly values total 371; this does not reconcile with the overview's 397. The pasted data are retained as supplied. **Figure 1. Annual search trend.** [Original screenshot in evidence folder](https://chatgpt.com/library/d/6b142922262081918f70ed8b4dfd9410), file `editable-school-labels-12-months.webp`.
 
 ## Related searches
 
