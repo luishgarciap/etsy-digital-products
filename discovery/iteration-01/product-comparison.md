@@ -6,9 +6,15 @@
 
 ---
 
-## Current candidate models
+## Executive summary
 
-This is the **preliminary decision view**. Ranking follows the Etsy Marketplace Insights results and direct product inspection.
+Café/matcha menus and focused invitations are promising validation candidates; Spanish learning has an unusually strong screening estimate, and the other directions offer distinct buyer needs and production approaches. Candidate ranking and pilot selection are pending.
+
+## Inputs and method
+
+Translate each direction in the [opportunity assessment](opportunity-assessment.md) into a specific product model using [demand](market-demand.md), [representative products](competitors.md) and [economics](product-economics.md). Compare buyer demand, relevant competition, price, differentiation, production effort and asset reuse. Record provisional judgements and update them when direct evidence becomes available.
+
+## Current candidate models
 
 | Candidate model | Demand signal | Production fit | Differentiation path | Current view |
 |---|---|---|---|---|
@@ -27,15 +33,16 @@ This is the **preliminary decision view**. Ranking follows the Etsy Marketplace 
 | **Christmas menu mini-suite** | `christmas menu` ~14.8k searches / ~11.1k competition / ~$6.25 median [[101]](../../knowledge/references.md#ref-101) | Immediate |
 | **Hand-drawn New Year's Eve invitation** | `new years eve invite` ~2.9k / ~3.3k / ~$7.99 [[102]](../../knowledge/references.md#ref-102) | Immediate |
 | **Personalised Christmas colouring page / placemat** | Strong `christmas coloring pages` demand + personalised colouring market [[100]](../../knowledge/references.md#ref-100) [[110]](../../knowledge/references.md#ref-110) | Immediate |
+| **Nativity colour-and-stick activity** | Nativity colouring/craft offers [[105]](../../knowledge/references.md#ref-105); exact colour-and-stick demand pending | December |
 | **January school/name labels** | Personalisation use case + editable Canva benchmark [[92]](../../knowledge/references.md#ref-92) [[98]](../../knowledge/references.md#ref-98) | Prepare now for January |
 
-## Decision gate before pilot selection
+## Evidence sufficiency before pilot selection
 
-We move to [Pilot Decision](pilot-decision.md) when we have:
+Review the following planned inputs and identify which gaps could materially change the choice:
 
-- [ ] 18 Etsy Marketplace Insights results;
-- [ ] 2–3 inspected competitor products;
-- [ ] one small creation-time test in Canva/AI;
-- [ ] UK fee/economics estimate for the leading candidates.
+- [ ] Etsy Marketplace Insights results for the shortlisted searches;
+- [ ] direct inspection of selected competitor products (initial proposal: 2–3);
+- [ ] creation-time test in Canva/AI;
+- [ ] UK economics estimate for the leading candidates.
 
-Until then, the pilot remains open.
+Record the preferred candidate and supporting evidence in [Pilot decision](pilot-decision.md). Return to the relevant research activity when further evidence is needed.
