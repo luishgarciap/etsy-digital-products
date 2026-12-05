@@ -12,7 +12,7 @@ The project partners developed six digital-product directions through discussion
 
 ## Inputs and origin
 
-The project began with the partners' aim to develop a digital-products business. The initial five directions were developed through joint discussions and early exploration and were recorded in the project by 15 November 2026. The individual origin of each of those five ideas is undocumented in the available project records; their collective origin is the partners' discussions. Subsequent conversations refined the ideas.
+The starting point was the partners' aim to develop a digital-products business. In their 13 November 2026 discussion, they agreed to examine recurring demand, unmet buyer needs and review complaints. Débora proposed colouring and the use of AI to develop simple sketches into finished products. On 14 November, the partners agreed to pursue Etsy subject to the market evidence and recorded five initial directions, with room for further ideas discovered through research. The individual proposer of each of the other four directions remains undocumented in the available record.
 
 | Opportunity | Origin and rationale for investigation | Examples to explore |
 |---|---|---|
@@ -20,23 +20,23 @@ The project began with the partners' aim to develop a digital-products business.
 | Café / gastronomy / bakery | Initial partner discussions; practical digital resources for small businesses | Editable menus, price lists, signs, loyalty cards, business kits |
 | Bilingual children / family learning | Initial partner discussions; family and language-learning product direction | Spanish–English and Portuguese–English flashcards, worksheets and games |
 | Catholic / faith-based | Initial partner discussions; subsequently reinforced by interest in First Communion invitations | Prayer guides, sacramental resources, children's activities, bilingual printables |
-| Colouring / creative | Initial partner discussions; Débora's interest in drawing and creating original artwork supports the production concept | Cute/cozy colouring, compact illustrated collections, colour-and-cut activities |
+| Colouring / creative | Débora's proposal, 13 November: colouring and sketch-to-AI creation; subsequently developed through joint exploration | Cute/cozy colouring, compact illustrated collections, colour-and-cut activities |
 | Printable & personalised stickers | Added after discussion on 17–18 November: Débora described personalised school labels in Brazil; earlier market exploration had surfaced sticker sellers. The partners subsequently broadened the scope to decorative, teen, bookish, faith and activity stickers | Name labels, kawaii, bookish, journal, faith, colour-your-own and celebration stickers |
 
 **Internal evidence:** project discussions in November–December 2026; earlier repository history; partner confirmation that these directions came from joint ideation. Market evidence is recorded separately in [Market & demand](market-demand.md) and [Competitors](competitors.md). The Brazilian school-label observation was subsequently supported by print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109).
 
 ## How the business question was derived
 
-The initial business choices concerned the sales channel, operating base and product direction. Etsy is the chosen initial channel and the UK shop is established; see [Strategic decisions](../../decisions/strategic-decision-log.md). Product choice remains the active decision.
+The initial business choices concerned the sales channel, operating base and product direction. The partners agreed on Etsy on 14 November, subject to market evidence; on 16 November they agreed to operate from the UK. The UK shop has since been created. See [Strategic decisions](../../decisions/strategic-decision-log.md). Product choice remains the active decision.
 
 The six directions create several possible paths: launch a focused invitation, a business template, a learning resource, a faith product, a colouring product or a sticker product. Each path requires different artwork, content, editing and production effort. The first pilot must therefore identify both a **product family** and a **specific product** that can test its commercial potential.
 
-The business question focuses the research on that choice. The following criteria determine the comparison:
+Two levels of choice follow from these alternatives: which product direction is commercially credible, and which specific product provides a useful first test. This explains the wording of the business question and the evidence required to answer it. The question is the working formulation of the partners' objective and candidate set. The following criteria determine the comparison:
 
 | Criterion | Evidence to collect |
 |---|---|
-| Buyer demand | Search terms, search volume, seasonality and buyer use cases |
-| Competition and differentiation | Relevant competing listings, distinctive offers, review findings and unmet needs |
+| Buyer demand | Recurring demand, search terms, search volume, seasonality and buyer use cases |
+| Competition and differentiation | Relevant competing listings, distinctive offers, buyer reviews, complaints and unmet needs |
 | Economics | Market price, UK Etsy costs and potential contribution |
 | Production feasibility | Creation time, language/content QA, Canva/AI workflow and support requirements |
 | Repeatability | Potential to reuse artwork or layouts across related products |
