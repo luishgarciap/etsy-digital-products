@@ -1,6 +1,6 @@
 # Iteration 01 — Learning Review
 
-**Step 9: LEARN — pending pilot evidence**
+**Step 8: REVIEW LEARNING — pending pilot evidence**
 
 [Home](../../README.md) · [Measurement](measurement.md) · [Outcome](iteration-outcome.md)
 
