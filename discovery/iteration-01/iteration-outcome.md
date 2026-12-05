@@ -10,9 +10,11 @@
 
 Business direction: pending pilot evaluation.
 
-## Inputs and method
+## How the business direction is decided
 
-Review the [pilot evaluation](learning-review.md), supporting measurements and [strategic objectives](../../decisions/strategic-decision-log.md). Agree the direction using the hypothesis evaluations, implications for the business question, and remaining uncertainty. Document the evidence and assign the next action.
+Review the [hypothesis evaluation](learning-review.md), the [measurement record](measurement.md) and the [business question](define-opportunities.md). The partners consider the strength of the evidence, commercial viability, remaining uncertainty and the resources required for further work. Record the outcome for each tested opportunity where a pilot covers several directions, and agree the overall project decision.
+
+Expand where the evidence supports further development. Iterate where a material question remains within a promising opportunity. Pivot by closing the opportunity under investigation and returning to explore alternatives on Etsy. Stop when the partners decide to end the Etsy business project. Record the supporting evidence and why the chosen outcome is appropriate.
 
 ## Available outcomes
 
@@ -23,7 +25,9 @@ Review the [pilot evaluation](learning-review.md), supporting measurements and [
 
 ## Decision
 
-_TBD._
+| Opportunity / project scope | Outcome | Rationale and evidence |
+|---|---|---|
+| Pending | TBD | TBD |
 
 ## Evidence behind the decision
 
