@@ -8,7 +8,7 @@
 
 ## Executive summary
 
-## Current commercial shortlist
+## Earlier reference listings
 
 **Table 1. Reference products and commercial signals**
 
@@ -20,11 +20,11 @@
 | [Nativity Placemat](https://www.etsy.com/listing/1776064695) | PrintPlanCreations | 5.0 | 45 | Seasonal crossover; recent momentum unconfirmed |
 | [Christmas Sticker Bundle](https://www.etsy.com/listing/644272006) | DPCDigitals | 5.0 | 79 | Historical reference; current momentum unconfirmed |
 
-These are reference products, not our product candidates. See [source snapshots, search log and sample](competitor-evidence.md) for shop sales, dates and limitations.
+Earlier exploratory reference listings. Recheck current listing details and item-specific reviews before selection. Use the product groups and newer Etsy evidence in [Table 11 of Activity 2.1](market-demand.md#market-segments). [Earlier evidence](competitor-evidence.md).
 
 ## How the competitor research works
 
-Start with [Table 11 — Market segments for competitor research](market-demand.md#market-segments) in Activity 2.1: product types, search terms, market evidence and reference listings to investigate.
+Start with [Table 11 — Market segments for competitor research](market-demand.md#market-segments) in Activity 2.1. The first batch of 13 Etsy searches is complete. The proposed first research wave covers home bakery business tools, original illustrated collections, and reading journals/digital planner stickers. Compare product models within each group; the other opportunities remain open.
 
 Select commercially successful reference products, analyse their buyer reviews and use the findings to define our original product briefs.
 
