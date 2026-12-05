@@ -184,32 +184,31 @@ RankHero data for the 42 search terms from Tables 1–7 (5 December 2026). A das
 
 ## 3. Select searches for Etsy
 
-Use the product types and search terms from the [search register](#search-discovery-by-opportunity) and the [market indicators](#cross-category-screening). Select phrases that express a relevant digital-product need, cover distinct buyer uses and help assess demand, competition or seasonal timing. Include promising specific phrases even when third-party estimates are unavailable.
+Review the product types and search terms in [Tables 1–7](#search-discovery-by-opportunity) and the RankHero results in [Table 8](#cross-category-screening). Select the search terms to enter in Etsy Marketplace Insights.
 
-### Candidate searches for validation
+Reuse the existing search terms. If a search is too broad, add a more specific term describing the digital product. For example, compare `coffee menu` with `editable coffee menu` (both in Table 8). Keep relevant terms with partial or missing RankHero data so that their demand can be measured directly in Etsy.
 
-The following pairs connect observed market indicators or product evidence to more specific digital searches. Review this register against Table 8 and agree the next search batch. Include specific terms with missing RankHero data where they address a distinct buyer need.
+**Table 9. Search terms for Etsy Marketplace Insights**
 
-**Table 9. Candidate searches for Etsy validation**
-
-| Opportunity | Broad / observed search | Focused digital search | Reason |
-|---|---|---|---|
-| Invitations / Celebrations | `wedding invite`; `new years eve invite` | `editable wedding invitation`; `christmas party invitation template`; `birthday invitation template` | Compare different occasions and editable invitation demand |
-| Café / Gastronomy / Bakery | `matcha menu`; `christmas menu` | `editable coffee menu`; `editable christmas menu`; `bakery price list template`; `recipe cost calculator spreadsheet` | Distinguish digital design templates from practical business tools |
-| Bilingual Children / Family Learning | `spanish alphabet`; `spanish flashcards` | `spanish worksheets`; `printable spanish flashcards`; `portuguese english flashcards` | Compare printable educational products and language pairs |
-| Catholic / Faith-based | `catholic prayer` | `printable rosary guide`; `nativity activity printable`; `bible coloring pages` | Compare devotional and children's activity products |
-| Colouring / Creative | `cute coloring pages`; `cozy coloring book`; `christmas coloring pages` | `printable coloring pages`; `letter to santa coloring page`; `mermaid coloring pages`; `mandala coloring pages` | Compare styles, printable formats and seasonal themes |
-| Printable & Personalised Stickers | `custom name stickers`; `printable stickers` | `editable school labels`; `etiquetas escolares canva`; `printable name labels`; `printable kawaii stickers`; `printable bookish stickers`; `printable christmas gift tags` | Separate editable labels, decorative stickers and seasonal uses |
+| Opportunity | Search terms | Number of terms |
+|---|---|---:|
+| Invitations / Celebrations | `wedding invite`; `editable wedding invitation`; `birthday invitation template`; `baby shower invitation template`; `christmas party invitation template`; `new years eve invite` | 6 |
+| Café / Gastronomy / Bakery | `coffee menu`; `matcha menu`; `editable coffee menu`; `bakery price list template`; `recipe cost calculator spreadsheet`; `christmas menu`; `editable christmas menu` | 7 |
+| Bilingual Children / Family Learning | `spanish flashcards`; `printable spanish flashcards`; `portuguese english flashcards`; `spanish alphabet`; `spanish worksheets`; `bilingual christmas activities` | 6 |
+| Catholic / Faith-based | `catholic prayer`; `catholic prayer card`; `printable rosary guide`; `first communion activity`; `bible coloring pages`; `nativity activity printable`; `nativity coloring pages` | 7 |
+| Colouring / Creative | `cute coloring pages`; `cozy coloring book`; `printable coloring pages`; `mermaid coloring pages`; `mandala coloring pages`; `christmas coloring pages`; `letter to santa coloring page` | 7 |
+| Printable & Personalised Stickers | `custom name stickers`; `editable school labels`; `printable name labels`; `etiquetas escolares canva`; `printable stickers`; `printable kawaii stickers`; `printable bookish stickers`; `printable christmas stickers`; `printable christmas gift tags` | 9 |
+| **Total** | | **42** |
 
 ### Result
 
-The candidate searches in Table 9 are available for review. The search batch has not been agreed; use the complete 42-term register in Table 8 to finalise it.
+Table 9 contains all 42 existing search terms across the six opportunities for direct Etsy research in section 4. Review the list and agree the order in which to run the searches.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
-Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the agreed search terms and record the searches and listings reported for the previous 30 days, together with trends and related searches. Etsy provides 15 free keyword searches per week; save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
+Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the search terms from [Table 9](#3-select-searches-for-etsy) in the agreed order and record the searches and listings reported for the previous 30 days, together with trends and related searches. Etsy provides 15 free keyword searches per week; save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
-For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related searches to the search register.
+For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related search terms to Tables 1–7 and include them in Table 9 for further measurement.
 
 ### Etsy validation results
 
