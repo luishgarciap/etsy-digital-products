@@ -30,7 +30,7 @@ Ignoring the US$0.20 listing fee conversion, VAT on seller fees, tax, software, 
 | UK regulatory fee — 0.48% | −£0.024 |
 | **Remainder before excluded costs** | **£4.251** |
 
-This is not profit. The important pilot measure is **contribution per sale and per creation hour**.
+The pilot tracks **contribution per sale and per creation hour**; profit also includes tax, software, advertising and labour.
 
 ## What matters for product selection
 
@@ -44,10 +44,10 @@ For each candidate record:
 6. contribution per sale;
 7. contribution per creation hour once real sales exist.
 
-Low-price products can still work if one asset creates several useful products. High-volume production is not automatically attractive if creation time is excessive.
+Low-price products can work when one asset creates several useful products. High-volume production becomes attractive when creation time and reuse support the economics.
 
 ## Catalogue rule
 
-Start small. A listing fee is charged even if a product does not sell, and listings renew after four months. [[17]](references.md#ref-17)
+Start small. Etsy charges the listing fee at publication and again at renewal after four months. [[17]](references.md#ref-17)
 
 The pilot should validate products before building a large catalogue.
