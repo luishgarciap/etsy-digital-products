@@ -267,3 +267,71 @@ Sources are numbered in IEEE style. Official first-party sources are preferred f
 <a id="ref-87"></a>
 **[87]** RankHero, “First Communion — Etsy Keyword Data & Market Analysis,” updated Feb. 18, 2026. [Open source](https://www.rankhero.com/keywords/first-communion)
 
+<a id="ref-88"></a>
+**[88]** Canva, “Introducing Canva AI 2.0: Reimagining how the world creates,” *Canva Newsroom*, 2026. [Open source](https://www.canva.com/newsroom/news/canva-create-2026-ai/)
+
+<a id="ref-89"></a>
+**[89]** Canva, “Introducing Magic Layers, bringing creative control to AI content,” *Canva Newsroom*, 2026. [Open source](https://www.canva.com/newsroom/news/magic-layers/)
+
+<a id="ref-90"></a>
+**[90]** Etsy, “What is Etsy’s stance on AI creations?”, *Seller Handbook*, Oct. 22, 2026. [Open source](https://www.etsy.com/seller-handbook/article/1275449912004)
+
+<a id="ref-91"></a>
+**[91]** Etsy, “Seller Trend Report: Fall and Winter 2026,” *Seller Handbook*, Oct. 14, 2026. [Open source](https://www.etsy.com/seller-handbook/article/seller-trend-report-fall-and-winter-2026/1521255894814)
+
+<a id="ref-92"></a>
+**[92]** RankHero, “Custom Name Stickers — Etsy Keyword Data & Market Analysis,” updated Aug. 11, 2026. [Open source](https://www.rankhero.com/keywords/custom-name-stickers)
+
+<a id="ref-93"></a>
+**[93]** RankHero, “Kawaii Sticker — Etsy Keyword Data & Market Analysis,” updated Aug. 13, 2026. [Open source](https://www.rankhero.com/keywords/kawaii-sticker)
+
+<a id="ref-94"></a>
+**[94]** RankHero, “Bookish Sticker — Etsy Keyword Data & Market Analysis,” updated Aug. 3, 2026. [Open source](https://www.rankhero.com/keywords/bookish-sticker)
+
+<a id="ref-95"></a>
+**[95]** RankHero, “Bible Journaling Stickers — Etsy Keyword Data & Market Analysis,” updated Jul. 1, 2026. [Open source](https://www.rankhero.com/keywords/bible-journaling-stickers)
+
+<a id="ref-96"></a>
+**[96]** RankHero, “Printable Stickers — Etsy Keyword Data & Market Analysis,” updated Oct. 4, 2026. [Open source](https://www.rankhero.com/keywords/printable-stickers)
+
+<a id="ref-97"></a>
+**[97]** Etsy, “Canva Editable School Labels,” *Etsy Marketplace*, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/market/canva_editable_school_labels)
+
+<a id="ref-98"></a>
+**[98]** Etsy, “Editable School Labels in Canva, Character Outline #2,” Kumii369, public listing, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline)
+
+<a id="ref-99"></a>
+**[99]** Etsy, “Ruth Bible Journaling Stickers: Printable Christian Scrapbooking, Women of the Bible,” FaithDust, public listing, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable)
+
+<a id="ref-100"></a>
+**[100]** RankHero, “Christmas Coloring Pages — Etsy Keyword Data & Market Analysis,” updated Sep. 23, 2026. [Open source](https://www.rankhero.com/keywords/christmas-coloring-pages)
+
+<a id="ref-101"></a>
+**[101]** RankHero, “Christmas Menu — Etsy Keyword Data & Market Analysis,” updated Sep. 27, 2026. [Open source](https://www.rankhero.com/keywords/christmas-menu)
+
+<a id="ref-102"></a>
+**[102]** RankHero, “New Years Eve Invite — Etsy Keyword Data & Market Analysis,” updated Sep. 17, 2026. [Open source](https://www.rankhero.com/keywords/new-years-eve-invite)
+
+<a id="ref-103"></a>
+**[103]** RankHero, “Xmas Activities — Etsy Keyword Data & Market Analysis,” updated Oct. 18, 2026. [Open source](https://www.rankhero.com/keywords/xmas-activities)
+
+<a id="ref-104"></a>
+**[104]** Etsy, “New Years Party Invitation Template — Scribble Illustration,” PipiPrintables, public listing, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template)
+
+<a id="ref-105"></a>
+**[105]** Etsy, “Coloring Nativity,” *Etsy Marketplace*, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/market/coloring_nativity)
+
+<a id="ref-106"></a>
+**[106]** Etsy UK, “Menu Templates,” marketplace snapshot including DesignItFor “Snowy Pine Tree Christmas Menu,” accessed Dec. 5, 2026. [Open source](https://www.etsy.com/uk/c/paper-and-party-supplies/paper/stationery/design-and-templates/templates/menu-templates)
+
+<a id="ref-107"></a>
+**[107]** Etsy, “40 Editable School Labels in Canva,” yosmyshop, public listing, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/listing/4528223533/editable-school-labels-in-canva-animated)
+
+<a id="ref-108"></a>
+**[108]** AniPel Papelaria, “Etiquetas Escolares Personalizadas com Nome,” accessed Dec. 5, 2026. [Open source](https://anipelpapelaria.com.br/produtos/etiquetas-escolares-personalizadas-com-nome-cartela-de-adesivos-para-lapis-livros-e-cadernos-mn0hz/)
+
+<a id="ref-109"></a>
+**[109]** RicaPrint, “Etiquetas escolares personalizadas com nome,” accessed Dec. 5, 2026. [Open source](https://ricaprint.com.br/etiquetas-e-rotulos/escolares/)
+
+<a id="ref-110"></a>
+**[110]** Etsy, “Personalized Digital Coloring Books,” *Etsy Marketplace*, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/market/personalized_digital_coloring_books)
