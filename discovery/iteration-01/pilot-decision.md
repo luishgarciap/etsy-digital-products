@@ -22,6 +22,8 @@ The decision record and hypothesis register below provide the inputs to the pilo
 
 ## Decision record
 
+**Table 1. Pilot decision record**
+
 | Item | Decision |
 |---|---|
 | Selected opportunities and product families | TBD |
@@ -35,6 +37,8 @@ The decision record and hypothesis register below provide the inputs to the pilo
 | Decision date | TBD |
 
 ## Hypothesis register
+
+**Table 2. Pilot hypothesis register**
 
 | ID | Product / scope | Relevant criterion (C1–C5) | Testable hypothesis | Supporting assumption or evidence | Measure and proposed success criterion |
 |---|---|---|---|---|---|
