@@ -228,6 +228,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `recipe cost calculator spreadsheet` | 5 Dec 2026 | 262 | 5.4k | +23.6% | Low | Not enough data | 17 relevant spreadsheet titles; delivery not yet checked |
 | `first communion activity` | 5 Dec 2026 | 7 | 9.5k | Not reported | Very low | Not enough data | 2 relevant printable product titles supplied |
 | `editable school labels` | 5 Dec 2026 | 14 | 43.2k | +50.0% | Very low | Not enough data | 4 directly relevant editable labels; 2 adjacent digital products and 5 likely physical products |
+| `spanish alphabet` | 5 Dec 2026 | 191 | 8.3k | −34.3% | Low | Not enough data | 8 potentially relevant digital learning products among 20 supplied cards |
 
 ### Findings
 
@@ -261,9 +262,11 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 **Editable school labels:** 14 searches, 43.2k results, +50% growth and Very low conversion. The annual overview shows 397 searches and 49.7k results; retain this separately from the 30-day detailed report. Monthly searches peak in July (139) and August (93). Eleven supplied product cards mix physical and digital products, including four directly relevant editable school-label leads (£2.89–£5.99). Related terms `printable planner stickers` (2k searches, 156.3k results, High conversion) and `custom name stickers` (2.3k, 148.2k, Very high) merit further investigation; the latter is already in Table 9. [Full search evidence: monthly history, all 9 related terms and 11 product cards](evidence/editable-school-labels.md).
 
+**Spanish alphabet:** 191 searches, 8.3k results, −34.3% growth and Low conversion in the 30-day comparison. Annual graph overview shows 1.9k searches and 5.6k results; monthly values total 1,776, peaking in August (231). Related terms `spanish alphabet poster` (55 searches, 6.2k results, High conversion) and `spanish alphabet chart` (34, 6.9k, Very high) merit investigation. The 20 supplied cards include physical products and eight potentially relevant digital learning products (£2.41–£15.60). [Full search evidence: monthly history, nine related terms, all 20 product cards and screenshot](evidence/spanish-alphabet.md).
+
 ### Result
 
-6 of 15 selected searches measured.
+7 of 15 selected searches measured.
 
 ## 5. Identify market segments for competitor research
 
