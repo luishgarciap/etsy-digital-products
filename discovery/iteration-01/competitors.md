@@ -20,9 +20,11 @@ Use the buyer needs in [Define opportunities](define-opportunities.md) and the s
 |---|---|---|---|
 | **High** | [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98) | Editable Canva labels | Direct match to personalised stickers; inspect delivery, editability and print layout |
 | **High** | [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Small themed printable sticker set | Tests a focused sticker product built around a compact original-art set |
-| **High** | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue | Best current reference for the original-art model |
+| **High** | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue | Inspect a 40-page original-art PDF/PNG product |
 | **High** | [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) [[46]](../../knowledge/references.md#ref-46) | Practical Canva business template | Inspect a simple product that can expand into a business-product family |
 | **High** | [InvitationDesignStd — Luxury Burgundy Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) [[39]](../../knowledge/references.md#ref-39) | Coordinated editable event suite | Shows how one visual theme becomes several higher-value pieces |
+| **High — bilingual** | [DoodleSafari — 300+ Spanish Flashcards](https://www.etsy.com/listing/1566158593/learning-spanish-bundle-300-spanish) [[52]](../../knowledge/references.md#ref-52) | Structured learning bundle | Inspect content organisation, linguistic quality and reusable teaching assets |
+| **High — Catholic** | [AveliaCreative — How to Pray the Rosary](https://www.etsy.com/listing/1415956417/how-to-pray-the-rosary-instant-download) [[60]](../../knowledge/references.md#ref-60) | Compact printable guide | Inspect how one sheet delivers practical value |
 | **Seasonal** | [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation | Direct example of simple illustration becoming an editable product |
 
 **Proposed purchase scope:** 2–3 products representing different models. Selection and expenditure: pending.
@@ -111,7 +113,7 @@ Sub-niches still worth testing: **personalised/name · kawaii/cute · bookish/Ki
 | Product / market | Why it matters |
 |---|---|
 | [PipiPrintables — New Year's invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation |
-| DesignItFor Christmas menu [[106]](../../knowledge/references.md#ref-106) | Low-cost seasonal Canva-menu reference |
+| DesignItFor — Christmas menu (~£1.63 sale snapshot, Dec 2026) [[106]](../../knowledge/references.md#ref-106) | Low-cost seasonal Canva-menu reference |
 | [Personalised digital colouring](https://www.etsy.com/market/personalized_digital_coloring_books) [[110]](../../knowledge/references.md#ref-110) | Personalisation × colouring |
 | [Nativity colouring](https://www.etsy.com/market/coloring_nativity) [[105]](../../knowledge/references.md#ref-105) | Faith × colouring × Christmas |
 
