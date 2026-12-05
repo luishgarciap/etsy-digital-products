@@ -6,7 +6,7 @@
 
 ---
 
-**Jump to:** [Invitations](#invitations--celebrations) · [Café](#café--gastronomy--bakery) · [Bilingual](#bilingual-children--family-learning) · [Catholic](#catholic--faith-based) · [Colouring](#colouring--creative) · [15 Etsy searches](#selected-marketplace-insights-set--15-searches)
+**Jump to:** [Invitations](#invitations--celebrations) · [Café](#café--gastronomy--bakery) · [Bilingual](#bilingual-children--family-learning) · [Catholic](#catholic--faith-based) · [Colouring](#colouring--creative) · [Stickers](#printable--personalised-stickers) · [18 Etsy searches](#selected-marketplace-insights-set--18-searches)
 
 ## Cross-category screening snapshot
 
@@ -350,7 +350,93 @@ RankHero also associates materials/formats including printable PDF, PNG, hand-dr
 
 ---
 
-## Selected Marketplace Insights set — 15 searches
+## Printable & Personalised Stickers
+
+### Search discovery
+
+The opportunity is broader than school labels. Current discovery groups sticker searches by buyer use, visual style and cross-category theme.
+
+#### Personalisation / school branch
+
+**Seed:** `custom name stickers`
+
+Working searches:
+
+`custom name stickers` · `kids name stickers` · `school supply labels` · `editable school labels` · `printable name labels` · `personalised notebook stickers`.
+
+Brazilian print-shop examples also demonstrate a practical downstream use for buyer-supplied digital artwork: personalised labels are produced in several sizes for pencils, books, notebooks and other school items, and print shops can accept buyer artwork in formats such as PDF/PNG/JPG. [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109)
+
+#### Cute / visual-style branch
+
+**Seed:** `kawaii sticker`
+
+Working searches:
+
+`kawaii sticker` · `kawaii stickers` · `cute sticker sheet` · `kawaii sticker sheet` · `pastel sticker pack` · `girly stickers`.
+
+#### Bookish / journal branch
+
+**Seed:** `bookish sticker`
+
+Working searches:
+
+`bookish sticker` · `kindle stickers` · `cute book sticker` · `reading journal stickers` · `printable book stickers`.
+
+#### Faith / cross-category branch
+
+Working searches:
+
+`christian stickers` · `bible journaling stickers` · `catholic stickers` · `scripture stickers` · `first communion stickers`.
+
+This branch intersects with the existing Catholic / Faith-based opportunity.
+
+#### Colouring / activity branch
+
+Working searches:
+
+`coloring sticker sheet` · `printable coloring stickers` · `color your own stickers`.
+
+This branch intersects with Colouring / Creative.
+
+#### Celebration branch
+
+Working searches:
+
+`birthday favor stickers` · `baby shower sticker template`.
+
+This branch intersects with Invitations / Celebrations.
+
+### Current RankHero metrics
+
+RankHero figures provide initial screening evidence. Listing counts and monthly-search estimates are different measures, so use them for relative screening rather than as a literal buyer-to-listing ratio.
+
+| Search | Searches / month | Competition | Median | Screening signal |
+|---|---:|---:|---:|---|
+| `printable stickers` | ~40.5k | ~430.6k | ~$4.00 | Broad printable market; crowded [[96]](../../knowledge/references.md#ref-96) |
+| `kawaii sticker` | ~49.5k | ~238.5k | ~$4.00 | Large style-led search with substantial competition [[93]](../../knowledge/references.md#ref-93) |
+| `custom name stickers` | ~3.6k | ~88.2k | ~$4.50 | Personalisation/use-case branch with year-round demand and a stronger school-season window [[92]](../../knowledge/references.md#ref-92) |
+| `bookish sticker` | ~14.8k | ~105k | ~$4.00 | Distinct reading/bookish use case [[94]](../../knowledge/references.md#ref-94) |
+| `bible journaling stickers` | ~390 | ~17.3k | ~$4.00 | Smaller but clearly defined faith/journaling long-tail [[95]](../../knowledge/references.md#ref-95) |
+
+### Etsy evidence
+
+Etsy currently shows thousands of editable school-label products, including Canva-based digital downloads in the low single-digit price range. [[97]](../../knowledge/references.md#ref-97)
+
+Kumii369 provides a current concrete example: an editable Canva school-label product delivered as two PDFs, with item reviews repeatedly mentioning easy editing/download and usability. [[98]](../../knowledge/references.md#ref-98)
+
+FaithDust demonstrates a different model: finished printable Bible-journaling stickers delivered as JPG/PDF artwork, with buyer use centred on Bible, planner and journal decoration. [[99]](../../knowledge/references.md#ref-99)
+
+### Etsy Marketplace Insights shortlist
+
+1. `custom name stickers`
+2. `kawaii sticker`
+3. `bookish sticker`
+
+Retain these cross-category terms for later targeted validation where useful:
+
+`bible journaling stickers` · `catholic stickers` · `coloring sticker sheet` · `first communion stickers` · `editable school labels`.
+
+## Selected Marketplace Insights set — 18 searches
 
 These are the **selected searches** for Etsy Marketplace Insights.
 
@@ -361,6 +447,7 @@ These are the **selected searches** for Etsy Marketplace Insights.
 | Bilingual Children / Family | `spanish flashcards` | `spanish alphabet` | `spanish worksheets` |
 | Catholic / Faith | `catholic prayer card` | `communion printable` | `bible coloring pages` |
 | Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` |
+| Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` |
 
 Record for each: 30-day searches, Etsy listings, trend/related terms, observed price range and any notable shops/listings surfaced by the search.
 
@@ -370,9 +457,36 @@ Record for each: 30-day searches, Etsy listings, trend/related terms, observed p
 |---|---|---:|---:|---|---|---|
 | | | | | | | |
 
-## Seasonality
+## Seasonality — December 2026 / New Year / January 2027
 
-December / Christmas introduces seasonal demand, while evergreen products can sell across multiple seasonal windows.
+Seasonality is assessed inside the existing opportunity categories rather than creating separate seasonal categories.
+
+Etsy's Fall/Winter 2026 trend reporting highlights a strong current interest in participatory and personalised products: DIY activities are up 8,500% year over year and personalised friend gifts are up 1,400%. [[91]](../../knowledge/references.md#ref-91)
+
+| Seasonal search / market | Searches / month | Competition | Median | Relevant opportunity |
+|---|---:|---:|---:|---|
+| `christmas coloring pages` | ~201k | ~37k | ~$2.99 | Colouring / Creative; personalised children's activities [[100]](../../knowledge/references.md#ref-100) |
+| `xmas activities` | ~27.1k | ~21.9k | ~$3.99 | Colouring / Creative; Bilingual; Catholic crossovers [[103]](../../knowledge/references.md#ref-103) |
+| `christmas menu` | ~14.8k | ~11.1k | ~$6.25 | Café / Gastronomy / Bakery [[101]](../../knowledge/references.md#ref-101) |
+| `new years eve invite` | ~2.9k | ~3.3k | ~$7.99 | Invitations / Celebrations [[102]](../../knowledge/references.md#ref-102) |
+
+Historical seasonal peaks are strong: `christmas coloring pages` reached approximately 1.5m searches in December 2025; `xmas activities` approximately 201k; `christmas menu` approximately 90.5k; and `new years eve invite` approximately 27.1k. [[100]](../../knowledge/references.md#ref-100) [[103]](../../knowledge/references.md#ref-103) [[101]](../../knowledge/references.md#ref-101) [[102]](../../knowledge/references.md#ref-102)
+
+### Cross-category seasonal evidence
+
+- **Colouring × Personalisation:** Etsy currently shows personalised digital colouring products, including Christmas/name variants and compact custom colouring pages. [[110]](../../knowledge/references.md#ref-110)
+- **Catholic / Faith × Colouring × Christmas:** the Nativity colouring market contains printable colouring pages, crafts, activity placemats and Christian Christmas activity packs with substantial buyer-review evidence. [[105]](../../knowledge/references.md#ref-105)
+- **Stickers × January / school:** personalised name/school labels remain a separate January/back-to-school direction, with editable Canva products on Etsy and Brazilian print-shop evidence showing practical local printing from digital artwork. [[97]](../../knowledge/references.md#ref-97) [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109)
+
+### Seasonal product hypotheses for comparison
+
+These are product hypotheses generated from the current evidence; they are not pilot selections.
+
+1. **Christmas menu mini-suite:** editable Canva menu + matching drinks/place card using one original seasonal visual family.
+2. **Hand-drawn New Year's Eve invitation:** original simple illustration developed into an editable Canva invitation.
+3. **Personalised Christmas colouring page / placemat:** a compact original product rather than a large volume bundle.
+4. **Nativity colour-and-stick / activity scene:** Catholic/Faith × Colouring × Stickers; exact long-tail demand still needs validation.
+5. **January personalised name/school labels:** original themes with several practical label sizes and editable name fields.
 
 
 ---
