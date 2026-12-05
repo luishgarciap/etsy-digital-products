@@ -23,6 +23,15 @@ This is the current qualitative cross-category view.
 - Bilingual learning includes both small-resource and large-system models; current screening prices are relatively low and QA/bundle effort remains only partially measured.
 - Catholic research includes concrete buyer-use evidence across guides, prayer resources and children's activities; Etsy Marketplace Insights results for the selected searches have not yet been collected.
 - Colouring has three documented production models, while original-art production throughput is not yet measured.
+- Printable & personalised stickers combines a very large broad market with narrower style/use-case searches and several relevant cross-category directions. Current evidence distinguishes at least three operating models: **editable personalised templates**, **small themed printable sticker sets**, and **large-volume packs**; the first two are more relevant to the current original-art / reusable-asset investigation.
+
+### Current seasonal window — December 2026
+
+Current screening highlights three immediately relevant seasonal directions: `christmas coloring pages` (~201k monthly searches; ~37k competition; ~$2.99 median), `christmas menu` (~14.8k; ~11.1k; ~$6.25) and `new years eve invite` (~2.9k; ~3.3k; ~$7.99). `xmas activities` adds a broader activity benchmark (~27.1k; ~21.9k; ~$3.99). [[100]](../../knowledge/references.md#ref-100) [[101]](../../knowledge/references.md#ref-101) [[102]](../../knowledge/references.md#ref-102) [[103]](../../knowledge/references.md#ref-103)
+
+Cross-category evidence also supports further investigation of personalised Christmas colouring and Nativity colouring/activity products. [[110]](../../knowledge/references.md#ref-110) [[105]](../../knowledge/references.md#ref-105)
+
+These seasonal signals provide candidate products for comparison; pilot selection remains open.
 
 ## Additional evidence for comparison
 
