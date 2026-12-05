@@ -6,16 +6,13 @@
 
 ---
 
-## Current status
+## Executive summary
 
-**Pilot selection: pending.**
+Pilot selection: pending. The pilot is a small market test of a selected product family, designed to learn about buyer response and production economics.
 
-Pilot selection begins after these inputs are complete:
+## Inputs and method
 
-- [ ] 18 Etsy Marketplace Insights searches;
-- [ ] 2–3 representative product purchases inspected;
-- [ ] one creation-time test using our own sketch / AI / Canva workflow;
-- [ ] UK economics estimate for the leading candidates.
+Use the [candidate comparison](product-comparison.md) and its supporting research. Agree the product and buyer use case, price, hypothesis and success measures; document the rationale and any material uncertainty.
 
 ## Decision record
 
@@ -29,14 +26,8 @@ Pilot selection begins after these inputs are complete:
 | Initial price | TBD |
 | Why this product | TBD |
 | Main hypothesis | TBD |
+| Success measures and observation period | TBD |
+| Supporting evidence and links | TBD |
 | Decision date | TBD |
-
-## Decision rule
-
-Select the product that gives the best practical combination of:
-
-**demand + differentiation + manageable creation effort + asset reuse + acceptable economics.**
-
-Use the full combination of demand, differentiation, creation effort, asset reuse and economics in the selection.
 
 [Next after decision: Pilot plan →](pilot-plan.md)
