@@ -6,7 +6,9 @@
 
 **Source registry.** The executive reading path is in the README and process files. Historical sources remain here for traceability when later strategic decisions supersede earlier assumptions.
 
-Sources are numbered in IEEE style. Official first-party sources are preferred for platform rules and corporate figures; third-party keyword tools are used only for market screening.
+Sources are numbered in IEEE style. Official first-party sources are preferred for platform rules and corporate figures; third-party keyword tools support preliminary exploration. To reproduce an observation, open its linked source and record the exact term or listing, source update date, retrieval date, value and scope. Preserve the original dated extract where available. Historical reference metadata and reported figures are retained from earlier research; individual archived captures are incomplete.
+
+**Source rechecks:** on 5 December 2026, the RankHero pages for matcha menu [25] and Spanish alphabet [80], and Etsy's Marketplace Insights guidance [11], were retrieved. The [market-demand research](../discovery/iteration-01/market-demand.md) records the matching matcha figures and the differing Spanish alphabet figures. The remaining historical observations require source rechecking before final selection.
 
 <a id="ref-1"></a>
 **[1]** Etsy, Inc., “Company Information,” accessed Nov. 15, 2026. [Open source](https://investors.etsy.com/company-information)
