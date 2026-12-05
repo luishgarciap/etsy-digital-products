@@ -1,8 +1,8 @@
 # Iteration 01 — Market & Demand
 
-**Step 2: DEMAND — in progress**
+**Step 2: RESEARCH MARKET — Demand — in progress**
 
-[Home](../../README.md) · [Frame](opportunity-frame.md) · [Competitors](competitors.md) · [Comparison](product-comparison.md) · [References](../../knowledge/references.md)
+[Home](../../README.md) · [Define opportunities](define-opportunities.md) · [Competitors](competitors.md) · [Comparison](product-comparison.md) · [References](../../knowledge/references.md)
 
 ---
 
