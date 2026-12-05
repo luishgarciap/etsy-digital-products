@@ -20,6 +20,18 @@ Each step produces information for a specific business decision. This map define
 | Step 8 — [Evaluate Pilot](discovery/iteration-01/learning-review.md) | Pilot hypotheses and measured results | Evaluate each hypothesis against its success criteria and evidence sufficiency | Hypothesis conclusions and implications for the business question |
 | Step 9 — [Decide Business Direction](discovery/iteration-01/iteration-outcome.md) | Evaluation and strategic objectives | Choose expansion, further testing of the current opportunity, exploration of alternative opportunities, or closure of the Etsy project | Recorded decision, rationale and next action |
 
+## Research evidence and evaluation
+
+The five criteria (C1–C5) are defined in [Step 1](discovery/iteration-01/define-opportunities.md#evaluation-criteria).
+
+| Research activity | Main evidence | Additional evidence |
+|---|---|---|
+| 2.1 — Market & Demand | C1: buyer demand | C2: listing counts; C3: price benchmarks |
+| 2.2 — Competitors | C2: competition and differentiation | C3: prices; C4: product formats; C5: related products |
+| 2.3 — Product Economics | C3: economics; C4: feasibility; C5: repeatability | — |
+
+Step 3 uses the evidence to retain, narrow or close broad opportunities. Step 4 applies the [product scoring method](discovery/iteration-01/define-opportunities.md#how-we-score-products). Step 5 records the pilot choice and reasons. Missing evidence is not a low score.
+
 ## Decision points
 
 **Before selecting the pilot:** identify the product choice that the evidence supports and the uncertainties that could materially change it. Return to the relevant research activity when further evidence is needed.
