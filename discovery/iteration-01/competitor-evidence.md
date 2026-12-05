@@ -74,4 +74,4 @@ Only individually displayed comments were collected, paraphrased and anonymised.
 | P03 — Small original colouring collection | R01: artwork, print and enjoyment; one transparent-background request | Six original scenes inspired by everyday life in Brazil or Peru; PDF and optional transparent PNG if test confirms usefulness | Whether transparent files matter to target buyers; time original drawing and file checks |
 | P04 — Seasonal decorative stickers | R05: digital planner compatibility valued historically | Original coordinated sticker sheet; printable PDF first, optional PNG pack; digital planner use is a separate hypothesis | Current demand, comparable printable (not only Goodnotes) listings, test layout and cutting |
 
-No recurring complaint has been established yet. Keep creative ideas separate from evidence-backed requirements. Prioritise P01 and P02 for the first research sprint, not final launch approval.
+No recurring complaint has been established yet. Keep creative ideas separate from evidence-backed requirements. 
