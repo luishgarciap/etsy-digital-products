@@ -13,7 +13,7 @@ Choose one:
 - [ ] **EXPAND** — product evidence supports building the product family;
 - [ ] **ITERATE** — promising, but one material question needs another test;
 - [ ] **PIVOT** — switch to a different product direction;
-- [ ] **STOP** — evidence does not justify further work on this path.
+- [ ] **STOP** — evidence supports ending this path.
 
 ## Decision
 
@@ -27,4 +27,4 @@ _TBD — link only to the measurements/learning that materially support the outc
 
 _TBD._
 
-If another discovery cycle is required, create Iteration 02 around **one clear decision question**, not a broad repeat of Iteration 01.
+If another discovery cycle is required, create Iteration 02 around **one clear decision question**.
