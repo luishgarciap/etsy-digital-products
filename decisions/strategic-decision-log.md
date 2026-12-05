@@ -8,6 +8,8 @@
 
 The partners chose Etsy as the initial channel and established the shop in the UK. Iteration 01 addresses product selection.
 
+**Table 1. Strategic decision record**
+
 | Date | Decision | Status |
 |---|---|---|
 | Nov. 2026 | Use Etsy as the initial marketplace, subject to market evidence | Active |
