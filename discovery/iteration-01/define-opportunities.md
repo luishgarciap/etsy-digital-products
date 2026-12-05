@@ -41,13 +41,17 @@ The business question brings together two decisions: which opportunities are com
 
 The five criteria follow from the business question: we need evidence of buyer interest, room to compete, commercial viability, the ability to create the products and the potential to develop related products efficiently. Each criterion has an identifier used in the research, assessment and comparison.
 
-| Criterion | Evidence or measure | Where evidence is collected |
-|---|---|---|
-| **C1 — Buyer demand** | Buyer need; search counts over a stated period; seasonality; relevant digital-product interest | [Activity 2.1 — Market & Demand](market-demand.md) |
-| **C2 — Competition and differentiation** | Competing listing counts; relevant digital offers; buyer reviews and complaints; proposed distinctive features | [Activity 2.1 — Market & Demand](market-demand.md) and [Activity 2.2 — Competitors](competitors.md) |
-| **C3 — Economics** | Comparable prices; proposed GBP price; applicable fees; contribution per order; contribution per creation hour under stated sales assumptions | [Activity 2.1 — Market & Demand](market-demand.md), [Activity 2.2 — Competitors](competitors.md) and [Activity 2.3 — Product Economics](product-economics.md) |
-| **C4 — Production feasibility** | Measured creation and support time; ability to deliver editable or printable files; checks for language accuracy, content accuracy and file quality | [Activity 2.2 — Competitors](competitors.md) and [Activity 2.3 — Product Economics](product-economics.md) |
-| **C5 — Repeatability** | Reusable illustrations, content and layouts; related product ideas; measured effort to create a variant | [Activity 2.2 — Competitors](competitors.md) and [Activity 2.3 — Product Economics](product-economics.md) |
+Each activity contributes a distinct part of the evidence. Read across a row to see how a criterion is supported; read down a column to see what an activity collects. A dash means the activity does not collect separate evidence for that criterion.
+
+| Criterion | [Activity 2.1 — Market & Demand](market-demand.md#evidence-collected) | [Activity 2.2 — Competitors](competitors.md#evidence-collected) | [Activity 2.3 — Product Economics](product-economics.md#evidence-collected) |
+|---|---|---|---|
+| **C1 — Buyer demand** | Buyer need; search counts over a stated period; trends, seasonality and relevance to digital products | — | — |
+| **C2 — Competition and differentiation** | Competing listing counts and relevance of digital search results | Leading competing products; item reviews, strengths, complaints and unmet needs; proposed distinctive features of our product | — |
+| **C3 — Economics** | Broad market price benchmarks by search term | Actual prices of comparable digital listings, contents and delivery formats | Our proposed GBP price; applicable fees and costs; contribution per order and per creation hour under stated sales assumptions |
+| **C4 — Production feasibility** | — | Observed file formats, editing and delivery requirements; buyer-reported usability and quality issues | Our measured creation time, estimated or measured support time, and tests of editing, printing, language accuracy, content accuracy and file quality |
+| **C5 — Repeatability** | — | Observed product families, collections and variants; possible reuse opportunities | Our reusable illustrations, content and layouts; related product ideas; measured effort to create a variant |
+
+**Collect once, reuse:** Activity 2.1 records market-level indicators; Activity 2.2 records listing-level evidence and buyer feedback; Activity 2.3 uses both to test and model our own products. Link to existing evidence instead of collecting it again, unless a material gap, stale observation or changed assumption requires a recheck. These are evidence-collection activities, not separate scoring exercises.
 
 [Step 3 — Assess Opportunities](opportunity-assessment.md#assessment-against-the-five-criteria) applies these criteria to the six opportunities. [Step 4 — Compare Candidates](product-comparison.md#current-candidate-models) applies the same criteria to specific product concepts. The partners use the comparison to select pilot products and identify testable assumptions in [Step 5 — Select Pilot](pilot-decision.md). Search counts, prices and creation hours are measures; differentiation and buyer needs also require qualitative evidence. Criteria remain stable within the iteration; any change is recorded with its rationale.
 
