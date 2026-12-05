@@ -208,7 +208,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 |  | `editable school labels` | Test demand for editable labels; no data. |
 |  | `printable bookish stickers` | Test a specific sticker niche; no data. |
 
-**Result:** 15 initial search terms for section 4. Refine the remaining searches as Etsy results reveal new product opportunities. Added and measured: `princess stickers`, based on the partners' original product idea. For the six remaining searches, compare `cute coloring pages` and `mermaid coloring pages`; proposed additional tests are `etiquetas escolares editáveis`, `portuguese english flashcards`, `catholic prayer card` and `printable planner stickers`. Defer other terms to a later batch.
+**Result:** 15 initial search terms for section 4. Refine the remaining searches as Etsy results reveal new product opportunities. Added and measured: `princess stickers`, based on the partners' original product idea. The mermaid colouring search has been measured. For the five remaining searches, investigate `cute coloring pages`; proposed additional tests are `etiquetas escolares editáveis`, `portuguese english flashcards`, `catholic prayer card` and `printable planner stickers`. Defer other terms to a later batch.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
@@ -231,6 +231,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `spanish alphabet` | 5 Dec 2026 | 191 | 8.3k | −34.3% | Low | Not enough data | 8 potentially relevant digital learning products among 20 supplied cards |
 | `baby shower invitation template` | 5 Dec 2026 | 3k | 361.9k | +19.9% | Very low | £3.47–£4.24 | 20 relevant invitation/template titles; delivery not verified |
 | `princess stickers` | 5 Dec 2026 | 394 | 35.8k | +15.7% | High | £2.08–£2.54 | 4 digital-file leads among 20 supplied cards; mostly physical or mixed results |
+| `mermaid coloring pages` | 5 Dec 2026 | 221 | 8.2k | +86.5% | High | £0.69–£0.85 | 18 printable/digital titles among 20 supplied cards |
 
 ### Findings
 
@@ -270,9 +271,11 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 **Princess stickers:** 394 searches, 35.8k results, +15.7% growth and High conversion in the detailed report. Median purchase price range £2.08–£2.54. Annual overview shows 4.8k searches and 37.3k results; monthly values total 4,469, with 325–472 searches per complete month. Of 20 cards from 19 shops, four indicate digital files; EvvaDigitalStore's watercolor clipart bundle (£5.28, Bestseller) is a relevant digital lead. Related terms `custom stickers` and `vinyl stickers` have Very high conversion, and `water bottle stickers` has High conversion; their digital relevance needs checking. Investigate original illustrated printable sticker collections and compare `cute coloring pages` with `mermaid coloring pages`. [Full search evidence: annual trend, nine related terms, 20 product cards and screenshot](evidence/princess-stickers.md).
 
+**Mermaid coloring pages:** 221 searches, 8.2k results, +86.5% growth and High conversion. Median purchase price range £0.69–£0.85. Annual chart overview shows 2k searches and 6.9k results; visual peak around June (280 monthly searches). Of 20 supplied cards from 20 shops, 18 indicate printable or digital delivery. Related terms `adult coloring book` (6.2k searches), `coloring pages digital` (2k), `coloring pages for kids` (1.8k), `coloring pages for adults` (1.7k) and `digital coloring pages` (988) all have High conversion. Investigate children's and adult colouring product collections, with attention to low purchase-price benchmarks. [Full search evidence](evidence/mermaid-coloring-pages.md).
+
 ### Result
 
-9 of 15 searches measured, including the newly added princess stickers search.
+10 of 15 searches measured.
 
 ## 5. Identify market segments for competitor research
 
