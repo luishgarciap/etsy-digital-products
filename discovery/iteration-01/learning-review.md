@@ -2,7 +2,7 @@
 
 **Step 8: REVIEW LEARNING — pending pilot evidence**
 
-[Home](../../README.md) · [Measurement](measurement.md) · [Outcome](iteration-outcome.md)
+[Home](../../README.md) · [Measurement](measurement.md) · [Decide next move](iteration-outcome.md)
 
 ---
 
@@ -42,4 +42,4 @@ _TBD after pilot._
 
 Record only the next question that could materially change the business decision.
 
-[Next: Iteration outcome →](iteration-outcome.md)
+[Next: Decide next move →](iteration-outcome.md)
