@@ -208,7 +208,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 |  | `editable school labels` | Test demand for editable labels; no data. |
 |  | `printable bookish stickers` | Test a specific sticker niche; no data. |
 
-**Result:** 15 search terms for section 4. The other 27 remain available for subsequent batches.
+**Result:** 15 initial search terms for section 4. Refine the remaining searches as Etsy results reveal new product opportunities. Proposed additions for the remaining allowance: `princess stickers`, `princess coloring pages` and `etiquetas escolares editáveis` (Portuguese). Investigate original designs and digital formats. Defer any replaced terms to a later batch.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
@@ -229,6 +229,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `first communion activity` | 5 Dec 2026 | 7 | 9.5k | Not reported | Very low | Not enough data | 2 relevant printable product titles supplied |
 | `editable school labels` | 5 Dec 2026 | 14 | 43.2k | +50.0% | Very low | Not enough data | 4 directly relevant editable labels; 2 adjacent digital products and 5 likely physical products |
 | `spanish alphabet` | 5 Dec 2026 | 191 | 8.3k | −34.3% | Low | Not enough data | 8 potentially relevant digital learning products among 20 supplied cards |
+| `baby shower invitation template` | 5 Dec 2026 | 3k | 361.9k | +19.9% | Very low | £3.47–£4.24 | 20 relevant invitation/template titles; delivery not verified |
 
 ### Findings
 
@@ -264,9 +265,11 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 **Spanish alphabet:** 191 searches, 8.3k results, −34.3% growth and Low conversion in the 30-day comparison. Annual graph overview shows 1.9k searches and 5.6k results; monthly values total 1,776, peaking in August (231). Related terms `spanish alphabet poster` (55 searches, 6.2k results, High conversion) and `spanish alphabet chart` (34, 6.9k, Very high) merit investigation. The 20 supplied cards include physical products and eight potentially relevant digital learning products (£2.41–£15.60). [Full search evidence: monthly history, nine related terms, all 20 product cards and screenshot](evidence/spanish-alphabet.md).
 
+**Baby shower invitation template:** 3k searches, 361.9k results, +19.9% growth and Very low conversion. Median purchase price range £3.47–£4.24. Annual overview shows 36.3k searches and 330.4k results; the monthly series totals 35,076 and peaks in July (4,473). The 20 cards include ten Bestseller badges, conventional editable invitations and interactive websites (£1.51–£28.61). Related terms `baby shower games` (24.3k searches, High conversion), `baby shower card` (7.3k, Very high) and `new baby card` (7.2k, Very high) suggest alternative product types. [Full search evidence](evidence/baby-shower-invitation-template.md).
+
 ### Result
 
-7 of 15 selected searches measured.
+8 of 15 selected searches measured.
 
 ## 5. Identify market segments for competitor research
 
