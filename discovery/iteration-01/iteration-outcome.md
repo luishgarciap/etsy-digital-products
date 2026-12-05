@@ -21,7 +21,7 @@ _TBD._
 
 ## Evidence behind the decision
 
-_TBD — link only to the measurements/learning that materially support the outcome._
+_TBD — link to the measurements and learning that support the decision._
 
 ## Next action
 
