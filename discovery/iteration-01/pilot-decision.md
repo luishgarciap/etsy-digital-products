@@ -1,6 +1,6 @@
 # Iteration 01 — Pilot Decision
 
-**Step 6: SELECT PILOT — pending**
+**Step 5: SELECT PILOT — pending**
 
 [Home](../../README.md) · [Comparison](product-comparison.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Economics](product-economics.md)
 
