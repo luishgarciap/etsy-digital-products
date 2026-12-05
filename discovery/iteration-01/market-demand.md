@@ -214,7 +214,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 
 Open Etsy Shop Manager → Stats → Marketplace Insights. Enter the selected search terms from [Table 9](#weekly-search-selection). Record 30-day searches, search results, reported search growth, conversion rating, median purchase price range and relevant related searches. Save each result within seven days. [Official instructions](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool).
 
-For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Add useful related search terms to Tables 1–7 for subsequent research.
+For each term, inspect up to 20 organic Etsy results and count those that match the intended digital product. Record the number inspected and the number of relevant digital listings. Record relevant related searches and promising listings for [Activity 2.2 — Competitors](competitors.md).
 
 ### Etsy validation results
 
@@ -224,6 +224,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 |---|---|---:|---:|---:|---|---|---|
 | `matcha menu` | 5 Dec 2026 | 53 | 5.7k | +116.7% | Low | Not enough data | Not yet inspected |
 | `editable coffee menu` | 5 Dec 2026 | 0 | 0 | 0.0% | Error | Not reported | Not yet inspected |
+| `letter to santa coloring page` | 5 Dec 2026 | 163 | 8k | −46.9% | Very high | Not reported | 6 relevant printable-style products visible; full sample pending |
 
 ### Findings
 
@@ -243,9 +244,15 @@ Source: partners' Etsy Marketplace Insights result copied on 5 December 2026; da
 
 The related terms broaden the product investigation beyond the original exact search. Consider them for a later batch.
 
+**Letter to Santa coloring page:** 163 searches, approximately 8,000 results and Very high conversion in the detailed 30-day report. A separate screenshot shows 348 searches and 8.3k results for the same term; the cause of the discrepancy is unknown. The 12-month chart peaks in November, indicating strongly seasonal demand. The six visible product cards display Bestseller badges and printable-style Santa letters. Confirm digital delivery and item-specific reviews in Activity 2.2.
+
+Related searches (30-day searches / results / conversion): `christmas coloring pages` 10.6k / 72.7k / Very high; `santa letter template` 3.5k / 26.3k / Very high; `christmas gift tags printable` 4.2k / 126k / Typical; `elf on the shelf letter` 6.1k / 8.8k / Very high (check intellectual property restrictions before considering a product).
+
+Reference listings to investigate in [Activity 2.2 — Competitors](competitors.md): YourFrugalFriend (£1.35; 4.9; 2.7k displayed reviews), CreamartiPrintable (£3.86; 4.8; 880 displayed reviews), and MNLPrintsShop (£2.54; 4.9; 671 displayed reviews). All three display Bestseller badges. These are search-card observations, not confirmed item-review counts. Source: partner's two Etsy screenshots and copied detailed results, 5 December 2026.
+
 ### Result
 
-2 of 15 selected searches measured.
+3 of 15 selected searches measured.
 
 ## 5. Identify market segments for competitor research
 
