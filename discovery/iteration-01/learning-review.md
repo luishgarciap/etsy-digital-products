@@ -1,35 +1,45 @@
 # Iteration 01 — Learning Review
 
-**Process:** LEARN
+**Step 9: LEARN — pending pilot evidence**
 
-[Home](../../README.md) · [Process](../../process-map.md) · [Frame](opportunity-frame.md) · [Market & demand](market-demand.md) · [Competitors](competitors.md) · [Product economics](product-economics.md) · [Assessment](opportunity-assessment.md) · [Comparison](product-comparison.md) · [Pilot decision](pilot-decision.md) · [Pilot plan](pilot-plan.md) · [Measurement](measurement.md) · [Learning](learning-review.md) · [Outcome](iteration-outcome.md) · [References](../../knowledge/references.md)
-
----
-
-## Hypothesis review
-
-| Hypothesis | Evidence observed | Conclusion | Business implication |
-|---|---|---|---|
-| | | | |
-
-## What worked
-_TBD after pilot._
-
-## What did not work
-_TBD after pilot._
-
-## What changed in our view
-_TBD after pilot._
-
-## Economics learned
-Compare actual price, fees, creation/support effort and contribution with [product-economics.md](product-economics.md).
-
-## Buyer / product learning
-Buyer need, product format, price, bundles, search terms, usability and adjacent products.
-
-## Remaining questions
-List only questions that can materially change the next decision.
+[Home](../../README.md) · [Measurement](measurement.md) · [Outcome](iteration-outcome.md)
 
 ---
 
-[Iteration outcome →](iteration-outcome.md)
+## Decision questions after the pilot
+
+1. Did buyers find the product?
+2. Did they show enough interest to continue?
+3. Did the product convert at a useful level?
+4. Was the price acceptable?
+5. Was creation/support effort reasonable?
+6. Can the assets produce related products efficiently?
+
+## Evidence summary
+
+| Question | Evidence | Conclusion |
+|---|---|---|
+| Demand / visibility | | |
+| Buyer interest | | |
+| Conversion | | |
+| Economics | | |
+| Production effort | | |
+| Product-family potential | | |
+
+## What to keep
+
+_TBD after pilot._
+
+## What to change
+
+_TBD after pilot._
+
+## What to stop
+
+_TBD after pilot._
+
+## Remaining question
+
+Record only the next question that could materially change the business decision.
+
+[Next: Iteration outcome →](iteration-outcome.md)
