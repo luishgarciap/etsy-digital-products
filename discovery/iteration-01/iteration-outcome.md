@@ -16,10 +16,10 @@ Review the [pilot evaluation](learning-review.md), supporting measurements and [
 
 ## Available outcomes
 
-- [ ] **EXPAND** — product evidence supports building the product family;
-- [ ] **ITERATE** — promising, but one material question needs another test;
-- [ ] **PIVOT** — switch to a different product direction;
-- [ ] **STOP** — evidence supports ending this path.
+- [ ] **EXPAND** — operate and expand the validated product family.
+- [ ] **ITERATE** — refine or test another hypothesis within the current opportunity.
+- [ ] **PIVOT** — close the current opportunity and explore one or more alternative opportunities on Etsy.
+- [ ] **STOP** — end the Etsy business project.
 
 ## Decision
 
@@ -33,4 +33,4 @@ _TBD — link to the measurements and learning that support the decision._
 
 _TBD._
 
-For another iteration or a pivot, use the applicable evidence to define the next opportunity and business question. For expansion, record the next product-family priorities. For stopping, record the closure decision.
+For iteration, return to Step 1 with the current opportunity and a refined hypothesis. For pivot, record the closure of the current opportunity and return to Step 1 to define alternative opportunities. For expansion, record the next product-family priorities. For stop, record the decision to close the Etsy project. Preserve the findings from the pilot in every case.
