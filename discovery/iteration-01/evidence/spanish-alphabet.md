@@ -13,7 +13,7 @@
 | Detailed comparison (30 days) | 191 | 8.3k | Low | −34.3% |
 | Overview with 12-month graph | 1.9k | 5.6k | Low | — |
 
-Use the detailed 30-day comparison consistently across the research batch. The annual series totals 1,776, consistent with the rounded 1.9k overview; its total is not a comparable 30-day measure. The search result counts differ by view. Median purchase price range: Not enough data.
+Use the detailed 30-day comparison consistently across the research batch. The annual series totals 1,776, below the rounded 1.9k overview. The difference is unresolved; do not treat the overview total as a comparable 30-day measure. The search result counts differ by view. Median purchase price range: Not enough data.
 
 **Table 2. Monthly search history (2026)**
 
