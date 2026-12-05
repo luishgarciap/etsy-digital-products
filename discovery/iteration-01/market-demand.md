@@ -8,85 +8,92 @@
 
 ## Executive summary
 
-We began with the six product opportunities defined in [Step 1 — Define Opportunities](define-opportunities.md) and explored how prospective buyers might search for each type of product. AI-assisted keyword discovery and public RankHero keyword pages helped build a wider list of search terms and compare preliminary demand, competing listings and prices.
+The six opportunities from [Step 1 — Define Opportunities](define-opportunities.md) provide the starting point. AI-assisted research generated initial search phrases, expanded them using RankHero and Etsy, and compared recorded estimates of search demand, competition and prices. Coffee and matcha menus, Spanish learning, occasion-specific invitations and cute/cozy colouring are among the directions worth checking further.
 
-The recorded figures suggest investigating coffee/matcha menus, Spanish learning, occasion-specific invitations and cute/cozy colouring. Sticker searches need further narrowing by use case. To keep the first round manageable, three representative searches per opportunity were shortlisted (six opportunities × three terms = 18). The next research action is to check these in Etsy's own Marketplace Insights tool and examine the relevant digital listings.
+The research has produced a proposed shortlist of three terms per opportunity (18 in total). Direct Etsy Marketplace Insights results are pending. The workflow below explains how the search lists, preliminary figures and shortlist were developed.
 
 ## How the demand research works
 
-The objective is to find buyer search terms that help answer the [business question](define-opportunities.md): which opportunities and products merit an initial market test?
+This activity supplies evidence for **Buyer demand**, the search-based part of **Competition and differentiation**, and preliminary price benchmarks for **Economics**, as defined in [Step 1 — Evaluation criteria](define-opportunities.md#evaluation-criteria).
 
-### Generate initial search terms
+```mermaid
+flowchart TD
+    A["Generate initial search terms"] --> B["Discover related terms"]
+    B --> C["Compare RankHero indicators"]
+    C --> D["Select searches for Etsy"]
+    D --> E["Check Etsy Marketplace Insights"]
+    E --> F{"Enough relevant evidence?"}
+    F -->|Further research| B
+    F -->|Yes| G["Research findings"]
+```
 
-The partners supplied the product directions and use cases; AI-assisted research translated those ideas into candidate English search phrases. A **seed term** is a starting phrase for exploring a product area, such as `coffee menu` or `spanish flashcards`. The first seeds came from the product ideas and preliminary market exploration. The exact individual author of every phrase was not recorded.
+The following sections follow this order. Each describes the work and presents its output before moving to the next activity. The discovery, screening and shortlist are recorded; direct Etsy validation and final demand findings remain pending.
 
-### Discover related terms
+## Generate initial search terms
 
-[RankHero](https://www.rankhero.com/) is a third-party keyword research service. Its public keyword pages provide reported search volumes, competing Etsy listings, price benchmarks, related terms and examples of listings. The research used these pages alongside Etsy product and shop pages to expand the seeds into related phrases. For example, the recorded `spanish flashcards` branch includes `spanish alphabet`, while the alphabet branch includes `spanish worksheets` [[28]](../../knowledge/references.md#ref-28) [[80]](../../knowledge/references.md#ref-80).
+The partners supplied the six product opportunities and buyer needs. AI-assisted research proposed initial English phrases that a prospective buyer might type into Etsy. These are called **seed terms** because they provide the starting point for discovering more specific and related searches.
 
-The [search discovery register](#search-discovery-by-opportunity) identifies the starting terms, related phrases and source of each branch. Some phrases are research suggestions derived from a buyer need or listing, awaiting their own metric lookup.
+The following examples come from the recorded search branches. They show how a product idea becomes an initial search; the detailed discovery register below also contains terms added during exploration.
 
-### Compare preliminary market indicators (RankHero screening)
+| Opportunity | Product idea | Example starting searches |
+|---|---|---|
+| Invitations / Celebrations | Editable event invitations | `wedding invitation`, `birthday invitations`, `baby shower invitations` |
+| Café / Gastronomy / Bakery | Editable menus and price lists | `coffee menu`, `bakery menu template` |
+| Bilingual Children / Family Learning | Learning resources | `spanish flashcards` |
+| Catholic / Faith-based | Prayer and sacramental resources | `catholic prayer`, `first communion` |
+| Colouring / Creative | Cute and cosy colouring products | `cute coloring pages`, `cozy coloring book` |
+| Printable & Personalised Stickers | Editable name labels and themed stickers | `custom name stickers`, `printable stickers` |
 
-Screening means using readily available indicators to identify terms worth investigating in more depth. Open the linked keyword page for each term and record the exact phrase, page URL, provider update date, retrieval date, search-volume estimate, competition count, median price and currency. The median is the middle price of the reported sample. Capture the scope and time period of the figures where the provider specifies them.
+Use these starting searches to explore public keyword pages and Etsy listings.
 
-For example, the public [matcha menu page](https://www.rankhero.com/keywords/matcha-menu) reports 4,400 monthly searches, 191 competing Etsy listings and a $6.85 median (page updated 19 May 2026; checked 5 December 2026). This combination makes the phrase worth investigating. Its example listings also include decorative posters and party signs, so a café template requires a closer check of buyer intent. [[25]](../../knowledge/references.md#ref-25)
+## Discover related terms
 
-RankHero's reported search estimates and listing counts are third-party indicators; their exact data coverage and comparability with Etsy's own search counts require confirmation. Broad terms can include physical goods and unrelated digital offers. Search volume describes interest in a phrase; product sales and conversion require additional evidence.
+[RankHero](https://www.rankhero.com/) is a third-party keyword research service with public keyword pages containing search estimates, competing listings, price benchmarks, related terms and listing examples. AI-assisted research used these pages and public Etsy offers to expand the initial phrases. Additional phrases were proposed by AI from the product ideas where a relevant niche needed exploration.
 
-### Select a manageable set of searches
+For example, the recorded `spanish flashcards` branch includes `spanish alphabet`, and the alphabet branch includes `spanish worksheets` [[28]](../../knowledge/references.md#ref-28) [[80]](../../knowledge/references.md#ref-80). This gives us three distinct learning-product directions to investigate.
 
-The AI-assisted analysis proposed a shortlist of three terms per category to give each of the six opportunities coverage while keeping the first Etsy research round manageable. The selection balances distinct buyer needs, promising reported demand/competition combinations and gaps worth investigating. Some phrases have a recorded RankHero estimate; others are relevant product-specific terms with metrics pending. The shortlist is a working research choice, with the remaining terms available for subsequent exploration.
+### How to reproduce the discovery
 
-### Check the terms using Etsy Marketplace Insights
+Search for a starting phrase on RankHero, examine related terms and relevant Etsy listings, and add useful variations to the register. Record the source for each branch. AI can suggest further variations; look up their metrics before treating them as measured terms. For the earlier research, the register retains branch-level sources; the original full query-by-query record is incomplete.
 
-Marketplace Insights provides Etsy's own search and listing counts for the previous 30 days, together with related-term and trend information. This is the next research activity, to be completed through the seller account. Open Etsy in a browser, go to Shop Manager → Stats → Marketplace Insights, enter the exact phrase and record the results in the table below. Save the observation date and screenshot or exported evidence where available. Use public Etsy listing searches to inspect digital-product relevance, formats and prices separately. [[11]](../../knowledge/references.md#ref-11)
+### Search discovery by opportunity
 
-Etsy's free allowance is 15 searches per week. Run the shortlist in two batches if using the free allowance; prioritise seasonal or leading candidates first, record the results before they expire, and use the next allowance for the remaining terms. Explore digital-specific variations where the broad phrase includes physical products.
+| Opportunity / branch | Seed or starting point | Related searches | Origin |
+|---|---|---|---|
+| Invitations / Celebrations / Wedding | wedding invitation | `wedding invite` · `wedding invitations` · `wedding invites` · `invitation template` · `invitation suite` · `wedding template` · `editable wedding` · `digital invitation` · `minimalist wedding` · `printable wedding` · `editable invite` · `wedding stationery` · `floral wedding` · `save the date` · `printable invitation` · `elegant wedding` · `rustic wedding`. [[74]](../../knowledge/references.md#ref-74) | RankHero-related terms (recorded) |
+| Invitations / Celebrations / Birthday | birthday invitations | `birthday invitation` · `editable invitation` · `digital invitation` · `printable invitation` · `invitation template` · `birthday invite` · `editable invite` · `kids birthday invite` · `girls birthday` · `digital invite` · `birthday template` · `1st birthday invite` · `kids birthday` · `party invitation` · `boy birthday invite` · `first birthday` · `2nd birthday invite`. [[27]](../../knowledge/references.md#ref-27) | RankHero-related terms (recorded) |
+| Invitations / Celebrations / Baby shower | baby shower invitations | `baby shower invitation` · `baby shower invite` · `baby shower invites` · `baby shower template` · `editable baby invite` · `baby shower bundle` · `neutral baby shower` · `girl baby shower` · `floral baby shower`. [[79]](../../knowledge/references.md#ref-79) | RankHero-related terms (recorded) |
+| Invitations / Celebrations / Cultural / religious | Cultural / religious branch | `Sikh wedding invitation` · `Anand Karaj invitation` · `Islamic wedding invitation` · `Nikah invitation` · `Hindu wedding invitation`. | Etsy specialist shops [[34]](../../knowledge/references.md#ref-34) [[41]](../../knowledge/references.md#ref-41) |
+| Café / Gastronomy / Bakery / Coffee | coffee menu | `coffee menu` · `coffee shop menu` · `cafe menu` · `coffee menu sign` · `editable menu` · `coffee menu template` · `cafe menu template` · `menu template` · `drink menu` · `editable coffee menu` · `price list template` [[24]](../../knowledge/references.md#ref-24) | RankHero-related terms (recorded) |
+| Café / Gastronomy / Bakery / Matcha | matcha menu | `matcha menu` · `matcha menu template` · `matcha cafe menu` · `coffee shop menu` · `coffee menu` · `editable menu` · `menu template` · `cafe menu template` · `matcha drink menu` · `drink menu template`. [[25]](../../knowledge/references.md#ref-25) | RankHero-related terms (recorded) |
+| Café / Gastronomy / Bakery / Bakery | bakery menu template | `bakery menu template` · `bakery menu` · `bakery price list` · `bakery price list template` · `bakery Canva template` | AI-suggested terms based on partners' bakery idea |
+| Café / Gastronomy / Bakery / Broader food-service | Broader food-service branch | `food menu template` · `restaurant menu template` · `food truck menu template` · `drink menu` · `price list template` | AI-suggested search terms |
+| Bilingual Children / Family Learning / Flashcards | spanish flashcards | `spanish vocabulary` · `learn spanish` · `bilingual flashcards` · `spanish for kids` · `printable flashcards` · `homeschool spanish` · `spanish learning` · `printable spanish` · `preschool spanish` · `spanish alphabet` · `educational cards` · `montessori cards` · `spanish printables` · `spanish animals` · `kids flashcards` · `learn spanish kids` · `spanish language` · `spanish words` · `learn spanish pdf`. [[28]](../../knowledge/references.md#ref-28) | RankHero-related terms (recorded) |
+| Bilingual Children / Family Learning / Alphabet / worksheet | spanish alphabet | `homeschool spanish` · `abecedario` · `spanish for kids` · `spanish flashcards` · `spanish printable` · `spanish worksheets` · `abecedario español` · `spanish letters` · `spanish vocabulary` · `preschool spanish` · `spanish classroom` · `learn spanish` · `alphabet coloring` · `letter tracing` · `spanish abc` · `handwriting practice`. [[80]](../../knowledge/references.md#ref-80) | RankHero-related terms (recorded) |
+| Bilingual Children / Family Learning / Family / preschool | Family / preschool branch | `spanish for kids` · `preschool spanish` · `spanish worksheets` · `bilingual flashcards` · `spanish preschool` · `kindergarten spanish`. | AI-suggested search terms |
+| Catholic / Faith-based / Prayer | catholic prayer | `catholic prayer` · `catholic prayer card` · `catholic printable` · `prayer card` · `prayer cards` · `catholic prayers for kids` · `catholic prayer cards for kids` · `rosary guide` · `hail mary` · `litany`. [[81]](../../knowledge/references.md#ref-81) | RankHero-related terms (recorded) |
+| Catholic / Faith-based / Sacraments | first communion | `first communion` · `first holy communion` · `communion invitation` · `communion invite` · `communion printable` · `communion invitation template` · `communion activity` · `first communion coloring`. [[87]](../../knowledge/references.md#ref-87) | RankHero-related terms (recorded) |
+| Catholic / Faith-based / Children / activities | Children / activities branch | `catholic kids` · `kids bible activity` · `kids bible printable` · `sunday school printable` · `sunday school craft` · `bible coloring pages` · `bible coloring book` · `religious coloring`. [[83]](../../knowledge/references.md#ref-83) | RankHero-related terms (recorded) |
+| Colouring / Creative / Cute | cute coloring pages | `cute coloring pages` · `cute coloring page` · `kids coloring pages` · `coloring book` · `adult coloring book` · `digital coloring` · `kids coloring book` · `adult coloring pages` · `relaxing coloring` · `cute coloring book` · `kawaii coloring` · `coloring book pdf` · `cozy coloring pages`. [[84]](../../knowledge/references.md#ref-84) | RankHero-related terms (recorded) |
+| Colouring / Creative / Cozy | cozy coloring book | `printable coloring` · `relaxing coloring` · `coloring book` · `adult coloring book` · `digital coloring` · `coloring pages` · `cute coloring book` · `cute coloring pages` · `adult coloring pages` · `bold easy coloring` · `cozy coloring pages` · `stress relief` · `easy coloring pages` · `kawaii coloring` · `cozy coloring` · `coloring bundle` · `kawaii coloring book` · `cozy girl coloring` · `bold and easy`. [[85]](../../knowledge/references.md#ref-85) | RankHero-related terms (recorded) |
+| Printable & Personalised Stickers / Personalised / school | `custom name stickers` | `kids name stickers`, `school supply labels`, `editable school labels`, `printable name labels`, `personalised notebook stickers` | AI-suggested related terms; starting term has a recorded RankHero estimate [[92]](../../knowledge/references.md#ref-92) |
+| Printable & Personalised Stickers / Cute / aesthetic | `kawaii sticker` | `cute sticker sheet`, `kawaii sticker sheet`, `pastel sticker pack`, `girly stickers` | AI-suggested related terms; starting term has a recorded RankHero estimate [[93]](../../knowledge/references.md#ref-93) |
+| Printable & Personalised Stickers / Bookish / journal | `bookish sticker` | `kindle stickers`, `cute book sticker`, `reading journal stickers`, `printable book stickers` | AI-suggested related terms; starting term has a recorded RankHero estimate [[94]](../../knowledge/references.md#ref-94) |
+| Printable & Personalised Stickers / Faith | `bible journaling stickers` | `christian stickers`, `catholic stickers`, `scripture stickers`, `first communion stickers` | AI-suggested related terms; starting term has a recorded RankHero estimate [[95]](../../knowledge/references.md#ref-95) |
+| Printable & Personalised Stickers / Colouring / activity | Colour-your-own product idea | `coloring sticker sheet`, `printable coloring stickers`, `color your own stickers` | AI-suggested related terms based on product ideas |
+| Printable & Personalised Stickers / Celebration | Celebration product idea | `birthday favor stickers`, `baby shower sticker template` | AI-suggested related terms based on product ideas |
 
-## Etsy Marketplace Insights — 18 searches
+The [personalised school-label buyer example](define-opportunities.md#example-buyer-use-personalised-school-labels) explains the origin of this search branch. The Brazilian print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109) illustrate the physical application; Etsy demand for editable digital templates remains to be measured.
 
-The table records why each of the three phrases was selected and whether a preliminary metric is already available. Follow the linked screening and discovery registers for the underlying evidence.
+## Compare RankHero indicators
 
-| Category | Search 1 | Search 2 | Search 3 | Rationale |
-|---|---|---|---|---|
-| Invitations / Celebrations | `wedding invite` | `bday invite` | `baby shower invites` | Three measured occasion terms from the wedding, birthday and baby-shower branches. `bday invite` was shortlisted to check the reported difference from other birthday phrases. [[75]](../../knowledge/references.md#ref-75) [[78]](../../knowledge/references.md#ref-78) [[79]](../../knowledge/references.md#ref-79) |
-| Café / Gastronomy / Bakery | `coffee menu` | `matcha menu` | `bakery menu template` | Coffee and matcha have recorded estimates; bakery comes from the proposed bakery product use case and requires its own measurement. [[24]](../../knowledge/references.md#ref-24) [[25]](../../knowledge/references.md#ref-25) |
-| Bilingual Children / Family | `spanish flashcards` | `spanish alphabet` | `spanish worksheets` | Flashcards is a seed; alphabet was found in the related-term branch and has a recorded estimate; worksheets comes from the alphabet/learning branch with metrics pending. [[28]](../../knowledge/references.md#ref-28) [[80]](../../knowledge/references.md#ref-80) |
-| Catholic / Faith | `catholic prayer card` | `communion printable` | `bible coloring pages` | Prayer card and communion printable come from the prayer and sacrament branches; their exact-term estimates are pending. Bible colouring has recorded metrics. [[81]](../../knowledge/references.md#ref-81) [[87]](../../knowledge/references.md#ref-87) [[83]](../../knowledge/references.md#ref-83) |
-| Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` | Three measured terms representing cute style, cozy books and a broad printable benchmark. [[84]](../../knowledge/references.md#ref-84) [[85]](../../knowledge/references.md#ref-85) [[86]](../../knowledge/references.md#ref-86) |
-| Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` | Three recorded estimates selected from the personalised-label, aesthetic and reading branches. Digital relevance requires checking. [[92]](../../knowledge/references.md#ref-92) [[93]](../../knowledge/references.md#ref-93) [[94]](../../knowledge/references.md#ref-94) |
+Screening means comparing readily available indicators to decide which searches merit further investigation. For each relevant phrase, open its linked RankHero page and record the estimated monthly searches, competing listings, median price (the middle price in the reported sample), currency, source update date and retrieval date. Check which products appear in the results.
 
-Record **30-day searches, Etsy listings, trend and related terms** from Marketplace Insights, plus separately observed digital listings and price ranges.
+For example, the recorded source recheck for [matcha menu](https://www.rankhero.com/keywords/matcha-menu) reported 4,400 monthly searches, 191 competing Etsy listings and a $6.85 median [[25]](../../knowledge/references.md#ref-25). This makes the term worth checking further, although decorative posters and party signs also appear in the results.
 
-## Etsy validation results
+### Cross-category screening
 
-**Status:** results pending. Record each exact search, date, 30-day searches, competing listings and related terms in the table. Record visible product prices separately from Marketplace Insights metrics. The shortlist comprises 18 terms; the platform baseline records a weekly free-search allowance of 15.
-
-| Search | Date | Etsy searches (30 days) | Etsy listings | Related terms / notable listings |
-|---|---|---:|---:|---|
-| `wedding invite` | Pending | — | — | — |
-| `bday invite` | Pending | — | — | — |
-| `baby shower invites` | Pending | — | — | — |
-| `coffee menu` | Pending | — | — | — |
-| `matcha menu` | Pending | — | — | — |
-| `bakery menu template` | Pending | — | — | — |
-| `spanish flashcards` | Pending | — | — | — |
-| `spanish alphabet` | Pending | — | — | — |
-| `spanish worksheets` | Pending | — | — | — |
-| `catholic prayer card` | Pending | — | — | — |
-| `communion printable` | Pending | — | — | — |
-| `bible coloring pages` | Pending | — | — | — |
-| `cute coloring pages` | Pending | — | — | — |
-| `cozy coloring book` | Pending | — | — | — |
-| `printable coloring pages` | Pending | — | — | — |
-| `custom name stickers` | Pending | — | — | — |
-| `kawaii sticker` | Pending | — | — | — |
-| `bookish sticker` | Pending | — | — | — |
-
-## Cross-category screening
-
-Historical estimates transcribed into the research record. Individual capture dates and archived raw extracts are incomplete. Reopen the cited keyword pages before relying on any value; record revised figures alongside earlier observations. The current review checked the matcha and Spanish alphabet examples; the other rows await source rechecking.
+Historical estimates transcribed into the research record. Individual capture dates and archived raw extracts are incomplete. Reopen the cited keyword pages before relying on any value; record revised figures alongside earlier observations. The previous source review checked the matcha and Spanish alphabet examples; the other rows await source rechecking.
 
 | Opportunity | Search | Searches / month | Competition | Median | Current signal |
 |---|---|---:|---:|---:|---|
@@ -118,43 +125,7 @@ Historical estimates transcribed into the research record. Individual capture da
 
 **Interpretation:** compare reported demand, competition, price and digital relevance together. The ratio between searches and listings has different units and does not estimate sales or conversion.
 
-## Search discovery by opportunity
-
-| Opportunity / branch | Seed or starting point | Related searches | Origin |
-|---|---|---|---|
-| Invitations / Celebrations / Wedding | wedding invitation | `wedding invite` · `wedding invitations` · `wedding invites` · `invitation template` · `invitation suite` · `wedding template` · `editable wedding` · `digital invitation` · `minimalist wedding` · `printable wedding` · `editable invite` · `wedding stationery` · `floral wedding` · `save the date` · `printable invitation` · `elegant wedding` · `rustic wedding`. [[74]](../../knowledge/references.md#ref-74) | RankHero-related terms (recorded) |
-| Invitations / Celebrations / Birthday | birthday invitations | `birthday invitation` · `editable invitation` · `digital invitation` · `printable invitation` · `invitation template` · `birthday invite` · `editable invite` · `kids birthday invite` · `girls birthday` · `digital invite` · `birthday template` · `1st birthday invite` · `kids birthday` · `party invitation` · `boy birthday invite` · `first birthday` · `2nd birthday invite`. [[27]](../../knowledge/references.md#ref-27) | RankHero-related terms (recorded) |
-| Invitations / Celebrations / Baby shower | baby shower invitations | `baby shower invitation` · `baby shower invite` · `baby shower invites` · `baby shower template` · `editable baby invite` · `baby shower bundle` · `neutral baby shower` · `girl baby shower` · `floral baby shower`. [[79]](../../knowledge/references.md#ref-79) | RankHero-related terms (recorded) |
-| Invitations / Celebrations / Cultural / religious | Cultural / religious branch | `Sikh wedding invitation` · `Anand Karaj invitation` · `Islamic wedding invitation` · `Nikah invitation` · `Hindu wedding invitation`. | Etsy specialist shops [[34]](../../knowledge/references.md#ref-34) [[41]](../../knowledge/references.md#ref-41) |
-| Café / Gastronomy / Bakery / Coffee | coffee menu | `coffee menu` · `coffee shop menu` · `cafe menu` · `coffee menu sign` · `editable menu` · `coffee menu template` · `cafe menu template` · `menu template` · `drink menu` · `editable coffee menu` · `price list template` [[24]](../../knowledge/references.md#ref-24) | RankHero-related terms (recorded) |
-| Café / Gastronomy / Bakery / Matcha | matcha menu | `matcha menu` · `matcha menu template` · `matcha cafe menu` · `coffee shop menu` · `coffee menu` · `editable menu` · `menu template` · `cafe menu template` · `matcha drink menu` · `drink menu template`. [[25]](../../knowledge/references.md#ref-25) | RankHero-related terms (recorded) |
-| Café / Gastronomy / Bakery / Bakery | bakery menu template | `bakery menu template` · `bakery menu` · `bakery price list` · `bakery price list template` · `bakery Canva template` | Partner/research seed |
-| Café / Gastronomy / Bakery / Broader food-service | Broader food-service branch | `food menu template` · `restaurant menu template` · `food truck menu template` · `drink menu` · `price list template` | Working hypotheses |
-| Bilingual Children / Family Learning / Flashcards | spanish flashcards | `spanish vocabulary` · `learn spanish` · `bilingual flashcards` · `spanish for kids` · `printable flashcards` · `homeschool spanish` · `spanish learning` · `printable spanish` · `preschool spanish` · `spanish alphabet` · `educational cards` · `montessori cards` · `spanish printables` · `spanish animals` · `kids flashcards` · `learn spanish kids` · `spanish language` · `spanish words` · `learn spanish pdf`. [[28]](../../knowledge/references.md#ref-28) | RankHero-related terms (recorded) |
-| Bilingual Children / Family Learning / Alphabet / worksheet | spanish alphabet | `homeschool spanish` · `abecedario` · `spanish for kids` · `spanish flashcards` · `spanish printable` · `spanish worksheets` · `abecedario español` · `spanish letters` · `spanish vocabulary` · `preschool spanish` · `spanish classroom` · `learn spanish` · `alphabet coloring` · `letter tracing` · `spanish abc` · `handwriting practice`. [[80]](../../knowledge/references.md#ref-80) | RankHero-related terms (recorded) |
-| Bilingual Children / Family Learning / Family / preschool | Family / preschool branch | `spanish for kids` · `preschool spanish` · `spanish worksheets` · `bilingual flashcards` · `spanish preschool` · `kindergarten spanish`. | Working hypotheses |
-| Catholic / Faith-based / Prayer | catholic prayer | `catholic prayer` · `catholic prayer card` · `catholic printable` · `prayer card` · `prayer cards` · `catholic prayers for kids` · `catholic prayer cards for kids` · `rosary guide` · `hail mary` · `litany`. [[81]](../../knowledge/references.md#ref-81) | RankHero-related terms (recorded) |
-| Catholic / Faith-based / Sacraments | first communion | `first communion` · `first holy communion` · `communion invitation` · `communion invite` · `communion printable` · `communion invitation template` · `communion activity` · `first communion coloring`. [[87]](../../knowledge/references.md#ref-87) | RankHero-related terms (recorded) |
-| Catholic / Faith-based / Children / activities | Children / activities branch | `catholic kids` · `kids bible activity` · `kids bible printable` · `sunday school printable` · `sunday school craft` · `bible coloring pages` · `bible coloring book` · `religious coloring`. [[83]](../../knowledge/references.md#ref-83) | RankHero-related terms (recorded) |
-| Colouring / Creative / Cute | cute coloring pages | `cute coloring pages` · `cute coloring page` · `kids coloring pages` · `coloring book` · `adult coloring book` · `digital coloring` · `kids coloring book` · `adult coloring pages` · `relaxing coloring` · `cute coloring book` · `kawaii coloring` · `coloring book pdf` · `cozy coloring pages`. [[84]](../../knowledge/references.md#ref-84) | RankHero-related terms (recorded) |
-| Colouring / Creative / Cozy | cozy coloring book | `printable coloring` · `relaxing coloring` · `coloring book` · `adult coloring book` · `digital coloring` · `coloring pages` · `cute coloring book` · `cute coloring pages` · `adult coloring pages` · `bold easy coloring` · `cozy coloring pages` · `stress relief` · `easy coloring pages` · `kawaii coloring` · `cozy coloring` · `coloring bundle` · `kawaii coloring book` · `cozy girl coloring` · `bold and easy`. [[85]](../../knowledge/references.md#ref-85) | RankHero-related terms (recorded) |
-
-## Sticker search universe
-
-These are candidate phrases developed through AI-assisted exploration of the partners' label, decorative and cross-category ideas. The screening table records the phrases with historical estimates; further exact-term lookups and source checks remain pending.
-
-| Branch | Searches |
-|---|---|
-| Personalised / school | `kids name stickers`, `school supply labels`, `editable school labels`, `printable name labels`, `personalised notebook stickers` |
-| Cute / aesthetic | `cute sticker sheet`, `kawaii sticker sheet`, `pastel sticker pack`, `girly stickers` |
-| Bookish / journal | `kindle stickers`, `cute book sticker`, `reading journal stickers`, `printable book stickers` |
-| Faith | `christian stickers`, `catholic stickers`, `scripture stickers`, `first communion stickers` |
-| Colouring / activity | `coloring sticker sheet`, `printable coloring stickers`, `color your own stickers` |
-| Celebration | `birthday favor stickers`, `baby shower sticker template` |
-
-The [personalised school-label buyer example](define-opportunities.md#example-buyer-use-personalised-school-labels) explains the origin of this search branch. The Brazilian print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109) illustrate the physical application; Etsy demand for editable digital templates remains to be measured.
-
-## Current seasonal window
+### Seasonal search indicators
 
 | Search | Searches / month | Competition | Median | Why it matters |
 |---|---:|---:|---:|---|
@@ -163,9 +134,61 @@ The [personalised school-label buyer example](define-opportunities.md#example-bu
 | `christmas menu` | ~14.8k | ~11.1k | ~$6.25 | Direct Café seasonal opportunity [[101]](../../knowledge/references.md#ref-101) |
 | `new years eve invite` | ~2.9k | ~3.3k | ~$7.99 | Focused invitation opportunity [[102]](../../knowledge/references.md#ref-102) |
 
-Historical December peaks were much higher for these seasonal terms, so timing matters. [[100]](../../knowledge/references.md#ref-100) [[101]](../../knowledge/references.md#ref-101) [[102]](../../knowledge/references.md#ref-102) [[103]](../../knowledge/references.md#ref-103)
+Earlier research recorded higher historical December peaks for these terms. Recheck the trend before treating any seasonal estimate as current. [[100]](../../knowledge/references.md#ref-100) [[101]](../../knowledge/references.md#ref-101) [[102]](../../knowledge/references.md#ref-102) [[103]](../../knowledge/references.md#ref-103)
 
-## Seasonal product hypotheses
+## Select searches for Etsy
+
+To keep the initial direct Etsy research manageable, the AI-assisted analysis proposed three representative terms for each of the six opportunities. The selection covers different buyer needs, promising preliminary indicators and gaps requiring measurement. The resulting 18 terms are a proposed research shortlist for partner review. Seasonal terms and other related phrases remain available for targeted follow-up.
+
+### Etsy Marketplace Insights — 18 searches
+
+The table records why each of the three phrases was selected and whether a preliminary metric is already available. Follow the linked screening and discovery registers for the underlying evidence.
+
+| Category | Search 1 | Search 2 | Search 3 | Rationale |
+|---|---|---|---|---|
+| Invitations / Celebrations | `wedding invite` | `bday invite` | `baby shower invites` | Three occasion terms with recorded estimates from the wedding, birthday and baby-shower branches. `bday invite` was shortlisted to check the reported difference from other birthday phrases. [[75]](../../knowledge/references.md#ref-75) [[78]](../../knowledge/references.md#ref-78) [[79]](../../knowledge/references.md#ref-79) |
+| Café / Gastronomy / Bakery | `coffee menu` | `matcha menu` | `bakery menu template` | Coffee and matcha have recorded estimates; bakery comes from the proposed bakery product use case and requires its own measurement. [[24]](../../knowledge/references.md#ref-24) [[25]](../../knowledge/references.md#ref-25) |
+| Bilingual Children / Family | `spanish flashcards` | `spanish alphabet` | `spanish worksheets` | Flashcards is a seed; alphabet was found in the related-term branch and has a recorded estimate; worksheets comes from the alphabet/learning branch with metrics pending. [[28]](../../knowledge/references.md#ref-28) [[80]](../../knowledge/references.md#ref-80) |
+| Catholic / Faith | `catholic prayer card` | `communion printable` | `bible coloring pages` | Prayer card and communion printable come from the prayer and sacrament branches; their exact-term estimates are pending. Bible colouring has recorded metrics. [[81]](../../knowledge/references.md#ref-81) [[87]](../../knowledge/references.md#ref-87) [[83]](../../knowledge/references.md#ref-83) |
+| Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` | Three terms with recorded estimates representing cute style, cozy books and a broad printable benchmark. [[84]](../../knowledge/references.md#ref-84) [[85]](../../knowledge/references.md#ref-85) [[86]](../../knowledge/references.md#ref-86) |
+| Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` | Three recorded estimates selected from the personalised-label, aesthetic and reading branches. Digital relevance requires checking. [[92]](../../knowledge/references.md#ref-92) [[93]](../../knowledge/references.md#ref-93) [[94]](../../knowledge/references.md#ref-94) |
+
+## Check Etsy Marketplace Insights
+
+Marketplace Insights provides Etsy's own search and listing counts for the previous 30 days, with trends and related terms. In the seller account, open Shop Manager → Stats → Marketplace Insights, enter each exact shortlisted phrase and record the results and observation date. Save the supporting evidence where available. [[11]](../../knowledge/references.md#ref-11)
+
+The recorded free allowance is 15 searches per week. Confirm the allowance in the account and run the shortlist in batches as necessary. Check relevant digital listings separately for product formats, price and buyer intent; explore more specific phrases when results include unrelated or physical products.
+
+### Etsy validation results
+
+**Status:** results pending. Record each exact search, date, 30-day searches, competing listings and related terms in the table. Record visible product prices separately from Marketplace Insights metrics. The shortlist comprises 18 terms; the platform baseline records a weekly free-search allowance of 15.
+
+| Search | Date | Etsy searches (30 days) | Etsy listings | Trend / related terms | Evidence link |
+|---|---|---:|---:|---|---|
+| `wedding invite` | Pending | — | — | — | — |
+| `bday invite` | Pending | — | — | — | — |
+| `baby shower invites` | Pending | — | — | — | — |
+| `coffee menu` | Pending | — | — | — | — |
+| `matcha menu` | Pending | — | — | — | — |
+| `bakery menu template` | Pending | — | — | — | — |
+| `spanish flashcards` | Pending | — | — | — | — |
+| `spanish alphabet` | Pending | — | — | — | — |
+| `spanish worksheets` | Pending | — | — | — | — |
+| `catholic prayer card` | Pending | — | — | — | — |
+| `communion printable` | Pending | — | — | — | — |
+| `bible coloring pages` | Pending | — | — | — | — |
+| `cute coloring pages` | Pending | — | — | — | — |
+| `cozy coloring book` | Pending | — | — | — | — |
+| `printable coloring pages` | Pending | — | — | — | — |
+| `custom name stickers` | Pending | — | — | — | — |
+| `kawaii sticker` | Pending | — | — | — | — |
+| `bookish sticker` | Pending | — | — | — | — |
+
+## Research findings
+
+Direct Etsy results are pending. Once available, compare each term's demand, listing count, trend and relevance to digital products with the recorded preliminary estimates. Flag seasonal patterns and additional searches required. Pass the findings to [Activity 2.2 — Competitors](competitors.md), [Activity 2.3 — Product Economics](product-economics.md) and [Step 3 — Assess Opportunities](opportunity-assessment.md). If material gaps remain, return to Discover related terms and investigate further.
+
+### Seasonal product ideas
 
 - Christmas menu mini-suite.
 - Hand-drawn New Year's Eve invitation.
@@ -173,6 +196,6 @@ Historical December peaks were much higher for these seasonal terms, so timing m
 - Nativity colour-and-stick / activity scene.
 - January personalised name / school labels.
 
-These candidates feed [Step 4 — Compare Candidates](product-comparison.md).
+These preliminary ideas were generated from the seasonal indicators above and the cross-category product concepts in Step 1. They feed [Step 4 — Compare Candidates](product-comparison.md).
 
 [Next: Activity 2.2 — Competitors](competitors.md)
