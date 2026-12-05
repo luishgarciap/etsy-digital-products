@@ -26,7 +26,7 @@ flowchart TD
 
 ### How the process works
 
-The process starts with product ideas from the project partners, their interests and experience, and preliminary market observations. We organise these into opportunities and define the business decision that the investigation must support. Market research then tests the ideas through search demand, competing offers, buyer reviews and economics. Assessment identifies credible directions; comparison brings specific product candidates together using common criteria.
+The process starts with product ideas from the project partners, their interests and experience, and preliminary market observations. We organise these into opportunities and define the business decision that the investigation must support. Market research then explores buyer search terms, checks demand and competing offers, examines buyer reviews and estimates economics. Each working document explains the sources, steps and selection criteria used to produce its findings. Assessment identifies credible directions; comparison brings specific product candidates together using common criteria.
 
 Each iteration is guided by a business question that reflects the decision required at that stage. The first iteration focuses on identifying promising product opportunities and selecting products for initial market validation. Later iterations may address product improvement, alternative opportunities, sales growth or profitability. An unresolved question can carry forward into the next iteration.
 
