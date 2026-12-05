@@ -43,6 +43,10 @@
 | 3 Dec | 0 | 0 |
 | 4 Dec | 0 | 0 |
 
+**Figure 1. Annual search trend (January–December 2026).** [Original Etsy screenshot](https://chatgpt.com/library/d/6b142922262081918f70ed8b4dfd9410), file `first-communion-activity-12-months.webp`.
+
+The annual chart shows peaks of approximately 30–31 monthly searches in March–April and 25 in September. The header displays 139 searches and 10.7k results, whereas the detailed 30-day report displays 7 and 9.5k. The discrepancy is unresolved; retain the detailed report for comparison with other searches. The annual chart is read visually and December is incomplete.
+
 ## Related searches
 
 **Table 2. Related search terms**
@@ -74,6 +78,6 @@ Two relevant digital product leads: a single activity sheet and a mini lesson ki
 
 ## Findings
 
-Weak demand for the exact search in the observed 30 days. Check demand across the year before assessing the seasonal First Communion product type. Neither the exact term nor the supplied related terms provide a strong conversion signal. Retain the two listing leads for comparison if the product type advances.
+Weak demand for the exact search in the observed 30 days. The annual chart confirms modest seasonal peaks in March–April and September, with low absolute search volume. Neither the exact term nor the supplied related terms provide a strong conversion signal. Retain the two listing leads for comparison if the product type advances.
 
 **Result:** 1 search measured, 9 related terms and 2 product leads recorded.
