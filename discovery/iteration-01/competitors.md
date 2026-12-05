@@ -14,6 +14,8 @@ Public listing observations and review findings are recorded below. The partners
 
 ## How the competitor research works
 
+This activity collects [C2 — Competition and differentiation](define-opportunities.md#evaluation-criteria) evidence from relevant listings and buyer feedback. Product contents, prices, editing and delivery formats also provide inputs for C3 — Economics, C4 — Production feasibility and C5 — Repeatability. Hands-on inspection and our own creation tests will fill the remaining gaps.
+
 ### Find relevant products and shops
 
 Start with the buyer use cases in [Step 1 — Define Opportunities](define-opportunities.md) and the seed/related phrases in [Activity 2.1 — Market & Demand](market-demand.md). The earlier AI-assisted research explored publicly accessible Etsy listings, shop pages and search results, using keywords and product examples to identify candidate shops. Use Etsy's digital-item filter where available and inspect the listing description to confirm how the product is delivered. Follow a listing to its shop to see related products and bundles.
@@ -91,7 +93,7 @@ Use the purchase and inspection record below to capture the actual buyer experie
 | [Homeschoolwithlizz](https://www.etsy.com/shop/Homeschoolwithlizz) [[54]](../../knowledge/references.md#ref-54) | [Spanish-English Flashcards](https://www.etsy.com/listing/1514230515/spanish-flashcards-kids-spanish-words) [[55]](../../knowledge/references.md#ref-55) | Smaller thematic-resource contrast |
 | [DigitalDoodlesToday](https://www.etsy.com/shop/DigitalDoodlesToday) [[56]](../../knowledge/references.md#ref-56) | [Dutch bundle](https://www.etsy.com/ie/listing/1737832736/dutch-big-bundle-learn-dutch-dutch) [[57]](../../knowledge/references.md#ref-57); [Russian flashcards](https://www.etsy.com/il-en/listing/1738884486/russian-flashcards-for-beginners-russian) [[58]](../../knowledge/references.md#ref-58) | Multilingual architecture; Dutch bundle €13.33 sale snapshot, five PDFs; Russian product 112 cards |
 
-**Buyer evidence:** DoodleSafari's worksheet listing has an Etsy-generated review summary describing attractive, well-organised resources; individual reviews mention ease of use. Homeschoolwithlizz has positive general educational shop feedback; Spanish-specific evidence is limited. Regional Spanish differences are a QA consideration. [[53]](../../knowledge/references.md#ref-53) [[54]](../../knowledge/references.md#ref-54)
+**Buyer evidence:** DoodleSafari's worksheet listing has an Etsy-generated review summary describing attractive, well-organised resources; individual reviews mention ease of use. Homeschoolwithlizz has positive general educational shop feedback; Spanish-specific evidence is limited. Check regional vocabulary and Spanish-language accuracy. [[53]](../../knowledge/references.md#ref-53) [[54]](../../knowledge/references.md#ref-54)
 
 **Comparison focus:** small thematic resource, reusable multilingual system, large bundle.
 
@@ -150,7 +152,7 @@ Critical review coverage is limited across most candidates. Prioritise product-s
 
 ## Purchase and inspection record
 
-| Product | Date / price paid | Files and editing workflow | Buyer experience | Creation implications |
+| Product | Date / price paid (C3) | Files and editing workflow (C4) | Buyer experience and differentiation (C2) | Creation and reuse implications (C4–C5) |
 |---|---|---|---|---|
 | Pending | — | — | — | — |
 

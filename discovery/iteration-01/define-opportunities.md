@@ -27,7 +27,7 @@ The opportunity set originates from the partners' ideas and preliminary observat
 
 ### Example buyer use: personalised school labels
 
-Parents need to identify their children's school belongings, such as pencils, books and notebooks. This led to the idea of an editable digital label sheet: the buyer purchases the template on Etsy, adds the child's name, and prints the labels at home or through a local print shop. The Brazilian print-shop examples illustrate the practical use of personalised school labels [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109). Demand for the proposed digital template will be investigated in [Activity 2.1 — Market & Demand](market-demand.md#sticker-search-universe) and [Activity 2.2 — Competitors](competitors.md#printable--personalised-stickers).
+Parents need to identify their children's school belongings, such as pencils, books and notebooks. This led to the idea of an editable digital label sheet: the buyer purchases the template on Etsy, adds the child's name, and prints the labels at home or through a local print shop. The Brazilian print-shop examples illustrate the practical use of personalised school labels [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109). Demand for the proposed digital template will be investigated in [Activity 2.1 — Market & Demand](market-demand.md#search-discovery-by-opportunity) and [Activity 2.2 — Competitors](competitors.md#printable--personalised-stickers).
 
 ## How the business question was derived
 
@@ -37,15 +37,19 @@ The six directions create several possible paths: launch a focused invitation, a
 
 The business question brings together two decisions: which opportunities are commercially credible and which products provide useful initial tests. It guides the market research and comparison. Other business questions may concern buyer segments, sales growth or profitability, depending on the decision required. Subsequent iterations may retain, refine or replace the question in light of the evidence. The pilot hypotheses will be defined during [Step 5 — Select Pilot](pilot-decision.md).
 
-The following criteria derive from the business question. Together they cover market attractiveness, buyer value and our ability to produce commercially viable digital products:
+## Evaluation criteria
 
-| Criterion | Evidence to collect |
-|---|---|
-| Buyer demand | Recurring demand, search terms, search volume, seasonality and buyer use cases |
-| Competition and differentiation | Relevant competing listings, distinctive offers, buyer reviews, complaints and unmet needs |
-| Economics | Market price, UK Etsy costs and potential contribution |
-| Production feasibility | Creation time, language/content QA, Canva/AI workflow and support requirements |
-| Repeatability | Potential to reuse artwork or layouts across related products |
+The five criteria follow from the business question: we need evidence of buyer interest, room to compete, commercial viability, the ability to create the products and the potential to develop related products efficiently. Each criterion has an identifier used in the research, assessment and comparison.
+
+| Criterion | Evidence or measure | Where evidence is collected |
+|---|---|---|
+| **C1 — Buyer demand** | Buyer need; search counts over a stated period; seasonality; relevant digital-product interest | [Activity 2.1 — Market & Demand](market-demand.md) |
+| **C2 — Competition and differentiation** | Competing listing counts; relevant digital offers; buyer reviews and complaints; proposed distinctive features | [Activity 2.1](market-demand.md) and [Activity 2.2 — Competitors](competitors.md) |
+| **C3 — Economics** | Comparable prices; proposed GBP price; applicable fees; contribution per order; contribution per creation hour under stated sales assumptions | [Activity 2.3 — Product Economics](product-economics.md) |
+| **C4 — Production feasibility** | Measured creation and support time; ability to deliver editable or printable files; checks for language accuracy, content accuracy and file quality | [Activity 2.2](competitors.md) and [Activity 2.3](product-economics.md) |
+| **C5 — Repeatability** | Reusable illustrations, content and layouts; related product ideas; measured effort to create a variant | [Activity 2.2](competitors.md) and [Activity 2.3](product-economics.md) |
+
+[Step 3 — Assess Opportunities](opportunity-assessment.md#assessment-against-the-five-criteria) applies these criteria to the six opportunities. [Step 4 — Compare Candidates](product-comparison.md#current-candidate-models) applies the same criteria to specific product concepts. The partners use the comparison to select pilot products and identify testable assumptions in [Step 5 — Select Pilot](pilot-decision.md). Search counts, prices and creation hours are measures; differentiation and buyer needs also require qualitative evidence. Criteria remain stable within the iteration; any change is recorded with its rationale.
 
 ## Cross-category ideas
 

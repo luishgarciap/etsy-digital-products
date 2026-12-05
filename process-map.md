@@ -37,7 +37,7 @@ Iteration and pivot carry forward applicable findings from earlier work. [Step 1
 
 ## Documentation standard
 
-Use the nine numbered steps and their exact names as defined in the README. Step 2 — Research Market contains activities 2.1 (Market & Demand), 2.2 (Competitors) and 2.3 (Product Economics). Refer to numbered steps and activities by their identifier and name, linking to the relevant working document. An iteration is a research and validation cycle through this process. Local procedures use action headings or lists.
+Use the nine numbered steps and their exact names as defined in the README. Step 2 — Research Market contains activities 2.1 (Market & Demand), 2.2 (Competitors) and 2.3 (Product Economics). Refer to numbered steps and activities by their identifier and name, linking to the relevant working document. An iteration is a research and validation cycle through this process. Local procedures use action headings or lists. Where an activity has a workflow diagram, the document follows the same sequence and places each result under the action that produces it. Use the evaluation criteria defined in Step 1 consistently in Steps 2–5, linking each criterion to the relevant evidence. Define abbreviations at first use or use plain language.
 
 
 Each working file starts with a concise executive summary. Its methodology explains where the inputs came from, why the activity is needed, how the work was performed or will be performed, and how the results feed subsequent steps. Include a concrete example where it helps reproduce the method.

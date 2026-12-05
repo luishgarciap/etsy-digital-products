@@ -12,6 +12,8 @@ The recorded invitation and café search medians are generally higher than those
 
 ## How the product economics are assessed
 
+This activity collects evidence for [C3 — Economics, C4 — Production feasibility and C5 — Repeatability](define-opportunities.md#evaluation-criteria). The price and contribution worksheet supports C3; the production record supports C4 and C5.
+
 Market price benchmarks originate in the [RankHero screening](market-demand.md#cross-category-screening) and [competitor research](competitors.md). The UK Etsy fee rules come from the [economics baseline](../../knowledge/economics-baseline.md). These inputs allow an initial price comparison. Candidate-specific economics require the following steps:
 
 1. Select comparable digital listings with similar contents and delivery format. Record price, currency, date and discount; use the historical keyword median as context.
@@ -45,8 +47,8 @@ Current seasonal benchmarks: **Christmas menu ~$6.25** and **New Year's Eve invi
 | Coordinated invitation suite | Higher order value from matching pieces | More design/setup work per theme |
 | Café menu | Practical value; reasonable current price signal | Need strong visual quality and easy editing |
 | Small business kit | Reuses menu assets across several products | More setup before the first sale |
-| Small bilingual resource | Reusable content/illustrations | Low price + language/education QA |
-| Large bilingual bundle | High perceived quantity | Production/QA can become excessive |
+| Small bilingual resource | Reusable content/illustrations | Low price + language and educational content checks |
+| Large bilingual bundle | High perceived quantity | Creation and content-checking effort can become excessive |
 | Compact faith resource | Low production scope | Low price ceiling for simple files |
 | Faith/children activity | Reusable artwork and seasonal/sacramental variants | Need accurate content and clear use case |
 | Hand-drawn colouring | Originality and repeat buyers possible | High creation time if every page is unique |
@@ -57,7 +59,7 @@ Current seasonal benchmarks: **Christmas menu ~$6.25** and **New Year's Eve invi
 
 We should collect this from direct product inspection and our first creation test.
 
-| Candidate model | Creation hours | Reusable assets | Personalisation/support | Family/bundle path | Decision |
+| Candidate model | C4: Creation hours | C5: Reusable assets | C4: Support time and quality checks | C5: Family/bundle path and variant effort | Evidence / status |
 |---|---:|---|---|---|---|
 | Editable invitation | | | | | |
 | Café menu / mini-suite | | | | | |

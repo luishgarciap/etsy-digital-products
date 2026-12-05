@@ -12,7 +12,7 @@ Pilot selection: pending. The pilot will test selected products and their commer
 
 ## How the pilot is selected and hypotheses defined
 
-Start with the [candidate comparison](product-comparison.md) and the [business question](define-opportunities.md). The partners review the evidence and select the products that can be tested within the available time and budget. Record the supporting candidate, buyer need, proposed price, alternatives considered and reason for selection.
+Start with the [candidate comparison](product-comparison.md) and the [business question](define-opportunities.md). The partners review the evidence and select the products that can be tested within the available time and budget. Record the supporting candidate, buyer need, proposed price, alternatives considered and reason for selection against [criteria C1–C5](define-opportunities.md#evaluation-criteria). Use the comparison matrix to identify material gaps.
 
 For each selected product, identify the assumptions that could affect its commercial viability. Turn each material assumption into a testable hypothesis with a stable ID, expected result and measure. For example, if an editable label sheet is selected, a production hypothesis could concern the time needed to create and check a new design; a demand hypothesis could concern relevant search traffic. These examples illustrate the method. The actual hypotheses and thresholds will be agreed after product selection.
 
@@ -27,16 +27,16 @@ The decision record and hypothesis register below provide the inputs to the pilo
 | Buyers / use cases by product | TBD |
 | Search terms by product | TBD |
 | Initial prices | TBD |
-| Selection rationale | TBD |
+| Selection rationale against C1–C5 | TBD |
 | Supporting evidence and links | TBD |
 | Decision date | TBD |
 
 ## Hypothesis register
 
-| ID | Product / scope | Testable hypothesis | Supporting assumption or evidence | Measure and proposed success criterion |
-|---|---|---|---|---|
-| H1 | TBD | TBD | TBD | TBD |
+| ID | Product / scope | Relevant criterion (C1–C5) | Testable hypothesis | Supporting assumption or evidence | Measure and proposed success criterion |
+|---|---|---|---|---|---|
+| H1 | TBD | TBD | TBD | TBD | TBD |
 
-Add hypotheses as required. The [Step 6 — Build and Launch](pilot-plan.md) specifies the experiment and final criteria before launch.
+Add hypotheses as required. [Step 6 — Build and Launch](pilot-plan.md) specifies the experiment and final criteria before launch.
 
 [Next: Step 6 — Build and Launch](pilot-plan.md)

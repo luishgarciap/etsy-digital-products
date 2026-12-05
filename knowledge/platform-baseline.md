@@ -32,7 +32,7 @@ The partners' UK shop and digital-product scope determine the applicable platfor
 ## Digital-product workflow
 
 ```text
-Create → QA → List → Buyer purchases → Etsy delivers files / instructions → Measure
+Create → Check product quality → List → Buyer purchases → Etsy delivers files / instructions → Measure
 ```
 
 Editable Canva products can be delivered through a PDF containing instructions and a template link. [[7]](references.md#ref-7) [[15]](references.md#ref-15)
@@ -45,7 +45,7 @@ Canva AI can help develop a rough idea or sketch; Magic Layers can make flat vis
 
 Working production model:
 
-**original idea / sketch → AI-assisted refinement → human selection/editing → Canva product layout → print/export QA → Etsy**
+**original idea / sketch → AI-assisted refinement → human selection/editing → Canva product layout → print and export quality checks → Etsy**
 
 The workflow preserves creative judgement while allowing a professional product to start from a simple original concept and move efficiently into digital production.
 

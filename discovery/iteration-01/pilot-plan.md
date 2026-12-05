@@ -43,6 +43,7 @@ Add rows for the agreed hypotheses. Specify comparison conditions when a hypothe
 - [ ] original concept / artwork complete;
 - [ ] Canva/AI workflow documented where used;
 - [ ] files or template tested;
+- [ ] language and content checked for accuracy where applicable;
 - [ ] print/export quality checked;
 - [ ] title/tags based on validated searches;
 - [ ] listing images explain the product clearly;
