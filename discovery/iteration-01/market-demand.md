@@ -107,7 +107,35 @@ Explore [RankHero](https://www.rankhero.com/) related keywords, Etsy search sugg
 
 ## 2. Compare market indicators
 
-Look up the search terms in [Tables 1–6](#search-discovery-by-opportunity) and [Table 7](#seasonal-product-ideas) in a keyword research tool. RankHero's public keyword pages report estimated monthly search volume, competing Etsy listings, search trends and price benchmarks. Use the figures to compare broad and specific searches and identify terms worth measuring directly in Etsy.
+Use the 42 distinct search terms in [Tables 1–6](#search-discovery-by-opportunity) and [Table 7](#seasonal-product-ideas). For each term, collect four market indicators from RankHero:
+
+- **Monthly search volume:** estimated average monthly searches.
+- **Competition:** number of competing Etsy listings.
+- **Search trend:** monthly search history and seasonal peaks.
+- **Median price:** the middle price reported for the market sample, in USD.
+
+### How to research a search term
+
+1. Copy an exact search term from Tables 1–7.
+2. Open [Google](https://www.google.com/) and type `site:rankhero.com/keywords` followed by the term. For example, `site:rankhero.com/keywords christmas coloring pages`.
+3. Open the RankHero result whose keyword heading matches the exact term.
+4. Record **Monthly search volume** and **Competition** from Keyword overview, the peak and recent values from the search trend section, and the reported median from the pricing guidance or FAQ.
+5. Inspect Top Etsy listings to establish whether the displayed products match the intended digital product. Record the source URL, provider update date and observation date.
+6. If no exact keyword page can be found, record the missing data and carry that exact term forward for Etsy Marketplace Insights. Related keywords can be investigated as separate searches.
+
+### Worked example — Christmas colouring
+
+Both terms come from [Table 7](#seasonal-product-ideas).
+
+**Search 1:** `christmas coloring pages`
+
+Enter `site:rankhero.com/keywords christmas coloring pages` in Google. The [matching RankHero page](https://www.rankhero.com/keywords/christmas-coloring-pages) reports 201,000 average monthly searches, 36,966 competing listings in its dashboard (34,993 in the narrative), a $2.99 median price and a December 2025 peak of 1,500,000 searches. October 2026 shows 60,500 searches. The page displays an update date of 23 September 2026; its trend table extends to October 2026. Observed 5 December 2026. The displayed product examples include printable PDFs and colouring books.
+
+**Search 2:** `letter to santa coloring page`
+
+Enter `site:rankhero.com/keywords letter to santa coloring page` in Google. No matching public keyword page was located on 5 December 2026. A related page, [santa coloring page](https://www.rankhero.com/keywords/santa-coloring-page), was found, but its metrics belong to that different phrase. Retain the original term for direct Etsy measurement.
+
+Repeat the procedure for the remaining terms. Record the results in Table 8.
 
 ### Cross-category screening
 
@@ -126,7 +154,8 @@ Source: RankHero public pages, retrieved 5 December 2026. Search volumes are thi
 | Catholic / Faith | `catholic prayer` | 60,500 | 152,496 / 133,645 | 6.99 | [[81]](../../knowledge/references.md#ref-81) |
 | Colouring | `cute coloring pages` | 110,000 | 81,758 | 2.99 | [[84]](../../knowledge/references.md#ref-84) |
 | Colouring | `cozy coloring book` | 40,500 | 53,394 / 47,668 | 4.72 | [[85]](../../knowledge/references.md#ref-85) |
-| Colouring | `christmas coloring pages` | 201,000 | 36,966 | — | [[100]](../../knowledge/references.md#ref-100) |
+| Colouring | `christmas coloring pages` | 201,000 | 36,966 / 34,993 | 2.99 | [[100]](../../knowledge/references.md#ref-100) |
+| Colouring | `letter to santa coloring page` | — | — | — | Exact public RankHero page not located (5 December 2026) |
 | Stickers | `printable stickers` | 40,500 | 430,557 / 360,342 | 4.00 | [[96]](../../knowledge/references.md#ref-96) |
 | Stickers | `custom name stickers` | 3,600 | 88,154 | 4.50 | [[92]](../../knowledge/references.md#ref-92) |
 
