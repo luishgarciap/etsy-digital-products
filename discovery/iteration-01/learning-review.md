@@ -10,9 +10,13 @@
 
 Evaluation: pending measured results.
 
-## Inputs and method
+## How the pilot is evaluated
 
-Compare the [pilot decision](pilot-decision.md) hypotheses and success measures with the [measured results](measurement.md). Assess each hypothesis against the agreed criteria and the quantity and quality of the evidence. Record whether the evidence supports it, contradicts it or remains inconclusive. Identify the implications for the business question and any material uncertainty. Use this evaluation to support the next business decision.
+For each hypothesis in [Pilot decision](pilot-decision.md), retrieve its agreed criteria from [Pilot plan](pilot-plan.md) and the observed evidence from [Measurement](measurement.md). First check whether the evidence meets the required scope, duration and minimum observation level. Then compare the observed value with the agreed criterion.
+
+Record Supported, Rejected or Inconclusive for each hypothesis, with a brief explanation and the evidence link. For example, if a conversion test receives too few visits, the result may be inconclusive; investigate visibility or collect further observations. Where a production-time test has adequate observations, compare the actual hours with the agreed threshold.
+
+Summarise what the findings imply for each tested product and for the [business question](define-opportunities.md). Identify remaining uncertainties and useful further tests. The partners use this evaluation to decide the next business direction.
 
 ## Hypothesis evaluation
 
