@@ -11,7 +11,7 @@
 - **Target market: international.**
 - **Validation channel: Etsy marketplace search.**
 
-The operating base is the UK. Brazil may still matter as a **buyer market or source of product insight** for specific opportunities, but it is not the shop/payment base.
+The operating base and shop/payment setup are in the **UK**. Brazil remains relevant as a **buyer market or source of product insight** for specific opportunities.
 
 ## Etsy facts relevant to the pilot
 
@@ -43,7 +43,7 @@ Working production model:
 
 **original idea / sketch → AI-assisted refinement → human selection/editing → Canva product layout → print/export QA → Etsy**
 
-The point is not to replace creative judgement. The advantage is that a professional product can start from a simple original concept without requiring a full traditional graphic-design workflow.
+The workflow preserves creative judgement while allowing a professional product to start from a simple original concept and move efficiently into digital production.
 
 ## Before material sales
 
