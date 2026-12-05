@@ -42,7 +42,7 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 
 ## Current position — Iteration 01
 
-**Shop:** created in the UK. **Current work:** Step 2 — Research Market; [Step 3 — Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) and [Step 4 — Compare Candidates](discovery/iteration-01/product-comparison.md) have preliminary findings for the six opportunities. **Pilot selection:** pending.
+**Shop:** created in the UK. **Current work:** Activity 2.2 — Competitors, following the completed first market research batch; [Step 3 — Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) and [Step 4 — Compare Candidates](discovery/iteration-01/product-comparison.md) have preliminary findings for the six opportunities. **Pilot selection:** pending.
 
 **Table 1. Iteration status and working documents**
 
@@ -60,9 +60,9 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 
 ### Next actions — first commercial sprint
 
-1. Review the [Activity 2.1 search candidates](discovery/iteration-01/market-demand.md#select-searches-for-etsy) and agree which terms to validate across the six opportunities.
-2. Open the [verified competitor shortlist and review evidence](discovery/iteration-01/competitor-evidence.md). Collect item-specific reviews for priority references and compare alternatives; agree which products to purchase.
-3. Refine the [initial product briefs](discovery/iteration-01/competitor-evidence.md#initial-product-briefs--hypotheses-not-approved-products). Create and time a small original prototype, estimate UK economics in Activity 2.3, and compare candidates before selecting the pilot.
+1. Use the [eight product groups in Table 11](discovery/iteration-01/market-demand.md#market-segments) and the [high-conversion related searches](discovery/iteration-01/evidence/related-search-discoveries.md) from the completed 14-search batch. Begin with animated and interactive invitations, then compare the proposed bakery tools, illustration and journal/planner groups.
+2. In [Activity 2.2 — Competitors](discovery/iteration-01/competitors.md), identify commercially successful individual products, verify item-specific review counts and collect accessible buyer reviews. Compare formats and agree any research purchases.
+3. Define original product briefs from buyer findings, test production effort and UK economics in Activity 2.3, then assess and compare candidates before selecting the pilot.
 
 ## Shared knowledge
 
