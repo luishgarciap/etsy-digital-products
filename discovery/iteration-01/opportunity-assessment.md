@@ -24,6 +24,8 @@ The current assessment is an AI-assisted qualitative synthesis for partner revie
 
 This matrix records preliminary judgements from Activities 2.1–2.3 against [criteria C1–C5](define-opportunities.md#evaluation-criteria). Keyword values are historical screening estimates; the direct Etsy measurements, candidate costs and production tests are pending. Each row identifies what must be checked before a stronger judgement can be made.
 
+**Table 1. Opportunity assessment against C1–C5**
+
 | Opportunity | C1 — Buyer demand | C2 — Competition and differentiation | C3 — Economics | C4 — Production feasibility | C5 — Repeatability | Current conclusion / next evidence |
 |---|---|---|---|---|---|---|
 | Invitations / celebrations | Recorded wedding and birthday demand signals; Etsy check pending [[75]](../../knowledge/references.md#ref-75) [[78]](../../knowledge/references.md#ref-78) | Crowded broad terms; specialist occasions and matching suites in [competitor research](competitors.md#invitations--celebrations) | Historical keyword medians ~$7.20–9.50; digital price and contribution pending | Editable templates/suites exist; creation and buyer support time pending | Matching stationery and occasion variants; reuse test pending | Retain; validate selected searches and inspect an editable suite |
@@ -34,6 +36,8 @@ This matrix records preliminary judgements from Activities 2.1–2.3 against [cr
 | Printable & personalised stickers | Name, kawaii and bookish searches; digital relevance pending [[92]](../../knowledge/references.md#ref-92) [[93]](../../knowledge/references.md#ref-93) [[94]](../../knowledge/references.md#ref-94) | Broad terms crowded; editable labels and small faith packs observed [[98]](../../knowledge/references.md#ref-98) [[99]](../../knowledge/references.md#ref-99) | Historical medians ~$4–4.50; digital price and contribution pending | Test Canva editing, sizes, print quality and production time | Reuse original motifs across sizes, sticker sheets and related activities; time variants | Retain; validate narrower terms and inspect labels and a small sticker set |
 
 ## Cross-category candidates
+
+**Table 2. Cross-category candidates**
 
 | Candidate | Why |
 |---|---|
