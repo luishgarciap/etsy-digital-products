@@ -152,7 +152,7 @@ These are candidate phrases developed through AI-assisted exploration of the par
 | Colouring / activity | `coloring sticker sheet`, `printable coloring stickers`, `color your own stickers` |
 | Celebration | `birthday favor stickers`, `baby shower sticker template` |
 
-Brazilian print-shop evidence is relevant here only as **market/use-case evidence**: local printers accept buyer artwork and produce name labels in multiple practical sizes. [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109)
+The [personalised school-label buyer example](define-opportunities.md#example-buyer-use-personalised-school-labels) explains the origin of this search branch. The Brazilian print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109) illustrate the physical application; Etsy demand for editable digital templates remains to be measured.
 
 ## Current seasonal window
 
