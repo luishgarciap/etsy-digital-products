@@ -10,9 +10,13 @@
 
 Pilot selection: pending. The pilot will test selected products and their commercial potential.
 
-## Inputs and method
+## How the pilot is selected and hypotheses defined
 
-Use the [candidate comparison](product-comparison.md) and its supporting research. Agree the products, buyer use cases and initial prices using the comparison evidence. Define one or more testable hypotheses based on the assumptions that could materially affect the business decision. Each hypothesis identifies the product or scope, expected result and evidence required. Hypotheses may address demand, conversion, differentiation, production effort, asset reuse or contribution.
+Start with the [candidate comparison](product-comparison.md) and the [business question](define-opportunities.md). The partners review the evidence and select the products that can be tested within the available time and budget. Record the supporting candidate, buyer need, proposed price, alternatives considered and reason for selection.
+
+For each selected product, identify the assumptions that could affect its commercial viability. Turn each material assumption into a testable hypothesis with a stable ID, expected result and measure. For example, if an editable label sheet is selected, a production hypothesis could concern the time needed to create and check a new design; a demand hypothesis could concern relevant search traffic. These examples illustrate the method. The actual hypotheses and thresholds will be agreed after product selection.
+
+The decision record and hypothesis register below provide the inputs to the pilot plan.
 
 ## Decision record
 
