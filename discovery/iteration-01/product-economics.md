@@ -12,7 +12,7 @@ The recorded invitation and café search medians are generally higher than those
 
 ## How the product economics are assessed
 
-This activity collects evidence for [C3 — Economics, C4 — Production feasibility and C5 — Repeatability](define-opportunities.md#evaluation-criteria). The price and contribution worksheet supports C3; the production record supports C4 and C5.
+**Purpose:** determine whether we can produce and sell the products profitably and efficiently. Using the [criteria defined in Step 1](define-opportunities.md#evaluation-criteria), we estimate contribution (C3), measure creation effort (C4) and measure time saved when making variants (C5).
 
 Market price benchmarks originate in the [RankHero screening](market-demand.md#cross-category-screening) and [competitor research](competitors.md). The UK Etsy fee rules come from the [economics baseline](../../knowledge/economics-baseline.md). These inputs allow an initial price comparison. Candidate-specific economics require the following sequence. The sections below present the recorded price benchmarks, model assumptions, production measurements and contribution worksheet in that order:
 
