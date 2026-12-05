@@ -12,7 +12,7 @@ Business direction: pending pilot evaluation.
 
 ## Inputs and method
 
-Review the [pilot evaluation](learning-review.md), supporting measurements and [strategic objectives](../../decisions/strategic-decision-log.md). Agree the direction, document the evidence and assign the next action.
+Review the [pilot evaluation](learning-review.md), supporting measurements and [strategic objectives](../../decisions/strategic-decision-log.md). Agree the direction using the hypothesis evaluations, implications for the business question, and remaining uncertainty. Document the evidence and assign the next action.
 
 ## Available outcomes
 
@@ -33,4 +33,4 @@ _TBD — link to the measurements and learning that support the decision._
 
 _TBD._
 
-For iteration, return to Step 1 with the current opportunity and a refined hypothesis. For pivot, record the closure of the current opportunity and return to Step 1 to define alternative opportunities. For expansion, record the next product-family priorities. For stop, record the decision to close the Etsy project. Preserve the findings from the pilot in every case.
+For iteration, return to Step 1 with the current opportunity and the question that requires further investigation. For pivot, record the closure of the current opportunity and return to Step 1 to define alternative opportunities. Record whether the next business question is retained, refined or replaced. For expansion, record the next product-family priorities. For stop, record the decision to close the Etsy project. Preserve the findings from the pilot in every case.
