@@ -24,7 +24,7 @@ Earlier exploratory reference listings. Recheck current listing details and item
 
 ## How the competitor research works
 
-Start with [Table 11 — Market segments for competitor research](market-demand.md#market-segments) in Activity 2.1. The first batch of 13 Etsy searches is complete. The proposed first research wave covers home bakery business tools, original illustrated collections, and reading journals/digital planner stickers. Compare product models within each group; the other opportunities remain open.
+Start with [Table 11 — Market segments for competitor research](market-demand.md#market-segments) in Activity 2.1. The market-research batch contains 14 completed Etsy searches. The proposed first research wave covers home bakery business tools, original illustrated collections, and reading journals/digital planner stickers. Compare product models within each group; the other opportunities remain open. For invitations, compare conventional templates, animated videos and interactive RSVP websites separately using the party and baby shower evidence in Activity 2.1.
 
 Select commercially successful reference products, analyse their buyer reviews and use the findings to define our original product briefs.
 
