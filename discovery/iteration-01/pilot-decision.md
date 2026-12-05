@@ -8,9 +8,9 @@
 
 ## Current status
 
-**No pilot product has been selected yet.**
+**Pilot selection: pending.**
 
-We should not select one until these are complete:
+Pilot selection begins after these inputs are complete:
 
 - [ ] 18 Etsy Marketplace Insights searches;
 - [ ] 2–3 representative product purchases inspected;
@@ -37,6 +37,6 @@ Select the product that gives the best practical combination of:
 
 **demand + differentiation + manageable creation effort + asset reuse + acceptable economics.**
 
-Do not select a product because it has the highest search volume alone.
+Use the full combination of demand, differentiation, creation effort, asset reuse and economics in the selection.
 
 [Next after decision: Pilot plan →](pilot-plan.md)
