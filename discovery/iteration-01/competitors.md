@@ -8,19 +8,29 @@
 
 ## Executive summary
 
-The product ideas and keyword branches from [Activity 2.1 — Market & Demand](market-demand.md) led to an initial set of relevant Etsy shops and listings across the six opportunities. We identified contrasting product models, such as editable Canva templates, coordinated bundles and original printable artwork, and proposed representative purchases to understand the buyer experience and production requirements.
+Find commercially successful, high-quality digital products in our six opportunities. Analyse what buyers like, dislike and ask for. Use that evidence to propose improvements and original products of our own.
 
-Public listing observations and review findings are recorded below. The partners still need to choose which products to purchase and inspect; digital prices and critical review coverage require further checking.
+The existing examples are preliminary references, not verified bestsellers. The updated search, product-level review analysis and purchase selection remain pending.
 
 ## How the competitor research works
 
-**Purpose:** understand competing products and identify how ours could be different. The [criteria defined in Step 1](define-opportunities.md#evaluation-criteria) guide the research: competition and differentiation (C2), prices (C3), production formats (C4) and reusable product models (C5). Listing observations are preliminary; purchases and creation tests will help validate them.
+**Input:** opportunities from [Step 1 — Define Opportunities](define-opportunities.md) and search terms from [Activity 2.1 — Market & Demand](market-demand.md).
 
-### Find relevant products and shops
+**Output:** leading reference products, buyer feedback, evidence-based differentiation ideas and a purchase shortlist. This primarily supports C2 — Competition and differentiation; prices and product formats also inform C3–C5. See the [evaluation criteria](define-opportunities.md#evaluation-criteria). We do not score our own products here.
 
-Start with the buyer use cases in [Step 1 — Define Opportunities](define-opportunities.md) and the seed/related phrases in [Activity 2.1 — Market & Demand](market-demand.md). The earlier AI-assisted research explored publicly accessible Etsy listings, shop pages and search results, using keywords and product examples to identify candidate shops. Use Etsy's digital-item filter where available and inspect the listing description to confirm how the product is delivered. Follow a listing to its shop to see related products and bundles.
+```mermaid
+flowchart TD
+    A["Find relevant digital products"] --> B["Select leading reference products"]
+    B --> C["Collect product reviews"]
+    C --> D["Analyse strengths and unmet needs"]
+    D --> E["Propose original product improvements"]
+    E --> F["Select products for purchase and inspection"]
+    F --> G["Refine findings and product ideas"]
+```
 
-The earlier research retained links and observations, but the full original query-by-query discovery log, search positions and selection counts are unavailable. The category mapping below gives the starting searches for repeating and extending the research. The competitor findings later in this document record the observed offers.
+### Find relevant digital products
+
+Search Etsy using the terms below and additional focused or seasonal terms when useful. Filter for digital items; confirm delivery in each listing. Record exact query, date, market/currency, filters, sort order, number inspected and listing links. Distinguish adverts from organic results. Search across several relevant terms rather than relying on a single result page.
 
 | Opportunity | Search starting points | Product models to compare |
 |---|---|---|
@@ -31,21 +41,53 @@ The earlier research retained links and observations, but the full original quer
 | Colouring | cute coloring pages; cozy coloring book | Original small catalogue, high-output catalogue, branded series |
 | Stickers | editable school labels; printable stickers; bible journaling stickers; kawaii sticker; bookish sticker | Personalised labels, small printable packs, aesthetic/reading collections |
 
-### Record and compare the offers
+### Select leading reference products
 
-For each relevant shop, retain its URL and at least one representative listing URL, the digital format, contents, price/currency/date, target buyer, editing requirements and product-family structure. Inspect item reviews for usability, value, print/download quality and complaints. Record shop-level reviews and Etsy-generated review summaries separately from individual product reviews. The earlier research examples below have variable coverage; missing evidence remains open.
+Use only two selection factors for relevant digital products. Commercial performance comes first; quality comes second.
+
+| Factor | Evidence |
+|---|---|
+| Commercial performance | Product-level bestseller badge, item review count and recent review activity (last 30 and 90 days where visible), credible sales estimates if available |
+| Product quality | Listing presentation, design, contents, buyer ratings and preliminary review feedback |
+
+Compare products within the same product type and observation period. Store shop-wide sales separately; they are not item sales. Reviews, badges and estimates are indicators, not verified sales. Record why each product was selected or rejected and any missing evidence. Retain promising creative references separately when commercial success cannot be established.
+
+### Collect product reviews
+
+For each selected listing, collect all accessible item-specific reviews, including positive, mixed and negative ratings, not just the featured comments. Record listing URL, observation date, review date, stars, anonymised review ID, buyer feedback (private working notes or paraphrase), source link and whether it concerns the item. Avoid personal identifiers; respect Etsy access restrictions and copyright. Do not bypass limits.
+
+When full coverage is not available, record the displayed total, number collected, date range, rating distribution and missing coverage. Use recent reviews and deliberately check low ratings and older recurring issues; label any targeted sample. Keep shop-level reviews and Etsy-generated summaries separate. Do not count them as individual item reviews or infer missing reviews.
+
+### Analyse strengths and unmet needs
+
+Group reviews by theme: artwork, contents, value, editing, download, printing, instructions and support. Add themes found in the evidence. Count distinct reviews mentioning each theme (one review can cover several themes); report counts against the actual sample size. Separate praise, problems and buyer requests. Distinguish product defects from buyer errors or platform issues where evidence allows. Do not treat a single complaint as a widespread problem.
+
+| Product / theme | Positive feedback (count) | Problems or requests (count) | Evidence links | Implication |
+|---|---:|---:|---|---|
+| Pending | — | — | — | — |
+
+### Propose original product improvements
+
+Translate buyer feedback into design requirements: preserve valued features, address recurring problems and test unmet needs. Record the review evidence behind each proposal. Separate evidence-backed improvements from our creative ideas. Do not copy competing artwork or templates.
+
+| Buyer evidence | Proposed improvement | How we could test it |
+|---|---|---|
+| Illustrative only: buyers report difficulty changing names | Original editable labels with clear name-editing instructions | Ask a first-time user to edit and print the sheet |
+| Illustrative only: buyers praise several label sizes | Provide useful sizes and verified print layouts | Print A4 and US Letter and check dimensions |
+
+The partners decide feasibility, differentiation and reuse of our own concepts in [Step 3 — Assess Opportunities](opportunity-assessment.md) and [Step 4 — Compare Candidates](product-comparison.md), using production and cost evidence from [Activity 2.3 — Product Economics](product-economics.md).
 
 ### Choose products for direct inspection
 
-The purchase shortlist was proposed through AI-assisted comparison of the observed models. Priority reflects how much hands-on inspection could reveal about our possible products: template editing, packaging, instructions, quality, content structure and asset reuse. A small initial purchase set of complementary models (proposed 2–3) limits research expense and gives different experiences to compare. The partners choose the products and approve expenditure.
+Choose a small set of commercially strong, high-quality products that provide complementary buyer experiences. Compare the downloaded files and editing/printing experience against the review findings. The partners approve purchases; no purchase is assumed.
 
 ### Complete the evidence record
 
-Use the purchase and inspection record below to capture the actual buyer experience. Link the findings to [Activity 2.3 — Product Economics](product-economics.md) for creation/support estimates and [Step 3 — Assess Opportunities](opportunity-assessment.md) for differentiation and feasibility.
+Record actual files, quality, usability, prices and lessons. Update the differentiation proposals with inspection findings. Pass evidence to Activity 2.3 and Steps 3–4.
 
 ## Competitor findings by opportunity
 
-The following six sections record the results of the discovery and offer-comparison work described above. These findings provide the basis for the purchase shortlist that follows.
+The following sections preserve earlier exploratory findings. The original query-by-query search log, selection counts and comparable item-level sales indicators are incomplete. These references must be rechecked using the updated method before they can be called leading products. Review summaries below are preliminary, not a systematic review analysis.
 
 ### Invitations / Celebrations
 
@@ -137,24 +179,24 @@ Sub-niches still worth testing: **personalised/name · kawaii/cute · bookish/Ki
 
 ## Research-purchase shortlist
 
-The shortlist is derived from the product models in the preceding competitor findings. It proposes complementary examples for testing delivery, editing, print quality and product structure. The partners will select the purchases.
+Historical purchase candidates from the exploratory findings. These are not ranked by verified commercial performance. Reassess them alongside newly discovered products using the two selection factors above, then choose purchases after analysing item reviews.
 
-| Priority | Product | Model | Why buy it |
+| Status | Product | Model | Why consider it |
 |---|---|---|---|
-| **High** | [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98) | Editable Canva labels | Direct match to personalised stickers; inspect delivery, editability and print layout |
-| **High** | [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Small themed printable sticker set | Tests a focused sticker product built around a compact original-art set |
-| **High** | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue | Inspect a 40-page original-art PDF/PNG product |
-| **High** | [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) [[46]](../../knowledge/references.md#ref-46) | Practical Canva business template | Inspect a simple product that can expand into a business-product family |
-| **High** | [InvitationDesignStd — Luxury Burgundy Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) [[39]](../../knowledge/references.md#ref-39) | Coordinated editable event suite | Shows how one visual theme becomes several higher-value pieces |
-| **High — bilingual** | [DoodleSafari — 300+ Spanish Flashcards](https://www.etsy.com/listing/1566158593/learning-spanish-bundle-300-spanish) [[52]](../../knowledge/references.md#ref-52) | Structured learning bundle | Inspect content organisation, linguistic quality and reusable teaching assets |
-| **High — Catholic** | [AveliaCreative — How to Pray the Rosary](https://www.etsy.com/listing/1415956417/how-to-pray-the-rosary-instant-download) [[60]](../../knowledge/references.md#ref-60) | Compact printable guide | Inspect how one sheet delivers practical value |
-| **Seasonal** | [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation | Direct example of simple illustration becoming an editable product |
+| To recheck | [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) [[98]](../../knowledge/references.md#ref-98) | Editable Canva labels | Direct match to personalised stickers; inspect delivery, editability and print layout |
+| To recheck | [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) [[99]](../../knowledge/references.md#ref-99) | Small themed printable sticker set | Tests a focused sticker product built around a compact original-art set |
+| To recheck | [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) [[68]](../../knowledge/references.md#ref-68) | Small original hand-drawn catalogue | Inspect a 40-page original-art PDF/PNG product |
+| To recheck | [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) [[46]](../../knowledge/references.md#ref-46) | Practical Canva business template | Inspect a simple product that can expand into a business-product family |
+| To recheck | [InvitationDesignStd — Luxury Burgundy Wedding Suite](https://www.etsy.com/in-en/listing/4590477604/luxury-burgundy-wedding-invitation-suite) [[39]](../../knowledge/references.md#ref-39) | Coordinated editable event suite | Shows how one visual theme becomes several higher-value pieces |
+| To recheck | [DoodleSafari — 300+ Spanish Flashcards](https://www.etsy.com/listing/1566158593/learning-spanish-bundle-300-spanish) [[52]](../../knowledge/references.md#ref-52) | Structured learning bundle | Inspect content organisation, linguistic quality and reusable teaching assets |
+| To recheck | [AveliaCreative — How to Pray the Rosary](https://www.etsy.com/listing/1415956417/how-to-pray-the-rosary-instant-download) [[60]](../../knowledge/references.md#ref-60) | Compact printable guide | Inspect how one sheet delivers practical value |
+| To recheck — seasonal | [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) [[104]](../../knowledge/references.md#ref-104) | Hand-drawn seasonal invitation | Direct example of simple illustration becoming an editable product |
 
 **Proposed purchase scope:** 2–3 products representing different models. Selection and expenditure: pending.
 
 ## Evidence gaps and direct inspection
 
-Critical review coverage is limited across most candidates. Prioritise product-specific complaints about editing, instructions, printing, file quality and support for the leading products. Record current prices at purchase. 
+Product-level commercial evidence and systematic review coverage are incomplete. Repeat the search, compare leading products, collect positive, mixed and negative reviews, and record review coverage before finalising the purchase shortlist. Record current prices at purchase. 
 
 ## Purchase and inspection record
 
