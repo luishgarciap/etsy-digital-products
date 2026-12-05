@@ -1,6 +1,6 @@
 # Iteration 01 — Opportunity Assessment
 
-**Step 4: ASSESS — preliminary**
+**Step 3: ASSESS OPPORTUNITIES — preliminary**
 
 [Home](../../README.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Economics](product-economics.md) · [Comparison](product-comparison.md)
 
