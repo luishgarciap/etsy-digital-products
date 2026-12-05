@@ -2,7 +2,7 @@
 
 **Status: Preliminary**
 
-[Home](../../README.md) · [Step 3 — Assess Opportunities](opportunity-assessment.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Step 5 — Select Pilot](pilot-decision.md)
+[Home](../../README.md) · [Step 3 — Assess Opportunities](opportunity-assessment.md) · [Activity 2.1 — Market & Demand](market-demand.md) · [Activity 2.2 — Competitors](competitors.md) · [Step 5 — Select Pilot](pilot-decision.md)
 
 ---
 
@@ -12,7 +12,7 @@ Café/matcha menus and focused invitations are promising validation candidates; 
 
 ## How product candidates are derived and compared
 
-Use the retained directions from [Step 3 — Assess Opportunities](opportunity-assessment.md). The candidate models below were proposed through AI-assisted synthesis of three inputs: the buyer phrases and seasonal terms in [Activity 2a — Market & Demand](market-demand.md), observed digital product models in [Activity 2b — Competitors](competitors.md), and the preliminary cost/reuse implications in [Activity 2c — Product Economics](product-economics.md).
+Use the retained directions from [Step 3 — Assess Opportunities](opportunity-assessment.md). The candidate models below were proposed through AI-assisted synthesis of three inputs: the buyer phrases and seasonal terms in [Activity 2.1 — Market & Demand](market-demand.md), observed digital product models in [Activity 2.2 — Competitors](competitors.md), and the preliminary cost/reuse implications in [Activity 2.3 — Product Economics](product-economics.md).
 
 For each direction, turn a buyer use into a product concept with a clear format and delivery method. For example, the matcha menu search and the NayaLioraStudio template suggest an editable café menu, while the school-label listing and personalisation use case suggest an editable label sheet. Record the relevant source, proposed distinction, comparable price and production assumptions. Seasonal candidates follow the same method using seasonal search indicators and listings.
 

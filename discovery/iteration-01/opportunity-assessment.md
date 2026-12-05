@@ -2,7 +2,7 @@
 
 **Status: Preliminary**
 
-[Home](../../README.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Activity 2c — Product Economics](product-economics.md) · [Step 4 — Compare Candidates](product-comparison.md)
+[Home](../../README.md) · [Activity 2.1 — Market & Demand](market-demand.md) · [Activity 2.2 — Competitors](competitors.md) · [Activity 2.3 — Product Economics](product-economics.md) · [Step 4 — Compare Candidates](product-comparison.md)
 
 ---
 
@@ -12,7 +12,7 @@ Six opportunities remain under consideration. Café, specialist invitations and 
 
 ## How the opportunities are assessed
 
-Start with the six directions and five criteria in [Step 1 — Define Opportunities](define-opportunities.md). For each direction, bring together the recorded keyword indicators in [Activity 2a — Market & Demand](market-demand.md), product and buyer observations in [Activity 2b — Competitors](competitors.md), and price/effort considerations in [Activity 2c — Product Economics](product-economics.md).
+Start with the six directions and five criteria in [Step 1 — Define Opportunities](define-opportunities.md). For each direction, bring together the recorded keyword indicators in [Activity 2.1 — Market & Demand](market-demand.md), product and buyer observations in [Activity 2.2 — Competitors](competitors.md), and price/effort considerations in [Activity 2.3 — Product Economics](product-economics.md).
 
 For example, the recorded matcha-menu estimate suggests a focused keyword; the competitor research shows an editable Canva menu model. Together these support further investigation of café templates. Our own creation time and direct Etsy demand remain unknown. The table therefore keeps that direction under consideration and identifies the missing evidence.
 

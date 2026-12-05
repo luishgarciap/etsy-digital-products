@@ -4,7 +4,7 @@
 
 ## Decision process
 
-The process consists of nine steps. Step 2 — Research Market comprises three research activities: 2a Market & Demand, 2b Competitors and 2c Product Economics.
+The process consists of nine steps. Step 2 — Research Market comprises three research activities: 2.1 Market & Demand, 2.2 Competitors and 2.3 Product Economics.
 
 ```mermaid
 flowchart TD
@@ -43,7 +43,7 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 | Step | Status | Working document |
 |---|---|---|
 | Step 1 — Define Opportunities | Complete | [Define Opportunities](discovery/iteration-01/define-opportunities.md) |
-| Step 2 — Research Market | In progress | [Activity 2a — Market & Demand](discovery/iteration-01/market-demand.md) · [Activity 2b — Competitors](discovery/iteration-01/competitors.md) · [Activity 2c — Product Economics](discovery/iteration-01/product-economics.md) |
+| Step 2 — Research Market | In progress | [Activity 2.1 — Market & Demand](discovery/iteration-01/market-demand.md) · [Activity 2.2 — Competitors](discovery/iteration-01/competitors.md) · [Activity 2.3 — Product Economics](discovery/iteration-01/product-economics.md) |
 | Step 3 — Assess Opportunities | Preliminary | [Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) |
 | Step 4 — Compare Candidates | Preliminary | [Compare Candidates](discovery/iteration-01/product-comparison.md) |
 | Step 5 — Select Pilot | Pending | [Select Pilot](discovery/iteration-01/pilot-decision.md) |

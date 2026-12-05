@@ -2,7 +2,7 @@
 
 **Status: Pending**
 
-[Home](../../README.md) · [Step 4 — Compare Candidates](product-comparison.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Activity 2c — Product Economics](product-economics.md)
+[Home](../../README.md) · [Step 4 — Compare Candidates](product-comparison.md) · [Activity 2.1 — Market & Demand](market-demand.md) · [Activity 2.2 — Competitors](competitors.md) · [Activity 2.3 — Product Economics](product-economics.md)
 
 ---
 

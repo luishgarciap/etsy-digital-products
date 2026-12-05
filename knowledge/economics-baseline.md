@@ -1,6 +1,6 @@
 # Economics Baseline
 
-[Home](../README.md) · [Platform](platform-baseline.md) · [Activity 2c — Product Economics](../discovery/iteration-01/product-economics.md) · [References](references.md)
+[Home](../README.md) · [Platform](platform-baseline.md) · [Activity 2.3 — Product Economics](../discovery/iteration-01/product-economics.md) · [References](references.md)
 
 ---
 

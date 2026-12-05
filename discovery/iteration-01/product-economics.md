@@ -1,8 +1,8 @@
-# Iteration 01 — Activity 2c: Product Economics
+# Iteration 01 — Activity 2.3: Product Economics
 
 **Step 2 — Research Market · Status: In progress**
 
-[Home](../../README.md) · [UK fee baseline](../../knowledge/economics-baseline.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Step 4 — Compare Candidates](product-comparison.md)
+[Home](../../README.md) · [UK fee baseline](../../knowledge/economics-baseline.md) · [Activity 2.1 — Market & Demand](market-demand.md) · [Activity 2.2 — Competitors](competitors.md) · [Step 4 — Compare Candidates](product-comparison.md)
 
 ---
 

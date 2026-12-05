@@ -2,7 +2,7 @@
 
 **Status: Complete**
 
-[Home](../../README.md) · [Process](../../process-map.md) · [Next: Activity 2a — Market & Demand](market-demand.md)
+[Home](../../README.md) · [Process](../../process-map.md) · [Next: Activity 2.1 — Market & Demand](market-demand.md)
 
 ## Executive summary
 
@@ -23,7 +23,7 @@ The partners identified five initial product directions through their interests,
 | Colouring / creative | Partners' exploration of colouring products and AI-assisted development of original artwork | Cute/cozy colouring, compact illustrated collections, colour-and-cut activities |
 | Printable & personalised stickers | Partners' observations of personalised school labels in Brazil and Etsy sticker offers; subsequent exploration broadened the scope to decorative, teen, bookish, faith and activity stickers | Name labels, kawaii, bookish, journal, faith, colour-your-own and celebration stickers |
 
-The opportunity set originates from the partners' ideas and preliminary observations. AI-assisted exploration helped identify related product types and cross-category concepts. To repeat this step in a later iteration, collect the partners' proposed ideas and relevant findings from previous work, group them by buyer need and product family, then record the reason each direction is worth investigating. The partners agree the scope and business question before market research begins. [Activity 2a — Market & Demand](market-demand.md) and [Activity 2b — Competitors](competitors.md) record the supporting market research. The school-label use case is supported by Brazilian print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109).
+The opportunity set originates from the partners' ideas and preliminary observations. AI-assisted exploration helped identify related product types and cross-category concepts. To repeat this step in a later iteration, collect the partners' proposed ideas and relevant findings from previous work, group them by buyer need and product family, then record the reason each direction is worth investigating. The partners agree the scope and business question before market research begins. [Activity 2.1 — Market & Demand](market-demand.md) and [Activity 2.2 — Competitors](competitors.md) record the supporting market research. The school-label use case is supported by Brazilian print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109).
 
 ## How the business question was derived
 
@@ -49,4 +49,4 @@ The partners' discussion of overlapping uses led to First Communion invitations 
 
 ## Output to Step 2 — Research Market
 
-Six opportunities, the business question and five evaluation criteria. [Activity 2a — Market & Demand](market-demand.md) translates the product ideas into buyer search terms; [Activity 2b — Competitors](competitors.md) investigates representative offers; [Activity 2c — Product Economics](product-economics.md) assesses feasibility.
+Six opportunities, the business question and five evaluation criteria. [Activity 2.1 — Market & Demand](market-demand.md) translates the product ideas into buyer search terms; [Activity 2.2 — Competitors](competitors.md) investigates representative offers; [Activity 2.3 — Product Economics](product-economics.md) assesses feasibility.

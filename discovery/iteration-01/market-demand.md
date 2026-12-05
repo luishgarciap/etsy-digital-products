@@ -1,8 +1,8 @@
-# Iteration 01 — Activity 2a: Market & Demand
+# Iteration 01 — Activity 2.1: Market & Demand
 
 **Step 2 — Research Market · Status: In progress**
 
-[Home](../../README.md) · [Step 1 — Define Opportunities](define-opportunities.md) · [Activity 2b — Competitors](competitors.md) · [Step 4 — Compare Candidates](product-comparison.md) · [References](../../knowledge/references.md)
+[Home](../../README.md) · [Step 1 — Define Opportunities](define-opportunities.md) · [Activity 2.2 — Competitors](competitors.md) · [Step 4 — Compare Candidates](product-comparison.md) · [References](../../knowledge/references.md)
 
 ---
 
@@ -175,4 +175,4 @@ Historical December peaks were much higher for these seasonal terms, so timing m
 
 These candidates feed [Step 4 — Compare Candidates](product-comparison.md).
 
-[Next: Activity 2b — Competitors](competitors.md)
+[Next: Activity 2.2 — Competitors](competitors.md)
