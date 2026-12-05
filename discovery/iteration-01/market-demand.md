@@ -208,7 +208,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 |  | `editable school labels` | Test demand for editable labels; no data. |
 |  | `printable bookish stickers` | Test a specific sticker niche; no data. |
 
-**Result:** 12 searches measured so far, including the added princess stickers and bakery price list template searches. Three searches remain. Proposed tests: `cute coloring pages`, `etiquetas escolares editáveis` and `catholic prayer card`; `portuguese english flashcards` remains an alternative. Preserve high-conversion related terms for competitor research and future direct validation.
+**Result:** 13 searches measured so far, including `bakery order form template`, discovered through Etsy related searches. Two searches remain. Proposed tests: `cute coloring pages` and `etiquetas escolares editáveis`; `catholic prayer card` and `portuguese english flashcards` remain alternatives. Preserve all promising related terms for competitor research and future direct validation.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
@@ -234,6 +234,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `mermaid coloring pages` | 5 Dec 2026 | 221 | 8.2k | +86.5% | High | £0.69–£0.85 | 18 printable/digital titles among 20 supplied cards |
 | `printable bookish stickers` | 5 Dec 2026 | 17 | 23.4k | −25.0% | Very low | Not enough data | 7 relevant digital/printable product titles supplied |
 | `bakery price list template` | 5 Dec 2026 | 93 | 6.2k | +11.1% | Very low | Not enough data | 16 bakery-related and 4 adjacent service-business product cards |
+| `bakery order form template` | 5 Dec 2026 | 111 | 6.2k | −9.5% | Very high | Not enough data | 20 supplied cards; order forms, business bundles and spreadsheets, plus an adjacent website offer |
 
 ### Findings
 
@@ -279,9 +280,11 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 **Bakery price list template:** 93 searches, 6.2k results, +11.1% growth and Very low conversion. Annual overview shows 531 searches and 3.8k results; monthly values total 514, peaking in October–November (90–96). Related terms `price list template` (1.2k searches, 26.9k results, High), `bakery menu template` (174, 9.1k, High) and `bakery order form template` (111, 6.2k, Very high) merit further investigation. The 20 cards identify 16 shops and two Bestseller badges. Three listings also appeared in the recipe calculator search; deduplicate by URL in Activity 2.2. Consider coordinated bakery stationery and operational tools. [Full search evidence](evidence/bakery-price-list-template.md).
 
+**Bakery order form template:** 111 searches, 6.2k results, −9.5% growth and Very high conversion. Annual overview displays 634 searches and 4.8k results; supplied monthly values total 604, peaking in November (114). Related terms `order form template` (206 searches, 20.8k results, High) and `business stationery` (143, 237.7k, Very high) are additional leads. Twenty cards from 19 shops include two Bestseller badges and recurring competitors ShopRShop, SaltAirEdits and SavvyandThriving. Compare standalone forms, coordinated Canva bundles and integrated spreadsheets. [Full search evidence](evidence/bakery-order-form-template.md).
+
 ### Result
 
-12 of 15 searches measured.
+13 of 15 searches measured.
 
 ## 5. Identify market segments for competitor research
 
