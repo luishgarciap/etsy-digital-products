@@ -10,9 +10,13 @@
 
 Measurement: pending launch. Record buyer response, sales, fees and production effort for the selected pilot.
 
-## Inputs and method
+## How results are collected
 
-Use the hypotheses and observation periods agreed in [Pilot decision](pilot-decision.md) and [Pilot plan](pilot-plan.md). Record Etsy shop/listing statistics, payment-account charges, creation time and buyer messages for that period. Calculate conversion using a stated denominator and contribution using the UK fee model. Record the dates of any listing changes.
+Copy the agreed hypothesis IDs, measures, evidence requirements and observation periods from [Pilot plan](pilot-plan.md). For each product, record its listing ID and version, and retrieve the relevant Etsy Stats figures and payment-account charges for the same period. Retain dated extracts or screenshots in an appropriate private evidence store; link aggregate findings here.
+
+Record production effort in hours from a timed work log, including revisions and support. Capture buyer questions and feedback in anonymised form. Define the denominator before calculating conversion; use orders divided by visits when both cover the same scope and period. Calculate contribution from actual revenue less applicable variable fees and costs, using the [UK economics baseline](../../knowledge/economics-baseline.md).
+
+For each hypothesis, record the observed value, source and any gaps. Log material price, listing or advertising changes with their dates so that the evaluation can interpret the results.
 
 ## What we will measure
 
