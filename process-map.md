@@ -1,37 +1,55 @@
-# Process Map and Traceability
+# Process Map
 
-[Home](README.md) · [Process](process-map.md) · [Platform](knowledge/platform-baseline.md) · [Economics](knowledge/economics-baseline.md) · [Channels](knowledge/channel-options.md) · [Risks](knowledge/risk-baseline.md) · [Iteration 01](discovery/iteration-01/opportunity-frame.md) · [Decisions](decisions/strategic-decision-log.md) · [References](knowledge/references.md)
+[Home](README.md) · [Demand](discovery/iteration-01/market-demand.md) · [Competitors](discovery/iteration-01/competitors.md) · [Comparison](discovery/iteration-01/product-comparison.md) · [Pilot decision](discovery/iteration-01/pilot-decision.md)
 
 ---
 
-| Step | Artefact | Uses | Produces |
-|---|---|---|---|
-| **FRAME** | `opportunity-frame.md` | Shared knowledge + strategic decisions + previous iteration outcome, if any | Current decision question and candidate scope |
-| **INVESTIGATE** | `market-demand.md` | Opportunity frame | Demand, supply and keyword evidence |
-|  | `competitors.md` | Opportunity frame + market evidence | Competitor, offer, review and customer-friction evidence |
-|  | `product-economics.md` | Economics baseline + observed prices + production assumptions | Candidate-specific economics |
-| **SYNTHESISE / REFINE** | `opportunity-assessment.md` | Investigation artefacts + shared baselines | Refined opportunity set |
-| **COMPARE** | `product-comparison.md` | Opportunity assessment | Side-by-side comparison |
-| **DECIDE** | `pilot-decision.md` | Product comparison | Selected pilot scope |
-| **IMPLEMENT / PILOT** | `pilot-plan.md` | Pilot decision + shared baselines | Controlled market test |
-| **MEASURE** | `measurement.md` | Live pilot | Observed buyer and commercial results |
-| **LEARN** | `learning-review.md` | Measurement + original pilot hypotheses | Interpretation and lessons |
-| **ITERATE / EXIT** | `iteration-outcome.md` | Learning review | Next iteration, operate/expand, pivot or stop |
-
-If another discovery iteration is required:
+## Decision flow
 
 ```text
-opportunity assessment
-+ pilot decision
-+ measurement
-+ learning review
-+ iteration outcome
-        ↓
-new opportunity frame
+1 FRAME
+   ↓
+2 DEMAND
+   ↓
+3 COMPETITORS + ECONOMICS
+   ↓
+4 ASSESS
+   ↓
+5 COMPARE
+   ↓
+6 SELECT PILOT
+   ↓
+7 BUILD
+   ↓
+8 MEASURE
+   ↓
+9 LEARN → expand / iterate / stop
 ```
 
-The next frame states the next business question. Shared platform, economics, channel and risk knowledge remains reusable across iterations.
+## Current position
 
----
+**We are between steps 2–5.** The six categories have initial demand and competitor evidence. The next decision needs:
 
-[Open Iteration 01 →](discovery/iteration-01/opportunity-frame.md)
+1. Etsy Marketplace Insights for the **18 selected searches**;
+2. direct inspection of **2–3 representative competitor products**;
+3. a side-by-side comparison of demand, competition, price, differentiation and production effort.
+
+Then we select the pilot.
+
+## Artefacts
+
+| Step | File | Status |
+|---|---|---|
+| Frame | [Opportunity frame](discovery/iteration-01/opportunity-frame.md) | ✅ |
+| Demand | [Market & demand](discovery/iteration-01/market-demand.md) | 🟡 |
+| Competitors | [Competitors](discovery/iteration-01/competitors.md) | 🟡 |
+| Economics | [Product economics](discovery/iteration-01/product-economics.md) | 🟡 |
+| Assess | [Opportunity assessment](discovery/iteration-01/opportunity-assessment.md) | 🟡 |
+| Compare | [Product comparison](discovery/iteration-01/product-comparison.md) | 🟡 |
+| Decide | [Pilot decision](discovery/iteration-01/pilot-decision.md) | ⬜ |
+| Build | [Pilot plan](discovery/iteration-01/pilot-plan.md) | ⬜ |
+| Measure | [Measurement](discovery/iteration-01/measurement.md) | ⬜ |
+| Learn | [Learning review](discovery/iteration-01/learning-review.md) | ⬜ |
+| Outcome | [Iteration outcome](discovery/iteration-01/iteration-outcome.md) | ⬜ |
+
+The [README](README.md) is the executive dashboard. Evidence belongs in the linked artefacts; decisions belong in [Strategic decision log](decisions/strategic-decision-log.md).
