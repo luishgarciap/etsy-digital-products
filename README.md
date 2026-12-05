@@ -1,76 +1,83 @@
-# Etsy Digital Products
+# Etsy Digital Products — Decision Dashboard
 
-**Decision knowledge base for product discovery, validation and launch**
+**Goal:** choose and validate a small set of digital products that have real buyer demand, workable competition, acceptable economics and a repeatable creation process.
 
-We are building a digital-products business on Etsy, based in Brazil and aimed at international buyers.
+## Where we are now
 
-> **Initial objective: find products that attract real buyers and can be produced profitably and repeatedly.**
-
-## Current decision
-
-**Iteration 01 is in INVESTIGATE. Pilot selection remains open.**
-
-All six product directions — **invitations / celebrations, café / gastronomy / bakery, bilingual children / family learning, Catholic / faith-based, colouring / creative, and printable & personalised stickers** — remain under investigation. Search discovery, competitor/product research and buyer-review analysis have been completed to different depths across the six categories. All six opportunities remain open for comparison.
-
-## Opportunity status
-
-Select an opportunity for its assessment, or use the **Demand** and **Competitors** links for the underlying evidence.
-
-| Opportunity | Current signal | Additional evidence |
-|---|---|---|
-| **[Invitations / celebrations](discovery/iteration-01/opportunity-assessment.md#invitations--celebrations)**<br>[Demand](discovery/iteration-01/market-demand.md#invitations--celebrations) · [Competitors](discovery/iteration-01/competitors.md#invitations--celebrations) | **Large demand, crowded broad market.** Search and competitor evidence show substantial buyer activity, while generic invitation searches are highly competitive. Current research points toward narrower occasion, cultural and coordinated product-family propositions. | Etsy Marketplace Insights and additional critical product reviews could help distinguish which narrower segments and buyer problems are most useful to investigate further. |
-| **[Café / gastronomy / bakery](discovery/iteration-01/opportunity-assessment.md#café--gastronomy--bakery)**<br>[Demand](discovery/iteration-01/market-demand.md#café--gastronomy--bakery) · [Competitors](discovery/iteration-01/competitors.md#café--gastronomy--bakery) | **Focused niche potential.** Current screening shows measurable demand for café/menu products, with relatively low reported competition in some specific searches. Competitors demonstrate focused menus, multi-layout offers and broader business-resource families. | Broader café/bakery search evidence and more product-specific buyer feedback could help compare the relative potential of those product models. |
-| **[Bilingual children / family learning](discovery/iteration-01/opportunity-assessment.md#bilingual-children--family-learning)**<br>[Demand](discovery/iteration-01/market-demand.md#bilingual-children--family-learning) · [Competitors](discovery/iteration-01/competitors.md#bilingual-children--family-learning) | **Promising search signals with repeatable product-family potential.** Competitors demonstrate both smaller thematic resources and larger learning systems/bundles. Price levels and language/educational QA are important to the economics. | More product-specific bilingual reviews, Portuguese-English evidence and QA/production estimates could improve the comparison between small resources and larger systems. |
-| **[Catholic / faith-based](discovery/iteration-01/opportunity-assessment.md#catholic--faith-based)**<br>[Demand](discovery/iteration-01/market-demand.md#catholic--faith-based) · [Competitors](discovery/iteration-01/competitors.md#catholic--faith-based) | **Clear buyer use cases with several possible product directions.** Review evidence identifies needs around concise guidance, portability, easy printing, instructions and children's/family use. | Additional search, review and format/value evidence could help distinguish the relative potential of prayer, sacramental, bilingual and children's directions. |
-| **[Colouring / creative](discovery/iteration-01/opportunity-assessment.md#colouring--creative)**<br>[Demand](discovery/iteration-01/market-demand.md#colouring--creative) · [Competitors](discovery/iteration-01/competitors.md#colouring--creative) | **One of the most developed product-model comparisons.** Three distinct approaches are already documented: larger catalogues/frequent releases, small original hand-drawn catalogues and recognisable branded product families. | Narrower hand-drawn search evidence, technical buyer feedback and production-effort estimates could clarify the trade-off between originality, catalogue breadth and production economics. |
-| **[Printable & personalised stickers](discovery/iteration-01/opportunity-assessment.md#printable--personalised-stickers)**<br>[Demand](discovery/iteration-01/market-demand.md#printable--personalised-stickers) · [Competitors](discovery/iteration-01/competitors.md#printable--personalised-stickers) | **Broad sticker demand with several narrower use/style directions.** Broad sticker terms are crowded; current screening identifies personalised-name, kawaii, bookish and faith-journaling directions for deeper comparison, with additional cross-category possibilities in colouring, faith and celebrations. | Etsy Marketplace Insights, more product-specific buyer feedback and direct inspection of selected printable/editable products could help compare the strongest sticker sub-directions and their production models. |
-
-## Next actions
-
-- Continue the current [Competitor analysis](discovery/iteration-01/competitors.md).
-- When available, use **Etsy Marketplace Insights** to validate the selected searches and add the results to [Market & demand](discovery/iteration-01/market-demand.md).
-
-Representative products, direct Etsy links and the reasons for selecting them are documented in [Competitors](discovery/iteration-01/competitors.md#representative-product-shortlist).
-
-## Discovery process
-
-```mermaid
-flowchart TD
-    A[FRAME] --> B[INVESTIGATE]
-    B --> C[SYNTHESISE / REFINE]
-    C --> D[COMPARE]
-    D --> E[DECIDE WHAT TO PILOT]
-    E --> F[IMPLEMENT / PILOT]
-    F --> G[MEASURE]
-    G --> H[LEARN]
-    H --> I{Iteration outcome}
-    I -->|More evidence needed| J[NEXT ITERATION]
-    J --> A
-    I -->|Evidence sufficient| K[EXIT DISCOVERY]
-    K --> L[OPERATE / EXPAND]
-    I -->|No viable path| M[PIVOT / STOP]
-```
-
-## Process → BoK
-
-| Process step | Artefact |
+| Item | Status |
 |---|---|
-| **FRAME** | [Opportunity frame](discovery/iteration-01/opportunity-frame.md) |
-| **INVESTIGATE** | [Market & demand](discovery/iteration-01/market-demand.md) · [Competitors](discovery/iteration-01/competitors.md) · [Product economics](discovery/iteration-01/product-economics.md) |
-| **SYNTHESISE / REFINE** | [Opportunity assessment](discovery/iteration-01/opportunity-assessment.md) |
-| **COMPARE** | [Product comparison](discovery/iteration-01/product-comparison.md) |
-| **DECIDE** | [Pilot decision](discovery/iteration-01/pilot-decision.md) |
-| **IMPLEMENT / PILOT** | [Pilot plan](discovery/iteration-01/pilot-plan.md) |
-| **MEASURE** | [Measurement](discovery/iteration-01/measurement.md) |
-| **LEARN** | [Learning review](discovery/iteration-01/learning-review.md) |
-| **ITERATE / EXIT** | [Iteration outcome](discovery/iteration-01/iteration-outcome.md) |
+| Etsy shop | **Created in the UK** |
+| Discovery iteration | **Iteration 01 — INVESTIGATE** |
+| Product categories | **6 under investigation** |
+| Pilot product | **Not selected yet** |
+| Immediate decision | **Choose 2–3 competitor products to inspect, validate the 18 selected searches in Etsy Marketplace Insights, then select the first product to build** |
 
-## Shared knowledge
+## Process and current status
 
-- [Platform baseline](knowledge/platform-baseline.md)
-- [Economics baseline](knowledge/economics-baseline.md)
-- [Channel options](knowledge/channel-options.md)
-- [Risk baseline](knowledge/risk-baseline.md)
-- [References](knowledge/references.md)
+Follow the files in this order.
 
-[Process](process-map.md) · [Iteration 01](discovery/iteration-01/opportunity-frame.md) · [Decisions](decisions/strategic-decision-log.md)
+| Step | Status | Open | What we need from it |
+|---|---|---|---|
+| **1. Frame** | ✅ Done | [Opportunity frame](discovery/iteration-01/opportunity-frame.md) | What categories are in scope |
+| **2. Demand** | 🟡 In progress | [Market & demand](discovery/iteration-01/market-demand.md) | Which searches show demand and manageable competition |
+| **3. Competitors** | 🟡 In progress | [Competitors](discovery/iteration-01/competitors.md) | Which shops/products are worth learning from |
+| **4. Economics** | 🟡 In progress | [Product economics](discovery/iteration-01/product-economics.md) | Price and production-effort implications |
+| **5. Assess** | 🟡 Preliminary | [Opportunity assessment](discovery/iteration-01/opportunity-assessment.md) | Which opportunities remain credible |
+| **6. Compare** | 🟡 Preliminary | [Product comparison](discovery/iteration-01/product-comparison.md) | Side-by-side decision view |
+| **7. Decide pilot** | ⬜ Pending | [Pilot decision](discovery/iteration-01/pilot-decision.md) | Select first product family and pilot products |
+| **8. Build / measure / learn** | ⬜ Pending | [Pilot plan](discovery/iteration-01/pilot-plan.md) · [Measurement](discovery/iteration-01/measurement.md) · [Learning](discovery/iteration-01/learning-review.md) | Run the test and learn from real buyers |
+
+[Full process map](process-map.md)
+
+## Six opportunities still in play
+
+| Opportunity | Why it is still a candidate | Main question |
+|---|---|---|
+| **Invitations / celebrations** | Very large demand; specialist and event-specific niches exist | Which occasion/niche avoids the worst generic competition? |
+| **Café / gastronomy / bakery** | Some searches show focused demand and higher typical prices than low-cost printables | Is a simple menu or a small coordinated business kit the better first product? |
+| **Bilingual children / family learning** | Strong search signals in Spanish-learning products and reusable content structures | Can we create useful, accurate products without excessive content/QA effort? |
+| **Catholic / faith-based** | Clear use cases around prayer, sacraments, children and activities | Which focused product solves a real buyer need at useful value? |
+| **Colouring / creative** | Strong demand in cute/cozy colouring and several proven product models | Can original art justify the production effort? |
+| **Printable & personalised stickers** | Broad market plus narrower personalised, kawaii, bookish and faith directions | Which sticker sub-niche gives the best demand/differentiation/production balance? |
+
+## Products worth buying for direct inspection
+
+These are **research purchases**, not pilot selections.
+
+| Product | Category | Why buy it |
+|---|---|---|
+| [Kumii369 — Editable School Labels](https://www.etsy.com/listing/4345985499/editable-school-labels-with-outline) | Stickers / personalisation | See the real Canva-editable delivery, instructions and print layout |
+| [FaithDust — Ruth Bible Journaling Stickers](https://www.etsy.com/listing/1562604345/ruth-bible-journaling-stickers-printable) | Stickers × faith | See how a small themed printable sticker set is packaged and valued |
+| [PipiPrintables — New Year's Party Invitation](https://www.etsy.com/listing/1611249403/new-years-party-invitation-template) | Invitations / seasonal | Study hand-drawn art turned into an editable digital invitation |
+| [BizTemplateZone — Coffee Menu](https://www.etsy.com/listing/1845225463/coffee-menu-template-editable-cafe-price) | Café | Inspect a practical Canva business product |
+| [KomfiKatColoring — Hobby Girl](https://www.etsy.com/dk-en/listing/4472798201/hobby-girl-cute-and-cozy-coloring-book) | Colouring | Inspect the small-catalogue, original hand-drawn model |
+
+More candidates and evidence: [Competitors](discovery/iteration-01/competitors.md).
+
+## Products worth considering creating now
+
+Current seasonal / near-term hypotheses:
+
+| Candidate | Why it is interesting now |
+|---|---|
+| **Christmas menu mini-suite** | Current seasonal demand + simple Canva production + higher price signal than many printables |
+| **Hand-drawn New Year's Eve invitation** | Focused seasonal search + direct fit with sketch → AI/Canva workflow |
+| **Personalised Christmas colouring page / placemat** | Strong Christmas-colouring demand; personalisation may distinguish a compact product |
+| **Nativity colour-and-stick activity** | Crosses Catholic × Colouring × Stickers; exact keyword demand still needs validation |
+| **January personalised name / school labels** | Clear practical use; editable Canva workflow; relevant January/back-to-school window |
+
+## Next three actions
+
+1. **Validate the 18 selected searches in Etsy Marketplace Insights** → [Market & demand](discovery/iteration-01/market-demand.md#etsy-marketplace-insights--18-searches).
+2. **Buy 2–3 research products** from the shortlist and record what the buyer actually receives → [Competitors](discovery/iteration-01/competitors.md#research-purchase-shortlist).
+3. **Choose one product family for the first pilot** → [Product comparison](discovery/iteration-01/product-comparison.md) → [Pilot decision](discovery/iteration-01/pilot-decision.md).
+
+## Operating baseline
+
+- **Shop base:** United Kingdom.
+- **Initial channel:** Etsy.
+- **Market:** international; product choice follows demand rather than shop location.
+- **Production:** digital only.
+- **Creation model:** original idea / sketch → AI-assisted refinement where useful → Canva layout/personalisation → QA → Etsy delivery.
+
+[Platform](knowledge/platform-baseline.md) · [Economics](knowledge/economics-baseline.md) · [Risks](knowledge/risk-baseline.md) · [Decisions](decisions/strategic-decision-log.md) · [References](knowledge/references.md)
