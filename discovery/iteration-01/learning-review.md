@@ -1,10 +1,18 @@
-# Iteration 01 — Learning Review
+# Iteration 01 — Evaluate Pilot
 
-**Step 8: REVIEW LEARNING — pending pilot evidence**
+**Step 8: EVALUATE PILOT — pending pilot evidence**
 
-[Home](../../README.md) · [Measurement](measurement.md) · [Decide next move](iteration-outcome.md)
+[Home](../../README.md) · [Measurement](measurement.md) · [Decide business direction](iteration-outcome.md)
 
 ---
+
+## Executive summary
+
+Evaluation: pending measured results.
+
+## Inputs and method
+
+Compare the [pilot decision](pilot-decision.md) hypotheses and success measures with the [measured results](measurement.md). Identify the buyer, economic and production findings, and the factors that may explain the results. Use this evaluation to support the next business decision.
 
 ## Decision questions after the pilot
 
@@ -42,4 +50,4 @@ _TBD after pilot._
 
 Record only the next question that could materially change the business decision.
 
-[Next: Decide next move →](iteration-outcome.md)
+[Next: Decide business direction →](iteration-outcome.md)
