@@ -213,15 +213,29 @@ Reuse the existing search terms and refine them where necessary. Review all six 
 
 Select up to 15 terms from Table 9 for the first batch. Record the exact search term and the reason for selecting it. Carry the remaining terms forward for subsequent batches.
 
-**Table 10. Selected Etsy searches for the first batch**
+**Table 10. Proposed Etsy searches for the first batch**
 
 | Search term | Opportunity | Reason for selection |
 |---|---|---|
-| | | |
+| `editable wedding invitation` | Invitations / Celebrations | Check the recorded low demand (720) against high competition (358,170) for an explicitly editable product. |
+| `baby shower invitation template` | Invitations / Celebrations | Partial RankHero data; establish demand for a distinct invitation occasion. |
+| `matcha menu` | Café / Gastronomy / Bakery | Check the unusually favourable recorded figures: 4,400 searches and 191 listings. |
+| `editable coffee menu` | Café / Gastronomy / Bakery | No RankHero data; measure demand for an explicitly editable menu. |
+| `recipe cost calculator spreadsheet` | Café / Gastronomy / Bakery | No RankHero data; investigate a practical business tool rather than a design template. |
+| `spanish alphabet` | Bilingual Children / Family Learning | Check the recorded 135,000 searches and 2,534 listings and the relevance to digital learning resources. |
+| `printable spanish flashcards` | Bilingual Children / Family Learning | No RankHero data; measure demand for a specific printable learning product. |
+| `catholic prayer card` | Catholic / Faith-based | Partial data; measure Etsy demand for a specific devotional product. |
+| `first communion activity` | Catholic / Faith-based | No RankHero data; investigate demand for a distinct sacramental occasion. |
+| `cute coloring pages` | Colouring / Creative | Check the recorded high interest (110,000 searches) against competing supply. |
+| `mermaid coloring pages` | Colouring / Creative | Check the recorded 27,100 searches and 4,965 listings for a specific theme. |
+| `letter to santa coloring page` | Colouring / Creative | No RankHero data; investigate a specific seasonal activity. |
+| `custom name stickers` | Printable & Personalised Stickers | Check whether demand for this broad term relates to physical or digital products. |
+| `editable school labels` | Printable & Personalised Stickers | No RankHero data; investigate demand for a directly relevant editable product. |
+| `printable bookish stickers` | Printable & Personalised Stickers | No RankHero data; investigate a distinct decorative sticker niche. |
 
 ### Result
 
-Table 9 contains 42 available search terms across the six opportunities. The first batch of up to 15 terms will be recorded in Table 10 and used in section 4.
+Table 10 identifies 15 searches covering all six opportunities, combining promising market signals, figures to check and gaps in RankHero data. Use these searches in section 4 once agreed. The remaining 27 terms in Table 9 are available for later batches.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
