@@ -10,7 +10,7 @@
 
 ## Current decision state
 
-**Pilot selection remains open.** All five have search, competitor/product and review evidence. The sections below distinguish current evidence from additional evidence that could refine the comparison.
+**Pilot selection remains open.** All six have research evidence at different levels of maturity. The sections below distinguish current evidence from additional evidence that could refine the comparison.
 
 ## Invitations / Celebrations
 
@@ -97,6 +97,27 @@
 
 **Current interpretation:** three distinct production models are documented for comparison; the economics of original hand-drawn production are not yet measured.
 
+## Printable & Personalised Stickers
+
+**Evidence currently available**
+
+- Broad printable-sticker demand is substantial but crowded: RankHero reports approximately 40.5k monthly searches and 430.6k competing listings for `printable stickers`. [[96]](../../knowledge/references.md#ref-96)
+- `kawaii sticker` is reported at approximately 49.5k monthly searches and 238.5k competition; `bookish sticker` at approximately 14.8k and 105k. [[93]](../../knowledge/references.md#ref-93) [[94]](../../knowledge/references.md#ref-94)
+- `custom name stickers` is reported at approximately 3.6k monthly searches and 88.2k competition, with a median around US$4.50. [[92]](../../knowledge/references.md#ref-92)
+- The narrower `bible journaling stickers` search is reported at approximately 390 monthly searches and 17.3k competition. [[95]](../../knowledge/references.md#ref-95)
+- Etsy evidence confirms a mature editable-Canva school-label format and a separate finished-printable faith-sticker format. [[97]](../../knowledge/references.md#ref-97) [[98]](../../knowledge/references.md#ref-98) [[99]](../../knowledge/references.md#ref-99)
+- Brazilian print-shop evidence confirms practical downstream production from digital artwork in formats such as PDF/PNG/JPG and several label sizes for school materials. [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109)
+
+**Evidence not yet collected**
+
+- Etsy Marketplace Insights for `custom name stickers`, `kawaii sticker` and `bookish sticker`.
+- More product-specific buyer feedback across kawaii, bookish and personalised sub-directions.
+- Direct product inspection of an editable Canva label product and a finished printable sticker product.
+- Production-time estimates for a small original-art collection and its reuse across several products.
+- Exact long-tail demand for cross-category ideas such as Catholic stickers, colouring stickers and First Communion stickers.
+
+**Current interpretation:** the sticker opportunity is broad enough to justify a sixth category, while the most useful decision unit is the **sub-direction / buyer use case**, not stickers as one homogeneous market. Current evidence supports deeper comparison of personalised labels, kawaii/style-led, bookish and faith crossovers.
+
 ## Research gaps — exact meaning
 
 Evidence not yet collected that could improve the comparison between opportunities:
@@ -108,6 +129,7 @@ Evidence not yet collected that could improve the comparison between opportuniti
 | **Bilingual Children / Family Learning** | More reviews tied specifically to **Spanish/bilingual products**, plus Portuguese-English demand evidence. | This can add evidence on age fit, linguistic accuracy, printing/organisation, completeness and whether large bundles feel structured or overwhelming. |
 | **Catholic / Faith-based** | Etsy validation for selected searches; broader bilingual/sacramental evidence; more critical reviews; more single-resource versus bundle price/value evidence. | This can improve comparison across prayer guidance, bilingual resources, sacramental material and children's activities. |
 | **Colouring / Creative** | Etsy validation for narrower searches such as `hand drawn coloring`; more critical reviews on line quality/resolution/printing/tablet use; page-count/PDF+PNG value evidence; original-art production-effort estimates. | This can improve comparison of catalogue breadth, perceived product value and the economics of an original hand-drawn model. |
+| **Printable & Personalised Stickers** | Etsy validation for selected searches; broader product-specific reviews; direct inspection of editable and finished-printable models; original-art/template production estimates. | This can improve comparison between personalised-name, kawaii, bookish, faith and colouring/activity directions and show which model offers the strongest combination of buyer value, differentiation and production efficiency. |
 
 ## Additional evidence that may affect the comparison
 
