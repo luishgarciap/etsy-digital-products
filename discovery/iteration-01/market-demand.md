@@ -223,6 +223,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | Exact search | Observation date | Searches (30 days) | Search results | Search growth | Conversion rate | Median purchase price range | Digital relevance |
 |---|---|---:|---:|---:|---|---|---|
 | `matcha menu` | 5 Dec 2026 | 53 | 5.7k | +116.7% | Low | Not enough data | Not yet inspected |
+| `editable coffee menu` | 5 Dec 2026 | 0 | 0 | 0.0% | Error | Not reported | Not yet inspected |
 
 ### Findings
 
@@ -230,9 +231,21 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 
 Source: partners' Etsy Marketplace Insights result copied on 5 December 2026; daily search history 5 November–4 December 2026, peak 9 searches on 14 November. Related terms displayed include matcha bowl, matcha bowl set, matcha kit, matcha gifts and matcha tea set.
 
+**Editable coffee menu:** Etsy reports zero searches and results in the comparison table (dashes in the overview), with zero daily searches throughout 5 November–4 December. Conversion is reported as Error. The exact term provides no observed demand during this period.
+
+**Related searches worth investigating later** (Etsy suggestions for `editable coffee menu`, 5 December 2026; searches / search results / conversion):
+
+- `wedding menu template`: 2,000 / 69,000 / Typical — potential coordinated wedding stationery.
+- `menu template`: 1,800 / 148,100 / Typical — general template demand; substantial competition.
+- `drink menu`: 642 / 58,900 / Typical — relevant to cafés and bars.
+- `menu board`: 957 / 17,400 / Very low — check digital relevance before further research.
+- `small business sign`: 918 / 27,000 / Very low — possible extension into business signage; check digital relevance.
+
+The related terms broaden the product investigation beyond the original exact search. Consider them for a later batch.
+
 ### Result
 
-1 of 15 selected searches measured.
+2 of 15 selected searches measured.
 
 ## 5. Identify market segments for competitor research
 
