@@ -6,7 +6,7 @@
 
 ---
 
-## Executive summary — 5 December 2026
+## Executive summary
 
 **Decision:** select commercially proven reference products and use buyer feedback to define original offers. Commercial performance comes first; product quality comes second. Evaluate our own products later using C1–C5.
 
