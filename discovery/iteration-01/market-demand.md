@@ -6,7 +6,7 @@
 
 ---
 
-## Executive summary — 5 December 2026
+## Executive summary
 
 **Decision:** which digital-product segments should we investigate first? Prioritise Christmas children's activities and colouring, then personalised school labels for the upcoming school season. Keep all six opportunities open. These are working priorities, not validated demand rankings.
 
@@ -91,7 +91,9 @@ The following examples come from the recorded search branches. They show how a p
 
 Use these starting searches to explore public keyword pages and Etsy listings.
 
-### New initial searches — 5 December 2026
+### New initial searches
+
+**Observation date:** 5 December 2026.
 
 The examples below extend the original seeds. The public reports have different measures and coverage; do not combine them into a demand ranking.
 
