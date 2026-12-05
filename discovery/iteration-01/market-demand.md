@@ -124,35 +124,35 @@ For example, [christmas coloring pages](https://www.rankhero.com/keywords/christ
 
 **Table 8. Market indicators by search term**
 
-All 42 terms from Tables 1–7 are included. RankHero observations: 5 December 2026. Search volumes are estimates; use Etsy Marketplace Insights to measure Etsy demand. Use the dashboard competition value consistently; conflicting narrative counts are noted in the source column. Prices are in USD.
+RankHero data for the 42 search terms from Tables 1–7 (5 December 2026). A dash indicates an unavailable indicator. The source column identifies partial or unavailable data.
 
 | Opportunity | Search | Monthly searches | Competing listings | Search trend | Median price (USD) | Source / data availability |
 |---|---|---:|---:|---|---:|---|
 | Invitations / Celebrations | `wedding invite` | 301,000 | 409,652 | Peak Jan 2026: 450,000; Oct: 301,000 | 8.99 | [RankHero](https://www.rankhero.com/keywords/wedding-invite); Narrative: 348,756 listings |
 |  | `editable wedding invitation` | 720 | 358,170 | 880 in several months; Sep 2026: 320 | 6.00 | [RankHero](https://www.rankhero.com/keywords/editable-wedding-invitation); Narrative: 291,829 listings |
-|  | `birthday invitation template` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `birthday invitation template` | — | — | — | — | No data — exact page not retrieved |
 |  | `baby shower invitation template` | — | 323,054 | — | 6.00 | [RankHero](https://www.rankhero.com/keywords/baby-shower-invitation-template); Partial data |
-|  | `christmas party invitation template` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `christmas party invitation template` | — | — | — | — | No data — exact page not retrieved |
 |  | `new years eve invite` | 2,900 | 3,304 | Dec 2025: 27,100; Jan 2026: 1,600; Oct: 880 | 7.99 | [RankHero](https://www.rankhero.com/keywords/new-years-eve-invite); Seasonal |
 | Café / Gastronomy / Bakery | `coffee menu` | 18,100 | 4,368 | Peak May 2026: 33,100; Aug: 14,800 | 7.00 | [RankHero](https://www.rankhero.com/keywords/coffee-menu) |
 |  | `matcha menu` | 4,400 | 191 | 3,600–4,400, Sep 2025–Aug 2026 | 6.85 | [RankHero](https://www.rankhero.com/keywords/matcha-menu) |
-|  | `editable coffee menu` | — | — | — | — | [RankHero](https://www.rankhero.com/keywords/editable-coffee-menu); Page found; indicators unavailable |
-|  | `bakery price list template` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `recipe cost calculator spreadsheet` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `editable coffee menu` | — | — | — | — | [RankHero](https://www.rankhero.com/keywords/editable-coffee-menu); No data — page found; indicators unavailable |
+|  | `bakery price list template` | — | — | — | — | No data — exact page not retrieved |
+|  | `recipe cost calculator spreadsheet` | — | — | — | — | No data — exact page not retrieved |
 |  | `christmas menu` | 14,800 | 11,075 | Dec 2025: 90,500; Jan 2026: 1,600; Oct: 12,100 | 6.25 | [RankHero](https://www.rankhero.com/keywords/christmas-menu); Seasonal |
-|  | `editable christmas menu` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `editable christmas menu` | — | — | — | — | No data — exact page not retrieved |
 | Bilingual Children / Family Learning | `spanish flashcards` | 6,600 | 3,675 | Nov 2025: 6,600; Oct 2026: 8,100 | 4.99 | [RankHero](https://www.rankhero.com/keywords/spanish-flashcards) |
-|  | `printable spanish flashcards` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `portuguese english flashcards` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable spanish flashcards` | — | — | — | — | No data — exact page not retrieved |
+|  | `portuguese english flashcards` | — | — | — | — | No data — exact page not retrieved |
 |  | `spanish alphabet` | 135,000 | 2,534 | Peak Sep 2026: 301,000 | 4.99 | [RankHero](https://www.rankhero.com/keywords/spanish-alphabet); Broad learning intent |
-|  | `spanish worksheets` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `bilingual christmas activities` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `spanish worksheets` | — | — | — | — | No data — exact page not retrieved |
+|  | `bilingual christmas activities` | — | — | — | — | No data — exact page not retrieved |
 | Catholic / Faith-based | `catholic prayer` | 60,500 | 152,496 | Peak Jul 2026: 110,000; Oct: 60,500 | 6.99 | [RankHero](https://www.rankhero.com/keywords/catholic-prayer); Narrative: 133,645 listings |
 |  | `catholic prayer card` | 5,400 | 12,427 | Peak Jan–Feb 2026: 6,600; Aug: 4,400 | — | [RankHero](https://www.rankhero.com/keywords/catholic-prayer-card); Partial data |
-|  | `printable rosary guide` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `first communion activity` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable rosary guide` | — | — | — | — | No data — exact page not retrieved |
+|  | `first communion activity` | — | — | — | — | No data — exact page not retrieved |
 |  | `bible coloring pages` | 8,100 | 32,304 | Oct 2025: 9,900; Sep 2026: 8,100 | 2.99 | [RankHero](https://www.rankhero.com/keywords/bible-coloring-pages) |
-|  | `nativity activity printable` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `nativity activity printable` | — | — | — | — | No data — exact page not retrieved |
 |  | `nativity coloring pages` | 1,900 | 5,204 | Dec 2025: 18,100; Jan 2026: 720; Oct: 720 | — | [RankHero](https://www.rankhero.com/keywords/nativity-coloring-pages); Partial data |
 | Colouring / Creative | `cute coloring pages` | 110,000 | 81,758 | Nov 2025: 90,500; Oct 2026: 110,000 | 2.99 | [RankHero](https://www.rankhero.com/keywords/cute-coloring-pages) |
 |  | `cozy coloring book` | 40,500 | 53,394 | 27,100–49,500, Nov 2025–Oct 2026 | 4.72 | [RankHero](https://www.rankhero.com/keywords/cozy-coloring-book); Narrative: 47,668 listings |
@@ -160,16 +160,16 @@ All 42 terms from Tables 1–7 are included. RankHero observations: 5 December 2
 |  | `mermaid coloring pages` | 27,100 | 4,965 | Sep 2025: 27,100; Aug 2026: 33,100 | 2.95 | [RankHero](https://www.rankhero.com/keywords/mermaid-coloring-pages) |
 |  | `mandala coloring pages` | 33,100 | 24,524 | Oct 2025: 40,500; Sep 2026: 33,100 | 3.49 | [RankHero](https://www.rankhero.com/keywords/mandala-coloring-pages); Narrative: 19,183 listings |
 |  | `christmas coloring pages` | 201,000 | 36,966 | Dec 2025: 1,500,000; Jan 2026: 33,100; Oct: 60,500 | 2.99 | [RankHero](https://www.rankhero.com/keywords/christmas-coloring-pages); Seasonal |
-|  | `letter to santa coloring page` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `letter to santa coloring page` | — | — | — | — | No data — exact page not retrieved |
 | Printable & Personalised Stickers | `custom name stickers` | 3,600 | 88,154 | Peak Jun/Aug 2026: 5,400; Oct: 3,600 | 4.50 | [RankHero](https://www.rankhero.com/keywords/custom-name-stickers); Includes physical products |
-|  | `editable school labels` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `printable name labels` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `etiquetas escolares canva` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `editable school labels` | — | — | — | — | No data — exact page not retrieved |
+|  | `printable name labels` | — | — | — | — | No data — exact page not retrieved |
+|  | `etiquetas escolares canva` | — | — | — | — | No data — exact page not retrieved |
 |  | `printable stickers` | 40,500 | 430,557 | 33,100–40,500, Nov 2025–Oct 2026 | 4.00 | [RankHero](https://www.rankhero.com/keywords/printable-stickers); Narrative: 360,342 listings |
-|  | `printable kawaii stickers` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `printable bookish stickers` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `printable christmas stickers` | — | — | — | — | Exact page inaccessible; measure in Etsy |
-|  | `printable christmas gift tags` | — | — | — | — | Exact page inaccessible; measure in Etsy |
+|  | `printable kawaii stickers` | — | — | — | — | No data — exact page not retrieved |
+|  | `printable bookish stickers` | — | — | — | — | No data — exact page not retrieved |
+|  | `printable christmas stickers` | — | — | — | — | No data — exact page not retrieved |
+|  | `printable christmas gift tags` | — | — | — | — | No data — exact page not retrieved |
 
 ### Findings
 
@@ -178,7 +178,7 @@ All 42 terms from Tables 1–7 are included. RankHero observations: 5 December 2
 - **Buyer intent:** `spanish alphabet` can include general educational searches, and `custom name stickers` includes physical items. Compare the more specific digital searches in Table 8 in Etsy before interpreting these volumes as digital-product demand.
 - **Prices:** the observed medians range from $2.95 for mermaid colouring pages to $8.99 for wedding invites. Use these as initial benchmarks; Activity 2.2 provides prices of individual comparable digital products.
 
-**Result:** 42 search terms investigated: 18 with all four indicators, 3 with partial data, one exact page with no usable indicators, and 20 exact pages inaccessible through public retrieval. All six opportunities remain in the search register. Use Table 8 and these findings to select searches for Etsy in the next step.
+**Result:** 42 search terms: 18 with complete data, 3 with partial data and 21 with no data. Of the 21, one page was found without usable indicators and 20 exact pages could not be retrieved. Table 8 records the available indicators for every term. Use these findings to select searches for Etsy Marketplace Insights.
 
 <a id="select-searches-for-etsy"></a>
 
