@@ -10,9 +10,13 @@
 
 Six opportunities remain under consideration. Café, specialist invitations and Spanish learning show promising screening signals; colouring, faith and stickers have distinct product models that merit further investigation. Etsy validation and production economics are pending.
 
-## Inputs and method
+## How the opportunities are assessed
 
-Combine [market demand](market-demand.md), [competitor and buyer evidence](competitors.md) and [product economics](product-economics.md) using the criteria in [Define opportunities](define-opportunities.md). For each direction, identify the supported buyer need, competition, potential differentiation, commercial concerns and evidence gaps. The table records the current interpretation of that evidence.
+Start with the six directions and five criteria in [Define opportunities](define-opportunities.md). For each direction, bring together the recorded keyword indicators in [Market & demand](market-demand.md), product and buyer observations in [Competitors](competitors.md), and price/effort considerations in [Product economics](product-economics.md).
+
+For example, the recorded matcha-menu estimate suggests a focused keyword; the competitor research shows an editable Canva menu model. Together these support further investigation of café templates. Our own creation time and direct Etsy demand remain unknown. The table therefore keeps that direction under consideration and identifies the missing evidence.
+
+The current assessment is an AI-assisted qualitative synthesis for partner review. It retains the six directions because each has a plausible buyer use or product model, while key measurements remain pending. To update it, examine the evidence against each criterion, record strengths, limitations and unresolved questions, then agree whether to retain, narrow or close each direction. Cross-category concepts derive from the overlapping buyer uses in Step 1 and observed product models.
 
 | Opportunity | Why it remains a candidate | Main concern | Next proof needed |
 |---|---|---|---|
@@ -35,7 +39,7 @@ Combine [market demand](market-demand.md), [competitor and buyer evidence](compe
 
 ## What would materially change the decision
 
-Priority evidence for the comparison:
+Priority evidence for the comparison (planned research scope):
 
 1. **Etsy Marketplace Insights** for the 18 selected searches.
 2. **Direct inspection** of 2–3 representative products.
