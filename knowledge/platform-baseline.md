@@ -13,6 +13,10 @@
 
 The operating base and shop/payment setup are in the **UK**. Brazil remains relevant as a **buyer market or source of product insight** for specific opportunities.
 
+## How the platform baseline is established
+
+The partners' UK shop and digital-product scope determine the applicable platform rules. Use Etsy's official help pages and policies for fees, payments, delivery and creativity requirements; use Canva's official guidance for its asset and template licences. The references below identify the source for each recorded rule. Recheck the applicable policy before publishing or pricing a pilot product and record changes here.
+
 ## Etsy facts relevant to the pilot
 
 | Item | Current position |
