@@ -8,26 +8,56 @@
 
 ## Executive summary
 
-Initial RankHero screening identifies focused signals in coffee/matcha menus, Spanish learning, occasion-specific invitations and cute/cozy colouring. Stickers require sub-niche selection. The 18 Etsy searches below are the next validation work; direct Etsy results are pending.
+We began with the six product opportunities defined in Step 1 and explored how prospective buyers might search for each type of product. AI-assisted keyword discovery and public RankHero keyword pages helped build a wider list of search terms and compare preliminary demand, competing listings and prices.
 
-## Inputs and method
+The recorded figures suggest investigating coffee/matcha menus, Spanish learning, occasion-specific invitations and cute/cozy colouring. Sticker searches need further narrowing by use case. To keep the first round manageable, three representative searches per opportunity were shortlisted (six opportunities × three terms = 18). The next step is to check these in Etsy's own Marketplace Insights tool and examine the relevant digital listings.
 
-Start with the six [opportunities](define-opportunities.md) and their proposed buyer uses. Select seed phrases, expand them using related terms on publicly accessible RankHero pages and relevant Etsy listings, then compare estimated monthly searches, competition and median prices. Record working hypotheses for terms requiring further measurement. Select a manageable set for Etsy Marketplace Insights, covering distinct niches and checking unusual RankHero estimates. RankHero values are historical screening snapshots linked to their sources; listings may include physical and digital offers. Review digital-product relevance in Etsy before drawing product conclusions.
+## How the demand research works
+
+The objective is to find buyer search terms that help answer the [business question](define-opportunities.md): which opportunities and products merit an initial market test?
+
+### 1. Generate initial search terms
+
+The partners supplied the product directions and use cases; AI-assisted research translated those ideas into candidate English search phrases. A **seed term** is a starting phrase for exploring a product area, such as `coffee menu` or `spanish flashcards`. The first seeds came from the product ideas and preliminary market exploration. The exact individual author of every phrase was not recorded.
+
+### 2. Discover related terms
+
+[RankHero](https://www.rankhero.com/) is a third-party keyword research service. Its public keyword pages provide reported search volumes, competing Etsy listings, price benchmarks, related terms and examples of listings. The research used these pages alongside Etsy product and shop pages to expand the seeds into related phrases. For example, the recorded `spanish flashcards` branch includes `spanish alphabet`, while the alphabet branch includes `spanish worksheets` [[28]](../../knowledge/references.md#ref-28) [[80]](../../knowledge/references.md#ref-80).
+
+The [search discovery register](#search-discovery-by-opportunity) identifies the starting terms, related phrases and source of each branch. Some phrases are research suggestions derived from a buyer need or listing, awaiting their own metric lookup.
+
+### 3. Compare preliminary market indicators (RankHero screening)
+
+Screening means using readily available indicators to identify terms worth investigating in more depth. Open the linked keyword page for each term and record the exact phrase, page URL, provider update date, retrieval date, search-volume estimate, competition count, median price and currency. The median is the middle price of the reported sample. Capture the scope and time period of the figures where the provider specifies them.
+
+For example, the public [matcha menu page](https://www.rankhero.com/keywords/matcha-menu) reports 4,400 monthly searches, 191 competing Etsy listings and a $6.85 median (page updated 19 May 2026; checked 5 December 2026). This combination makes the phrase worth investigating. Its example listings also include decorative posters and party signs, so a café template requires a closer check of buyer intent. [[25]](../../knowledge/references.md#ref-25)
+
+RankHero's reported search estimates and listing counts are third-party indicators; their exact data coverage and comparability with Etsy's own search counts require confirmation. Broad terms can include physical goods and unrelated digital offers. Search volume describes interest in a phrase; product sales and conversion require additional evidence.
+
+### 4. Select a manageable set of searches
+
+The AI-assisted analysis proposed a shortlist of three terms per category to give each of the six opportunities coverage while keeping the first Etsy research round manageable. The selection balances distinct buyer needs, promising reported demand/competition combinations and gaps worth investigating. Some phrases have a recorded RankHero estimate; others are relevant product-specific terms with metrics pending. The shortlist is a working research choice, with the remaining terms available for subsequent exploration.
+
+### 5. Check the terms using Etsy Marketplace Insights
+
+Marketplace Insights provides Etsy's own search and listing counts for the previous 30 days, together with related-term and trend information. This is the next research activity, to be completed through the seller account. Open Etsy in a browser, go to Shop Manager → Stats → Marketplace Insights, enter the exact phrase and record the results in the table below. Save the observation date and screenshot or exported evidence where available. Use public Etsy listing searches to inspect digital-product relevance, formats and prices separately. [[11]](../../knowledge/references.md#ref-11)
+
+Etsy's free allowance is 15 searches per week. Run the shortlist in two batches if using the free allowance; prioritise seasonal or leading candidates first, record the results before they expire, and use the next allowance for the remaining terms. Explore digital-specific variations where the broad phrase includes physical products.
 
 ## Etsy Marketplace Insights — 18 searches
 
-Three terms per opportunity were shortlisted to cover distinct buyer needs or test promising screening signals.
+The table records why each of the three phrases was selected and whether a preliminary metric is already available. Follow the linked screening and discovery registers for the underlying evidence.
 
 | Category | Search 1 | Search 2 | Search 3 | Rationale |
 |---|---|---|---|---|
-| Invitations / Celebrations | `wedding invite` | `bday invite` | `baby shower invites` | Compare wedding, birthday and baby shower; test the unusually low competition reported for `bday invite`. |
-| Café / Gastronomy / Bakery | `coffee menu` | `matcha menu` | `bakery menu template` | Coffee as benchmark, matcha as narrower niche, bakery as a separate product direction. |
-| Bilingual Children / Family | `spanish flashcards` | `spanish alphabet` | `spanish worksheets` | Compare flashcards, alphabet and worksheets; verify the unusually strong alphabet estimate. |
-| Catholic / Faith | `catholic prayer card` | `communion printable` | `bible coloring pages` | Cover prayers, sacraments and children's colouring. |
-| Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` | Compare cute style, cozy books and the broad printable market. |
-| Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` | Cover personalisation, aesthetic style and reading/bookish use. |
+| Invitations / Celebrations | `wedding invite` | `bday invite` | `baby shower invites` | Three measured occasion terms from the wedding, birthday and baby-shower branches. `bday invite` was shortlisted to check the reported difference from other birthday phrases. [[75]](../../knowledge/references.md#ref-75) [[78]](../../knowledge/references.md#ref-78) [[79]](../../knowledge/references.md#ref-79) |
+| Café / Gastronomy / Bakery | `coffee menu` | `matcha menu` | `bakery menu template` | Coffee and matcha have recorded estimates; bakery comes from the proposed bakery product use case and requires its own measurement. [[24]](../../knowledge/references.md#ref-24) [[25]](../../knowledge/references.md#ref-25) |
+| Bilingual Children / Family | `spanish flashcards` | `spanish alphabet` | `spanish worksheets` | Flashcards is a seed; alphabet was found in the related-term branch and has a recorded estimate; worksheets comes from the alphabet/learning branch with metrics pending. [[28]](../../knowledge/references.md#ref-28) [[80]](../../knowledge/references.md#ref-80) |
+| Catholic / Faith | `catholic prayer card` | `communion printable` | `bible coloring pages` | Prayer card and communion printable come from the prayer and sacrament branches; their exact-term estimates are pending. Bible colouring has recorded metrics. [[81]](../../knowledge/references.md#ref-81) [[87]](../../knowledge/references.md#ref-87) [[83]](../../knowledge/references.md#ref-83) |
+| Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` | Three measured terms representing cute style, cozy books and a broad printable benchmark. [[84]](../../knowledge/references.md#ref-84) [[85]](../../knowledge/references.md#ref-85) [[86]](../../knowledge/references.md#ref-86) |
+| Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` | Three recorded estimates selected from the personalised-label, aesthetic and reading branches. Digital relevance requires checking. [[92]](../../knowledge/references.md#ref-92) [[93]](../../knowledge/references.md#ref-93) [[94]](../../knowledge/references.md#ref-94) |
 
-Record only: **30-day searches · Etsy listings · trend · related searches · visible price range · notable listings**.
+Record **30-day searches, Etsy listings, trend and related terms** from Marketplace Insights, plus separately observed digital listings and price ranges.
 
 ## Etsy validation results
 
@@ -56,10 +86,12 @@ Record only: **30-day searches · Etsy listings · trend · related searches · 
 
 ## Cross-category screening
 
+Historical estimates transcribed into the research record. Individual capture dates and archived raw extracts are incomplete. Reopen the cited keyword pages before relying on any value; record revised figures alongside earlier observations. The current review checked the matcha and Spanish alphabet examples; the other rows await source rechecking.
+
 | Opportunity | Search | Searches / month | Competition | Median | Current signal |
 |---|---|---:|---:|---:|---|
 | Invitations | `wedding invite` | ~301k | ~410k | ~$8.99 | Very large demand; crowded [[75]](../../knowledge/references.md#ref-75) |
-| Invitations | `bday invite` | ~90.6k | ~85.5k | ~$7.20 | Much more attractive screening ratio than adjacent birthday terms; validate in Etsy [[78]](../../knowledge/references.md#ref-78) |
+| Invitations | `bday invite` | ~90.6k | ~85.5k | ~$7.20 | Lower reported competition than adjacent birthday terms; validate in Etsy [[78]](../../knowledge/references.md#ref-78) |
 | Invitations | `baby shower invites` | ~40.5k | ~259k | ~$9.50 | Meaningful separate occasion [[79]](../../knowledge/references.md#ref-79) |
 | Invitations | `birthday invites` | ~90.5k | ~917k | ~$5.30 | Still very crowded [[77]](../../knowledge/references.md#ref-77) |
 | Invitations | `birthday invitations` | ~90.5k | ~1.24m | ~$5.12 | Large demand, extremely crowded [[27]](../../knowledge/references.md#ref-27) |
@@ -69,7 +101,7 @@ Record only: **30-day searches · Etsy listings · trend · related searches · 
 | Café | `matcha menu` | ~4.4k | 191 | ~$6.85 | Very focused niche signal [[25]](../../knowledge/references.md#ref-25) |
 | Café | `food menu template` | ~2.9k | ~21.5k | ~$4.99 | More crowded [[26]](../../knowledge/references.md#ref-26) |
 | Bilingual | `spanish flashcards` | ~6.6k | ~3.1k | ~$3.40 | Clear niche demand [[28]](../../knowledge/references.md#ref-28) |
-| Bilingual | `spanish alphabet` | ~135k | ~2.5k | ~$4.99 | Exceptional reported signal; must be checked in Etsy [[80]](../../knowledge/references.md#ref-80) |
+| Bilingual | `spanish alphabet` | ~135k | ~2.5k | ~$4.99 | Historical entry; see source recheck below; Etsy validation pending [[80]](../../knowledge/references.md#ref-80) |
 | Catholic | `catholic prayer` | ~60.5k | ~152k | ~$6.99 | Large broad faith search [[81]](../../knowledge/references.md#ref-81) |
 | Catholic | `prayer cards` | ~18.1k | ~68k | ~$4.00 | More product-specific [[82]](../../knowledge/references.md#ref-82) |
 | Catholic × Colouring | `bible coloring pages` | ~8.1k | ~32k | ~$2.99 | Cross-category activity signal [[83]](../../knowledge/references.md#ref-83) |
@@ -82,7 +114,9 @@ Record only: **30-day searches · Etsy listings · trend · related searches · 
 | Stickers | `custom name stickers` | ~3.6k | ~88.2k | ~$4.50 | Personalisation/use-case niche [[92]](../../knowledge/references.md#ref-92) |
 | Faith × Stickers | `bible journaling stickers` | ~390 | ~17.3k | ~$4.00 | Small but specific long-tail [[95]](../../knowledge/references.md#ref-95) |
 
-**Interpretation:** monthly searches and competing listings are separate screening measures. Compare search terms using both indicators.
+**Source recheck (5 December 2026):** the [Spanish alphabet page](https://www.rankhero.com/keywords/spanish-alphabet) retrieved during the review (provider update date 5 April 2026) shows 135,000 monthly searches, 1,692 competing listings and $4.12 median, differing from the historical row. Retain both observations until the source is reconciled. The retrieved page includes physical and digital products. [[80]](../../knowledge/references.md#ref-80)
+
+**Interpretation:** compare reported demand, competition, price and digital relevance together. The ratio between searches and listings has different units and does not estimate sales or conversion.
 
 ## Search discovery by opportunity
 
@@ -107,7 +141,7 @@ Record only: **30-day searches · Etsy listings · trend · related searches · 
 
 ## Sticker search universe
 
-The sticker opportunity is broader than school labels. These are the working long-tails worth exploring after the three Marketplace Insights searches.
+These are candidate phrases developed through AI-assisted exploration of the partners' label, decorative and cross-category ideas. The screening table records the phrases with historical estimates; further exact-term lookups and source checks remain pending.
 
 | Branch | Searches |
 |---|---|
