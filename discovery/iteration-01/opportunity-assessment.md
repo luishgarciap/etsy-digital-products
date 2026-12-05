@@ -20,6 +20,8 @@ The current assessment is an AI-assisted qualitative synthesis for partner revie
 
 ## Assessment against the five criteria
 
+**Decision at this step:** retain, narrow or close each broad opportunity. The table records qualitative evidence, not numerical scores. Specific products are scored in [Step 4](product-comparison.md) using the [proposed scoring method](define-opportunities.md#how-we-score-products).
+
 This matrix records preliminary judgements from Activities 2.1–2.3 against [criteria C1–C5](define-opportunities.md#evaluation-criteria). Keyword values are historical screening estimates; the direct Etsy measurements, candidate costs and production tests are pending. Each row identifies what must be checked before a stronger judgement can be made.
 
 | Opportunity | C1 — Buyer demand | C2 — Competition and differentiation | C3 — Economics | C4 — Production feasibility | C5 — Repeatability | Current conclusion / next evidence |
