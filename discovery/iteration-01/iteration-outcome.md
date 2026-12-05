@@ -1,12 +1,12 @@
-# Iteration 01 — Outcome
+# Iteration 01 — Decide Next Move
 
-**Step 10: DECIDE NEXT MOVE — pending pilot learning**
+**Step 9: DECIDE NEXT MOVE — pending pilot learning**
 
 [Home](../../README.md) · [Learning](learning-review.md) · [Process](../../process-map.md)
 
 ---
 
-## Outcome
+## Decision
 
 Choose one:
 
