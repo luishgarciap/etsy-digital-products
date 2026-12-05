@@ -6,84 +6,78 @@
 
 ---
 
-## Executive summary
+## Executive summary — 5 December 2026
 
-Find commercially successful, high-quality digital products in our six opportunities. Analyse what buyers like, dislike and ask for. Use that evidence to propose improvements and original products of our own.
+**Decision:** select commercially proven reference products and use buyer feedback to define original offers. Commercial performance comes first; product quality comes second. Evaluate our own products later using C1–C5.
 
-The existing examples are preliminary references, not verified bestsellers. The updated search, product-level review analysis and purchase selection remain pending.
+**Current position:** five reference listings rechecked (492 published item reviews; 19 unique individual comments collected). Full review collection, negative review coverage and a comparable search across the six opportunities are pending. [Open evidence and product briefs](competitor-evidence.md).
+
+## Current commercial shortlist
+
+| Product | Shop | Item rating | Reviews | Priority |
+|---|---|---:|---:|---|
+| [Letter to Santa](https://www.etsy.com/listing/1805680668) | MNLPrintsShop | 5.0 | 125 | First: current Bestseller, Christmas |
+| [School Labels](https://www.etsy.com/listing/4345985499) | Kumii369 | 4.7 | 46 | First: investigate complaints, upcoming school season |
+| [Girl Moments](https://www.etsy.com/listing/1831007226) | CocoWyoColoring | 4.9 | 197 | Next: current Bestseller, evergreen creative reference |
+| [Nativity Placemat](https://www.etsy.com/listing/1776064695) | PrintPlanCreations | 5.0 | 45 | Seasonal crossover; recent momentum unconfirmed |
+| [Christmas Sticker Bundle](https://www.etsy.com/listing/644272006) | DPCDigitals | 5.0 | 79 | Historical reference; current momentum unconfirmed |
+
+These are reference products, not our product candidates. See [source snapshots, search log and sample](competitor-evidence.md) for shop sales, dates and limitations.
 
 ## How the competitor research works
 
-**Input:** opportunities from [Step 1 — Define Opportunities](define-opportunities.md) and search terms from [Activity 2.1 — Market & Demand](market-demand.md).
-
-**Output:** leading reference products, buyer feedback, evidence-based differentiation ideas and a purchase shortlist. This primarily supports C2 — Competition and differentiation; prices and product formats also inform C3–C5. See the [evaluation criteria](define-opportunities.md#evaluation-criteria). We do not score our own products here.
+Input: prioritised segments and search terms from [Activity 2.1 — Market & Demand](market-demand.md). Output: selected references, buyer findings and original product briefs. This supports C2 primarily; prices, formats and related products inform C3–C5.
 
 ```mermaid
 flowchart TD
-    A["Find relevant digital products"] --> B["Select leading reference products"]
-    B --> C["Collect product reviews"]
-    C --> D["Analyse strengths and unmet needs"]
-    D --> E["Propose original product improvements"]
-    E --> F["Select products for purchase and inspection"]
-    F --> G["Refine findings and product ideas"]
+ A["Search for leading digital products"] --> B["Select by commercial performance and quality"]
+ B --> C["Collect item reviews"]
+ C --> D["Analyse strengths, problems and requests"]
+ D --> E["Define original product briefs"]
+ E --> F["Inspect selected purchases"]
+ F --> G["Pass briefs to Activity 2.3 and Steps 3–4"]
 ```
 
-### Find relevant digital products
+### Search for leading digital products
 
-Search Etsy using the terms below and additional focused or seasonal terms when useful. Filter for digital items; confirm delivery in each listing. Record exact query, date, market/currency, filters, sort order, number inspected and listing links. Distinguish adverts from organic results. Search across several relevant terms rather than relying on a single result page.
+Start with the current priority segments in Activity 2.1. For each segment, use at least three relevant search phrases where available. Inspect up to 20 organic results per phrase; record date, market, filter, query, sort, number inspected and listing URLs. Confirm digital delivery; remove duplicates and unrelated items. Explore successful sellers' other relevant listings. Target three distinct shops and three strong products per shop per category where evidence supports it; do not fill quotas with weak products. Record weaker references separately. Repeat or expand when coverage is inadequate.
 
-| Opportunity | Search starting points | Product models to compare |
-|---|---|---|
-| Invitations | wedding invite; birthday invitation; baby shower template | Single editable invitation, coordinated suite, specialist occasion |
-| Café | coffee menu; matcha menu; bakery menu template | Single menu, multi-layout menu, business kit |
-| Bilingual learning | spanish flashcards; spanish alphabet; spanish worksheets | Focused learning resource, structured bundle |
-| Catholic / faith | catholic prayer card; communion printable; bible coloring pages | Compact prayer guide, sacramental template, activity |
-| Colouring | cute coloring pages; cozy coloring book | Original small catalogue, high-output catalogue, branded series |
-| Stickers | editable school labels; printable stickers; bible journaling stickers; kawaii sticker; bookish sticker | Personalised labels, small printable packs, aesthetic/reading collections |
-
-### Select leading reference products
-
-Use only two selection factors for relevant digital products. Commercial performance comes first; quality comes second.
+### Select by commercial performance and quality
 
 | Factor | Evidence |
 |---|---|
-| Commercial performance | Product-level bestseller badge, item review count and recent review activity (last 30 and 90 days where visible), credible sales estimates if available |
-| Product quality | Listing presentation, design, contents, buyer ratings and preliminary review feedback |
+| Commercial performance (first) | Etsy's actual Bestseller badge, item review count, dates and number of recent reviews, credible dated item sales estimates if available |
+| Product quality (second) | Item rating, buyer feedback, presentation, contents and format |
 
-Compare products within the same product type and observation period. Store shop-wide sales separately; they are not item sales. Reviews, badges and estimates are indicators, not verified sales. Record why each product was selected or rejected and any missing evidence. Retain promising creative references separately when commercial success cannot be established.
+Compare within the same segment. Shop sales are context only, never item sales. As an initial operating target, prioritise listings with 50+ item reviews, recent activity and/or a Bestseller badge; retain relevant smaller samples when the niche is narrow or complaints are informative. Do not exclude a bestselling listing merely because complaints lower its rating. A badge without enough reviews is a commercial signal, not a suitable full review-analysis sample. Document why each listing was selected.
 
-### Collect product reviews
+### Collect item reviews
 
-For each selected listing, collect all accessible item-specific reviews, including positive, mixed and negative ratings, not just the featured comments. Record listing URL, observation date, review date, stars, anonymised review ID, buyer feedback (private working notes or paraphrase), source link and whether it concerns the item. Avoid personal identifiers; respect Etsy access restrictions and copyright. Do not bypass limits.
+Aim for all accessible reviews for each selected item. If 100 or fewer are published, aim for all. If more than 100, aim for at least 100 systematically selected reviews across the full available period, plus all accessible 1–3-star reviews; keep the targeted low-rating supplement separate from the main sample. Prefer full coverage when practical. Use chronological ordering, collect across periods (including the latest 90 days), and include all rating levels; where full rating distribution and ordered pages are available, select proportionally by rating/time or use a systematic interval after recording the population. Record sampling method, total published, unique collected, dates, rating mix and inaccessible pages. These are practical targets, not a guarantee of statistical representativeness.
 
-When full coverage is not available, record the displayed total, number collected, date range, rating distribution and missing coverage. Use recent reviews and deliberately check low ratings and older recurring issues; label any targeted sample. Keep shop-level reviews and Etsy-generated summaries separate. Do not count them as individual item reviews or infer missing reviews.
+Where Etsy only exposes suggested reviews, treat that subset as exploratory. Partners may copy item reviews through the ordinary Etsy interface and provide them privately for analysis. Do not bypass access restrictions; anonymise and paraphrase feedback in the shared repository. Keep shop reviews and Etsy AI summaries separate. Use one unique ID per item review.
 
-### Analyse strengths and unmet needs
+| Review ID | Listing ID | Date | Stars | Feedback / paraphrase | Theme | Source |
+|---|---|---|---:|---|---|---|
+| Example only | — | — | — | — | — | — |
 
-Group reviews by theme: artwork, contents, value, editing, download, printing, instructions and support. Add themes found in the evidence. Count distinct reviews mentioning each theme (one review can cover several themes); report counts against the actual sample size. Separate praise, problems and buyer requests. Distinguish product defects from buyer errors or platform issues where evidence allows. Do not treat a single complaint as a widespread problem.
+### Analyse strengths, problems and requests
 
-| Product / theme | Positive feedback (count) | Problems or requests (count) | Evidence links | Implication |
-|---|---:|---:|---|---|
-| Pending | — | — | — | — |
+Classify each review by themes such as artwork, content, usability, instructions, file format, printing, value and support. A review can have multiple themes and mixed sentiment. Count unique reviews per theme, report the denominator, distinguish praise, complaints and requests. Analyse targeted negative reviews separately. Cross-check recurring issues across different products and shops. Do not treat a single complaint as widespread or infer demand from silence.
 
-### Propose original product improvements
+### Define original product briefs
 
-Translate buyer feedback into design requirements: preserve valued features, address recurring problems and test unmet needs. Record the review evidence behind each proposal. Separate evidence-backed improvements from our creative ideas. Do not copy competing artwork or templates.
+For each proposal, record target buyer and use, reference products, evidence of valued features and problems, our proposed improvement, initial deliverables, and a simple acceptance test. Distinguish review-backed requirements from creative hypotheses. Keep designs original and do not reuse competitor artwork.
 
-| Buyer evidence | Proposed improvement | How we could test it |
-|---|---|---|
-| Illustrative only: buyers report difficulty changing names | Original editable labels with clear name-editing instructions | Ask a first-time user to edit and print the sheet |
-| Illustrative only: buyers praise several label sizes | Provide useful sizes and verified print layouts | Print A4 and US Letter and check dimensions |
+The [first product briefs](competitor-evidence.md#initial-product-briefs--hypotheses-not-approved-products) cover a Christmas colouring letter, school labels, original colouring packs and decorative stickers.
 
-The partners decide feasibility, differentiation and reuse of our own concepts in [Step 3 — Assess Opportunities](opportunity-assessment.md) and [Step 4 — Compare Candidates](product-comparison.md), using production and cost evidence from [Activity 2.3 — Product Economics](product-economics.md).
+### Inspect selected purchases
 
-### Choose products for direct inspection
+Partners approve purchases. Buy only reference products likely to teach something about the proposed offers. Test download, editing, printing, instructions and file quality. Compare the actual experience with review findings; record price paid and lessons. No purchase is assumed.
 
-Choose a small set of commercially strong, high-quality products that provide complementary buyer experiences. Compare the downloaded files and editing/printing experience against the review findings. The partners approve purchases; no purchase is assumed.
+### Completion and handover
 
-### Complete the evidence record
-
-Record actual files, quality, usability, prices and lessons. Update the differentiation proposals with inspection findings. Pass evidence to Activity 2.3 and Steps 3–4.
+For the initial sprint, select 2–3 relevant reference listings per priority product family where possible; collect reviews to the stated targets or explicitly record why coverage is limited. Produce a concise theme table with counts and evidence links, and one product brief per promising concept. If feedback is thin, seek another listing or mark the improvement as a hypothesis. Pass briefs to [Activity 2.3 — Product Economics](product-economics.md) for pricing and timed production tests and to [Step 3 — Assess Opportunities](opportunity-assessment.md) / [Step 4 — Compare Candidates](product-comparison.md) for C1–C5 evaluation. Do not block a low-cost prototype on exhaustive research across unrelated categories.
 
 ## Competitor findings by opportunity
 
