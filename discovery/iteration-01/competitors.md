@@ -14,7 +14,7 @@ Public listing observations and review findings are recorded below. The partners
 
 ## How the competitor research works
 
-### 1. Find relevant products and shops
+### Find relevant products and shops
 
 Start with the buyer use cases in [Step 1 — Define Opportunities](define-opportunities.md) and the seed/related phrases in [Activity 2a — Market & Demand](market-demand.md). The earlier AI-assisted research explored publicly accessible Etsy listings, shop pages and search results, using keywords and product examples to identify candidate shops. Use Etsy's digital-item filter where available and inspect the listing description to confirm how the product is delivered. Follow a listing to its shop to see related products and bundles.
 
@@ -29,15 +29,15 @@ The earlier research retained links and observations, but the full original quer
 | Colouring | cute coloring pages; cozy coloring book | Original small catalogue, high-output catalogue, branded series |
 | Stickers | editable school labels; printable stickers; bible journaling stickers; kawaii sticker; bookish sticker | Personalised labels, small printable packs, aesthetic/reading collections |
 
-### 2. Record and compare the offers
+### Record and compare the offers
 
 For each relevant shop, retain its URL and at least one representative listing URL, the digital format, contents, price/currency/date, target buyer, editing requirements and product-family structure. Inspect item reviews for usability, value, print/download quality and complaints. Record shop-level reviews and Etsy-generated review summaries separately from individual product reviews. The earlier research examples below have variable coverage; missing evidence remains open.
 
-### 3. Choose products for direct inspection
+### Choose products for direct inspection
 
 The purchase shortlist was proposed through AI-assisted comparison of the observed models. Priority reflects how much hands-on inspection could reveal about our possible products: template editing, packaging, instructions, quality, content structure and asset reuse. A small initial purchase set of complementary models (proposed 2–3) limits research expense and gives different experiences to compare. The partners choose the products and approve expenditure.
 
-### 4. Complete the evidence record
+### Complete the evidence record
 
 Use the purchase and inspection record below to capture the actual buyer experience. Link the findings to [Activity 2c — Product Economics](product-economics.md) for creation/support estimates and [Step 3 — Assess Opportunities](opportunity-assessment.md) for differentiation and feasibility.
 

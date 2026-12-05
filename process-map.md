@@ -29,15 +29,15 @@ Each step produces information for a specific business decision. This map define
 | Outcome | Decision | Next action |
 |---|---|---|
 | Expand | Continue developing the validated opportunity | Operate and expand the product family |
-| Iterate | Continue investigating the current opportunity through a new or refined hypothesis | Return to Step 1 with the same opportunity |
-| Pivot | Close the current opportunity and explore one or more alternative opportunities on Etsy | Return to Step 1 with a revised opportunity set |
+| Iterate | Continue investigating the current opportunity through a new or refined hypothesis | Return to [Step 1 — Define Opportunities](discovery/iteration-01/define-opportunities.md) with the same opportunity |
+| Pivot | Close the current opportunity and explore one or more alternative opportunities on Etsy | Return to [Step 1 — Define Opportunities](discovery/iteration-01/define-opportunities.md) with a revised opportunity set |
 | Stop | End the Etsy business project | Close the project |
 
-Iteration and pivot carry forward applicable findings from earlier work. Step 1 records the business question for the next iteration and explains whether it is retained, refined or replaced.
+Iteration and pivot carry forward applicable findings from earlier work. [Step 1 — Define Opportunities](discovery/iteration-01/define-opportunities.md) records the business question for the next iteration and explains whether it is retained, refined or replaced.
 
 ## Documentation standard
 
-Use the nine numbered steps and their exact names as defined in the README. Step 2 contains activities 2a (Market & Demand), 2b (Competitors) and 2c (Product Economics). Refer to numbered steps and activities by their identifier and name, linking to the relevant working document. An iteration is a research and validation cycle through this process. Local procedures use action headings or lists.
+Use the nine numbered steps and their exact names as defined in the README. Step 2 — Research Market contains activities 2a (Market & Demand), 2b (Competitors) and 2c (Product Economics). Refer to numbered steps and activities by their identifier and name, linking to the relevant working document. An iteration is a research and validation cycle through this process. Local procedures use action headings or lists.
 
 
 Each working file starts with a concise executive summary. Its methodology explains where the inputs came from, why the activity is needed, how the work was performed or will be performed, and how the results feed subsequent steps. Include a concrete example where it helps reproduce the method.

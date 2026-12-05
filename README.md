@@ -32,13 +32,13 @@ The process starts with product ideas from the project partners, their interests
 
 Each iteration is guided by a business question that reflects the decision required at that point in the project. The first iteration focuses on identifying promising product opportunities and selecting products for initial market validation. Later iterations may address product improvement, alternative opportunities, sales growth or profitability. An unresolved question can carry forward into the next iteration.
 
-Once the evidence supports a choice, we select one or more products for a pilot and define the hypotheses, measures and success criteria. We then create and publish the products on Etsy. We measure market response and production costs and evaluate the results against the pilot hypotheses. Four outcomes follow: expand the current opportunity, iterate to test another hypothesis within it, pivot by closing it and exploring other opportunities, or stop the Etsy business project. Iteration and pivot return to Step 1 and carry forward relevant evidence.
+Once the evidence supports a choice, we select one or more products for a pilot and define the hypotheses, measures and success criteria. We then create and publish the products on Etsy. We measure market response and production costs and evaluate the results against the pilot hypotheses. Four outcomes follow: expand the current opportunity, iterate to test another hypothesis within it, pivot by closing it and exploring other opportunities, or stop the Etsy business project. Iteration and pivot return to [Step 1 — Define Opportunities](discovery/iteration-01/define-opportunities.md) and carry forward relevant evidence.
 
 The [process map](process-map.md) specifies the inputs, method, outputs and completion criteria for each step.
 
 ## Current position — Iteration 01
 
-**Shop:** created in the UK. **Current work:** Step 2 — Research Market; Steps 3 and 4 have preliminary findings for the six opportunities. **Pilot selection:** pending.
+**Shop:** created in the UK. **Current work:** Step 2 — Research Market; [Step 3 — Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) and [Step 4 — Compare Candidates](discovery/iteration-01/product-comparison.md) have preliminary findings for the six opportunities. **Pilot selection:** pending.
 
 | Step | Status | Working document |
 |---|---|---|
