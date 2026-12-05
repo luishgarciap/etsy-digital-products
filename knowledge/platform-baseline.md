@@ -19,6 +19,8 @@ The partners' UK shop and digital-product scope determine the applicable platfor
 
 ## Etsy facts relevant to the pilot
 
+**Table 1. Etsy platform facts relevant to the pilot**
+
 | Item | Current position |
 |---|---|
 | Listing fee | US$0.20 per listing / renewal [[17]](references.md#ref-17) |
