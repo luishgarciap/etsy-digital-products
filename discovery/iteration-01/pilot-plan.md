@@ -6,9 +6,15 @@
 
 ---
 
-## Pilot scope
+## Executive summary
 
-The pilot scope will be the **smallest useful test** of the selected product family.
+Build and launch: pending pilot selection. The selected product, intended buyer and test scope will be taken from the pilot decision.
+
+## Inputs and method
+
+Use the [pilot decision](pilot-decision.md), [platform baseline](../../knowledge/platform-baseline.md), [UK economics](../../knowledge/economics-baseline.md) and [risks](../../knowledge/risk-baseline.md). Create the original artwork/content, configure the Canva or printable delivery, test the files, publish the listing and record launch details.
+
+## Pilot scope
 
 | Item | Plan |
 |---|---|
@@ -33,11 +39,5 @@ The pilot scope will be the **smallest useful test** of the selected product fam
 - [ ] AI disclosure added if required;
 - [ ] UK fee estimate recorded;
 - [ ] measurement table ready.
-
-## Pilot rule
-
-Start with a compact catalogue and expand from the first product evidence.
-
-If the first product gives useful signals, expand through **related variants and product-family items**.
 
 [Next: Measurement →](measurement.md)
