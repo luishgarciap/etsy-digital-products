@@ -1,6 +1,6 @@
 # Iteration 01 — Pilot Plan
 
-**Step 7: BUILD / PILOT — pending selection**
+**Step 6: BUILD & LAUNCH — pending selection**
 
 [Home](../../README.md) · [Pilot decision](pilot-decision.md) · [Measurement](measurement.md)
 
