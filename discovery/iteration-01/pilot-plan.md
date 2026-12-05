@@ -20,6 +20,8 @@ Create and test the products using the agreed procedure. Record each listing ID,
 
 ## Pilot scope
 
+**Table 1. Pilot scope**
+
 | Item | Plan |
 |---|---|
 | Product families | TBD |
@@ -31,6 +33,8 @@ Create and test the products using the agreed procedure. Record each listing ID,
 | Observation window | TBD |
 
 ## Experiment design
+
+**Table 2. Pilot experiment design**
 
 | Hypothesis ID | Product / test design | Measure and data source | Success criterion | Minimum evidence and observation period |
 |---|---|---|---|---|
