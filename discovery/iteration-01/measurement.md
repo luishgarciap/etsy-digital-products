@@ -6,6 +6,14 @@
 
 ---
 
+## Executive summary
+
+Measurement: pending launch. Record buyer response, sales, fees and production effort for the selected pilot.
+
+## Inputs and method
+
+Use the hypothesis and observation period agreed in [Pilot decision](pilot-decision.md) and [Pilot plan](pilot-plan.md). Record Etsy shop/listing statistics, payment-account charges, creation time and buyer messages for that period. Calculate conversion using a stated denominator and contribution using the UK fee model. Record the dates of any listing changes.
+
 ## What we will measure
 
 | Area | Measures |
