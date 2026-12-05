@@ -16,6 +16,8 @@ Start with the [candidate comparison](product-comparison.md) and the [business q
 
 For each selected product, identify the assumptions that could affect its commercial viability. Turn each material assumption into a testable hypothesis with a stable ID, expected result and measure. For example, if an editable label sheet is selected, a production hypothesis could concern the time needed to create and check a new design; a demand hypothesis could concern relevant search traffic. These examples illustrate the method. The actual hypotheses and thresholds will be agreed after product selection.
 
+Use the [product scorecard](product-comparison.md#product-scorecard--pending-evidence) and the [agreed scoring rules once confirmed](define-opportunities.md#how-we-score-products). A high score does not override critical feasibility, quality or economics failures. Record any choice that differs from the ranking and why.
+
 The decision record and hypothesis register below provide the inputs to the pilot plan.
 
 ## Decision record
@@ -28,6 +30,7 @@ The decision record and hypothesis register below provide the inputs to the pilo
 | Search terms by product | TBD |
 | Initial prices | TBD |
 | Selection rationale against C1–C5 | TBD |
+| Scores, alternatives and critical risks | TBD |
 | Supporting evidence and links | TBD |
 | Decision date | TBD |
 
