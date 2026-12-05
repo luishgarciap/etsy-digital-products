@@ -8,7 +8,7 @@
 
 Pilot selection remains open.
 
-All five categories now have substantive research. Remaining evidence gaps are documented in [Opportunity assessment](opportunity-assessment.md) and the current cross-category view is in [Product comparison](product-comparison.md).
+All six categories now have research evidence at different levels of maturity. Remaining evidence gaps are documented in [Opportunity assessment](opportunity-assessment.md) and the current cross-category view is in [Product comparison](product-comparison.md).
 
 ## Decision record
 
