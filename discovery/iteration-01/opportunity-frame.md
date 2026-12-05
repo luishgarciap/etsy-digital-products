@@ -26,7 +26,7 @@ We will choose based on five things:
 | **Café / gastronomy / bakery** | Menus, price lists, signs, loyalty cards, small business kits | Practical Canva templates can save real business time and support higher-value bundles |
 | **Bilingual children / family learning** | Flashcards, alphabet, worksheets, activities, games | Useful bilingual content can be reused across themes/languages if QA remains manageable |
 | **Catholic / faith-based** | Prayer guides, sacramental printables, children's activities, colouring, journaling | Clear use cases and crossovers with children, celebrations and stickers |
-| **Colouring / creative** | Cute/cozy colouring pages, books, small hand-drawn collections | Original art and a recognisable visual identity may compete without mass-volume production |
+| **Colouring / creative** | Cute/cozy colouring pages, books, small hand-drawn collections | Original art and a recognisable visual identity may support a focused small-catalogue model |
 | **Printable & personalised stickers** | Name labels, kawaii/cute, bookish, faith, colouring/activity, party stickers | Small curated original collections and editable personalisation may be stronger than giant sticker packs |
 
 ## Important cross-category opportunities
@@ -38,11 +38,11 @@ We will choose based on five things:
 - **Stickers × Personalisation:** school/name labels.
 - **Seasonal × existing categories:** Christmas menus, Christmas colouring, New Year invitations.
 
-These crossovers are **product hypotheses**, not new categories.
+These crossovers are recorded as **product hypotheses within the six opportunities**.
 
 ## Current status
 
-The frame is closed. We are **not adding more broad categories now**.
+The frame is complete. **Iteration 01 uses these six opportunities.**
 
 The next evidence needed is:
 
