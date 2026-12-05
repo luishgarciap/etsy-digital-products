@@ -8,11 +8,38 @@
 
 ## Executive summary
 
-The strongest inspection candidates cover distinct delivery and production models: editable Canva labels, a compact printable faith set, original colouring artwork, business templates and event suites. The purchase shortlist is a proposal; purchase choices and inspection findings will be recorded here. The research also retains alternative competitors and lower-priority benchmarks.
+The product ideas and keyword branches from [Market & demand](market-demand.md) led to an initial set of relevant Etsy shops and listings across the six opportunities. We identified contrasting product models, such as editable Canva templates, coordinated bundles and original printable artwork, and proposed representative purchases to understand the buyer experience and production requirements.
 
-## Inputs and method
+Public listing observations and review findings are recorded below. The partners still need to choose which products to purchase and inspect; digital prices and critical review coverage require further checking.
 
-Use the buyer needs in [Define opportunities](define-opportunities.md) and the searches in [Market & demand](market-demand.md). Earlier research examined relevant Etsy search results, shops, representative listings, visible prices, file formats and public reviews. Candidate inclusion reflects relevance to a product direction and the usefulness of its offer model for comparison. Purchase priority reflects what direct inspection could reveal about design, editing, delivery and production effort. The observations below are dated research findings; precise original search positions and complete review counts were not recorded. Product-level and shop-level reviews are distinguished where available.
+## How the competitor research works
+
+### 1. Find relevant products and shops
+
+Start with the buyer use cases in [Define opportunities](define-opportunities.md) and the seed/related phrases in [Market & demand](market-demand.md). The earlier AI-assisted research explored publicly accessible Etsy listings, shop pages and search results, using keywords and product examples to identify candidate shops. Use Etsy's digital-item filter where available and inspect the listing description to confirm how the product is delivered. Follow a listing to its shop to see related products and bundles.
+
+The earlier research retained links and observations, but the full original query-by-query discovery log, search positions and selection counts are unavailable. The category mapping below provides a practical route to reproduce and extend the search; it is a proposed rerun procedure.
+
+| Opportunity | Search starting points | Product models to compare |
+|---|---|---|
+| Invitations | wedding invite; birthday invitation; baby shower template | Single editable invitation, coordinated suite, specialist occasion |
+| Café | coffee menu; matcha menu; bakery menu template | Single menu, multi-layout menu, business kit |
+| Bilingual learning | spanish flashcards; spanish alphabet; spanish worksheets | Focused learning resource, structured bundle |
+| Catholic / faith | catholic prayer card; communion printable; bible coloring pages | Compact prayer guide, sacramental template, activity |
+| Colouring | cute coloring pages; cozy coloring book | Original small catalogue, high-output catalogue, branded series |
+| Stickers | editable school labels; printable stickers; bible journaling stickers; kawaii sticker; bookish sticker | Personalised labels, small printable packs, aesthetic/reading collections |
+
+### 2. Record and compare the offers
+
+For each relevant shop, retain its URL and at least one representative listing URL, the digital format, contents, price/currency/date, target buyer, editing requirements and product-family structure. Inspect item reviews for usability, value, print/download quality and complaints. Record shop-level reviews and Etsy-generated review summaries separately from individual product reviews. The earlier research examples below have variable coverage; missing evidence remains open.
+
+### 3. Choose products for direct inspection
+
+The purchase shortlist was proposed through AI-assisted comparison of the observed models. Priority reflects how much hands-on inspection could reveal about our possible products: template editing, packaging, instructions, quality, content structure and asset reuse. A small initial purchase set of complementary models (proposed 2–3) limits research expense and gives different experiences to compare. The partners choose the products and approve expenditure.
+
+### 4. Complete the evidence record
+
+Use the purchase and inspection record below to capture the actual buyer experience. Link the findings to [Product economics](product-economics.md) for creation/support estimates and [Opportunity assessment](opportunity-assessment.md) for differentiation and feasibility.
 
 ## Research-purchase shortlist
 
