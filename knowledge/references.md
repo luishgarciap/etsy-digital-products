@@ -339,3 +339,9 @@ Sources are numbered in IEEE style. Official first-party sources are preferred f
 
 <a id="ref-110"></a>
 **[110]** Etsy, “Personalized Digital Coloring Books,” *Etsy Marketplace*, accessed Dec. 5, 2026. [Open source](https://www.etsy.com/market/personalized_digital_coloring_books)
+
+<a id="ref-111"></a>
+**[111]** Optimsy, “Trending on Etsy in December 2026,” measurement Dec. 4, 2026; accessed Dec. 5, 2026. First-page listing attention, not search volume or sales; limited niche coverage. [Open source](https://www.optimsy.com/en/etsy-trends)
+
+<a id="ref-112"></a>
+**[112]** cats2k studio, “Christmas printable trends 2026: what Etsy shoppers search for,” Nov. 6, 2026; EverBee estimates captured Oct. 20, 2026. Seller-authored third-party snapshot, not verified Etsy demand. [Open source](https://cats2k.com/blog/christmas-printable-trends-2026/)
