@@ -18,27 +18,16 @@ Start with the six [opportunities](define-opportunities.md) and their proposed b
 
 Three terms per opportunity were shortlisted to cover distinct buyer needs or test promising screening signals.
 
-| Category | Search 1 | Search 2 | Search 3 |
-|---|---|---|---|
-| Invitations / Celebrations | `wedding invite` | `bday invite` | `baby shower invites` |
-| Café / Gastronomy / Bakery | `coffee menu` | `matcha menu` | `bakery menu template` |
-| Bilingual Children / Family | `spanish flashcards` | `spanish alphabet` | `spanish worksheets` |
-| Catholic / Faith | `catholic prayer card` | `communion printable` | `bible coloring pages` |
-| Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` |
-| Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` |
+| Category | Search 1 | Search 2 | Search 3 | Rationale |
+|---|---|---|---|---|
+| Invitations / Celebrations | `wedding invite` | `bday invite` | `baby shower invites` | Compare wedding, birthday and baby shower; test the unusually low competition reported for `bday invite`. |
+| Café / Gastronomy / Bakery | `coffee menu` | `matcha menu` | `bakery menu template` | Coffee as benchmark, matcha as narrower niche, bakery as a separate product direction. |
+| Bilingual Children / Family | `spanish flashcards` | `spanish alphabet` | `spanish worksheets` | Compare flashcards, alphabet and worksheets; verify the unusually strong alphabet estimate. |
+| Catholic / Faith | `catholic prayer card` | `communion printable` | `bible coloring pages` | Cover prayers, sacraments and children's colouring. |
+| Colouring / Creative | `cute coloring pages` | `cozy coloring book` | `printable coloring pages` | Compare cute style, cozy books and the broad printable market. |
+| Printable & Personalised Stickers | `custom name stickers` | `kawaii sticker` | `bookish sticker` | Cover personalisation, aesthetic style and reading/bookish use. |
 
 Record only: **30-day searches · Etsy listings · trend · related searches · visible price range · notable listings**.
-
-## Why these 18 searches were shortlisted
-
-| Opportunity | Rationale |
-|---|---|
-| Invitations | Compare wedding, birthday and baby shower; test the unusually low competition reported for `bday invite`. |
-| Café | Coffee as benchmark, matcha as narrower niche, bakery as a separate product direction. |
-| Bilingual | Compare flashcards, alphabet and worksheets; verify the unusually strong alphabet estimate. |
-| Catholic | Cover prayers, sacraments and children's colouring. |
-| Colouring | Compare cute style, cozy books and the broad printable market. |
-| Stickers | Cover personalisation, aesthetic style and reading/bookish use. |
 
 ## Etsy validation results
 
