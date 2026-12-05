@@ -10,13 +10,21 @@
 
 The recorded invitation and café search medians are generally higher than those for colouring, learning resources and stickers. The economic comparison remains preliminary until candidate-level prices, creation time, support and contribution have been estimated using UK Etsy fees.
 
-## Inputs and method
+## How the product economics are assessed
 
-Use the historical price estimates from [Market & demand](market-demand.md), observed digital-product formats and prices from [Competitors](competitors.md), and the [UK fee baseline](../../knowledge/economics-baseline.md). Market prices are recorded in their source currencies; model candidate costs and contribution in GBP using a dated exchange rate where needed. Estimate time and support from our own creation tests and product inspection. Calculate contribution as selling price less Etsy charges and other variable costs; compare creation effort, reuse and potential sales separately.
+Market price benchmarks originate in the [RankHero screening](market-demand.md#cross-category-screening) and [competitor research](competitors.md). The UK Etsy fee rules come from the [economics baseline](../../knowledge/economics-baseline.md). These inputs allow an initial price comparison. Candidate-specific economics require the following steps:
+
+1. Select comparable digital listings with similar contents and delivery format. Record price, currency, date and discount; use the historical keyword median as context.
+2. Propose a GBP selling price for the candidate. Convert foreign benchmarks using a documented exchange rate and date.
+3. Estimate contribution per order: selling revenue excluding buyer-collected tax less listing/renewal allocation, transaction, payment, regulatory and any other applicable variable costs, including fee VAT and advertising where applicable. Follow the fee baseline and record assumptions.
+4. Time an actual creation test from sketch/content to checked export, including editing, packaging and instructions. Record any assets that can be reused, expected support time and incremental variant effort.
+5. Compare candidate contribution and production effort under stated sales scenarios; record uncertainty. Once live results exist, calculate actual contribution per creation hour from realised sales.
+
+The current price table reproduces historical source estimates, and the production-model table records preliminary qualitative judgements from competitor formats. Candidate-level creation times and cost estimates are pending.
 
 ## Current market-price signals
 
-These market screening medians provide price benchmarks for comparison.
+These historical market medians provide preliminary price benchmarks. The [source recheck](market-demand.md#cross-category-screening) for Spanish alphabet retrieved a $4.12 median; the earlier $4.99 entry remains as a historical observation. Confirm comparable digital prices before modelling.
 
 | Opportunity | Current price signal |
 |---|---:|
@@ -57,6 +65,12 @@ We should collect this from direct product inspection and our first creation tes
 | Compact faith / activity product | | | | | |
 | Original colouring product | | | | | |
 | Editable labels / small sticker set | | | | | |
+
+## Candidate contribution worksheet
+
+| Candidate / price source | Price (GBP) | Variable fees / costs (GBP) | Contribution per order (GBP) | Sales scenario | Total contribution / creation hours |
+|---|---:|---:|---:|---|---|
+| Pending | — | — | — | — | — |
 
 The completed candidate estimates feed [Opportunity assessment](opportunity-assessment.md) and [Product comparison](product-comparison.md).
 
