@@ -78,9 +78,15 @@ Offsite Ads are a separate advertising mechanism outside Etsy and can create add
 
 ## Originality, AI and Canva
 
-Etsy requires seller-designed digital products and applies creativity/originality standards. Seller-prompted AI creations are permitted subject to Etsy's human-input and disclosure requirements; fully automated or otherwise non-compliant content remains restricted. [[13]](references.md#ref-13) [[14]](references.md#ref-14)
+Etsy permits seller-prompted AI-assisted creations when the seller provides direct creative input and discloses AI use in the listing description. Entirely bot-generated AI content is prohibited. [[13]](references.md#ref-13) [[90]](references.md#ref-90)
 
-Canva permits products and templates under its licence conditions. Check product-specific Canva usage before launch, particularly where Pro Content or editable template links are involved. [[15]](references.md#ref-15)
+Canva AI 2.0 can begin from an idea, brief or rough sketch and generate layered, editable designs; Magic Layers can turn flat/static images into editable multi-layered Canva designs where the feature is available. [[88]](references.md#ref-88) [[89]](references.md#ref-89)
+
+For the current product-discovery work, a practical AI-assisted production path is:
+
+**original idea / sketch → AI-assisted visual development → human selection and editing → Canva product layout / personalisation → print/export QA → Etsy digital delivery**
+
+This workflow lowers the software-design barrier but still requires original creative direction, quality control, accurate buyer-facing files and compliance with Etsy/Canva licensing and disclosure requirements. Canva permits products and templates under its licence conditions; check product-specific Canva usage before launch, particularly where Pro Content or editable template links are involved. [[15]](references.md#ref-15) [[90]](references.md#ref-90)
 
 ## Pre-launch legal / banking items
 
