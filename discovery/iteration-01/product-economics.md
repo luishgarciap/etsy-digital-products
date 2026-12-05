@@ -20,6 +20,8 @@ The recorded invitation and café search medians are generally higher than those
 
 ### Evidence collected
 
+**Table 1. Evidence collected by evaluation criterion**
+
 | Criterion | Evidence collected in Activity 2.3 |
 |---|---|
 | [C3 — Economics](define-opportunities.md#evaluation-criteria) | Our proposed GBP price, applicable fees and costs, contribution per order and contribution per creation hour under stated sales assumptions. |
@@ -44,6 +46,8 @@ The current price table reproduces historical source estimates, and the producti
 
 These historical market medians provide preliminary price benchmarks. The [source recheck](market-demand.md#cross-category-screening) for Spanish alphabet retrieved a $4.12 median; the earlier $4.99 entry remains as a historical observation. Confirm comparable digital prices before modelling.
 
+**Table 2. Market price benchmarks**
+
 | Opportunity | Current price signal |
 |---|---:|
 | Invitations | ~$7.20 `bday invite`; ~$8.99 `wedding invite`; ~$9.50 `baby shower invites` [[78]](../../knowledge/references.md#ref-78) [[75]](../../knowledge/references.md#ref-75) [[79]](../../knowledge/references.md#ref-79) |
@@ -56,6 +60,8 @@ These historical market medians provide preliminary price benchmarks. The [sourc
 Current seasonal benchmarks: **Christmas menu ~$6.25** and **New Year's Eve invite ~$7.99**. [[101]](../../knowledge/references.md#ref-101) [[102]](../../knowledge/references.md#ref-102)
 
 ## Product-model economics
+
+**Table 3. Product model economics**
 
 | Product model | Economic advantage | Main risk |
 |---|---|---|
@@ -75,6 +81,8 @@ Current seasonal benchmarks: **Christmas menu ~$6.25** and **New Year's Eve invi
 
 We should collect this from direct product inspection and our first creation test.
 
+**Table 4. Production and reuse measurements**
+
 | Candidate model | C4: Creation hours | C5: Reusable assets | C4: Support time and quality checks | C5: Family/bundle path and variant effort | Evidence / status |
 |---|---:|---|---|---|---|
 | Editable invitation | | | | | |
@@ -85,6 +93,8 @@ We should collect this from direct product inspection and our first creation tes
 | Editable labels / small sticker set | | | | | |
 
 ## Candidate contribution worksheet
+
+**Table 5. Candidate contribution worksheet**
 
 | Candidate / price source | Price (GBP) | Variable fees / costs (GBP) | Contribution per order (GBP) | Sales scenario | Total contribution / creation hours |
 |---|---:|---:|---:|---|---|
