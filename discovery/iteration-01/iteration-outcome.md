@@ -1,30 +1,30 @@
 # Iteration 01 — Outcome
 
-**Process:** ITERATE / EXIT
+**Step 10: DECIDE NEXT MOVE — pending pilot learning**
 
-[Home](../../README.md) · [Process](../../process-map.md) · [Frame](opportunity-frame.md) · [Market & demand](market-demand.md) · [Competitors](competitors.md) · [Product economics](product-economics.md) · [Assessment](opportunity-assessment.md) · [Comparison](product-comparison.md) · [Pilot decision](pilot-decision.md) · [Pilot plan](pilot-plan.md) · [Measurement](measurement.md) · [Learning](learning-review.md) · [Outcome](iteration-outcome.md) · [References](../../knowledge/references.md)
+[Home](../../README.md) · [Learning](learning-review.md) · [Process](../../process-map.md)
 
 ---
 
-- [ ] **NEXT ITERATION** — a material question still requires another discovery cycle
-- [ ] **OPERATE / EXPAND** — evidence is sufficient to move the selected product line into normal operation
-- [ ] **PIVOT** — change product direction materially
-- [ ] **STOP** — evidence supports ending this path
+## Outcome
+
+Choose one:
+
+- [ ] **EXPAND** — product evidence supports building the product family;
+- [ ] **ITERATE** — promising, but one material question needs another test;
+- [ ] **PIVOT** — switch to a different product direction;
+- [ ] **STOP** — evidence does not justify further work on this path.
 
 ## Decision
+
 _TBD._
 
-## Why
-_TBD — link to the relevant assessment, pilot results and learning._
+## Evidence behind the decision
 
-## Next iteration
+_TBD — link only to the measurements/learning that materially support the outcome._
 
-If needed, create `discovery/iteration-02/opportunity-frame.md` with the next decision question.
+## Next action
 
-## If moving to operation
+_TBD._
 
-Record the selected product family, operating assumptions and immediate expansion priorities.
-
----
-
-[Process map →](../../process-map.md)
+If another discovery cycle is required, create Iteration 02 around **one clear decision question**, not a broad repeat of Iteration 01.
