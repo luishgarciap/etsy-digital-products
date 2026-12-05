@@ -19,10 +19,10 @@
 | Criterion | Evidence collected in Activity 2.1 |
 |---|---|
 | [C1 — Buyer demand](define-opportunities.md#evaluation-criteria) | Buyer need, exact search terms, search counts over a stated period, trends, seasonality and digital-product relevance. |
-| C2 — Competition and differentiation | Competing listing counts and relevance of digital search results; not detailed competitor reviews or differentiation proposals. |
+| C2 — Competition and differentiation | Competing listing counts and relevance of digital search results. |
 | C3 — Economics | Broad market price benchmarks by search term, with source, currency, scope and date. |
 
-Pass the search terms and competition indicators to [Activity 2.2 — Competitors](competitors.md#evidence-collected). Pass market price benchmarks to [Activity 2.3 — Product Economics](product-economics.md#evidence-collected). Activity 2.2 collects specific listing prices; Activity 2.3 models our own costs and prices. Do not score C1–C5 here.
+Pass the search terms and competition indicators to [Activity 2.2 — Competitors](competitors.md#evidence-collected). Pass market price benchmarks to [Activity 2.3 — Product Economics](product-economics.md#evidence-collected). Activity 2.2 collects specific listing prices; Activity 2.3 models our own costs and prices.
 
 ### Operating procedure
 
