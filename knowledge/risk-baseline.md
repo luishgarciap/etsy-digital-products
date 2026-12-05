@@ -1,23 +1,19 @@
 # Risk Baseline
 
-[Home](../README.md) · [Process](../process-map.md) · [Platform](platform-baseline.md) · [Economics](economics-baseline.md) · [Channels](channel-options.md) · [Risks](risk-baseline.md) · [Iteration 01](../discovery/iteration-01/opportunity-frame.md) · [Decisions](../decisions/strategic-decision-log.md) · [References](references.md)
+[Home](../README.md) · [Platform](platform-baseline.md) · [Economics](economics-baseline.md)
 
 ---
 
 | Risk | Current response |
 |---|---|
-| Insufficient or seasonal demand | Research searches and reviews before scaling; combine seasonal opportunities with evergreen products |
-| Competition based only on price | Compete through product usefulness, design, clearer editing, language/cultural fit and value bundles rather than undifferentiated files |
-| Licences, trademarks and AI-generated content | Create original work; check Etsy/Canva rules and disclose AI use where required [[13]](references.md#ref-13) [[14]](references.md#ref-14) [[15]](references.md#ref-15) |
-| Etsy fees and USD → BRL conversion | Record actual charges per order and verify real Payoneer withdrawal/FX costs [[17]](references.md#ref-17) [[18]](references.md#ref-18) [[10]](references.md#ref-10) |
-| Dependence on Etsy | Keep original product assets and retain Payhip as a possible second channel after validation [[21]](references.md#ref-21) [[22]](references.md#ref-22) |
-| Tax / legal ownership | Confirm Brazilian legal/tax/banking structure before formal launch and scaling |
-| Platform policy changes | Re-check fees, payment rules and content policies before launch and when materially changed [[13]](references.md#ref-13) [[17]](references.md#ref-17) |
-| Large catalogue before evidence | Begin with a limited pilot; expand only after useful buyer evidence appears |
-| Paid advertising before product fit | Test product/listing/search fit before adding paid advertising |
+| Weak demand | Validate searches before building a large catalogue |
+| Heavy competition | Enter through narrower buyer/use-case niches rather than generic terms |
+| Low price / excessive work | Track creation time and reuse; compare contribution per creation hour |
+| Seasonal dependence | Use seasonal products as tests while keeping evergreen candidates |
+| Copyright / trademarks | Use original themes and artwork; do not imitate protected characters/brands |
+| AI / Canva compliance | Keep direct human creative input, disclose AI where required, and check asset/template licences [[13]](references.md#ref-13) [[15]](references.md#ref-15) [[90]](references.md#ref-90) |
+| UK Etsy fees | Price using UK transaction, processing and regulatory fees [[17]](references.md#ref-17) [[18]](references.md#ref-18) [[20]](references.md#ref-20) |
+| Large catalogue before evidence | Start with a limited pilot and expand from real buyer evidence |
+| Paid advertising too early | Do not use paid ads to compensate for an unproven product/listing |
 
-The main investment at this stage is **research, design and validation time**. The digital model requires minimal physical infrastructure; add courses or subscriptions when a demonstrated need justifies them.
-
----
-
-[Iteration 01 →](../discovery/iteration-01/opportunity-frame.md)
+The main early investment is **time spent creating and validating products**.
