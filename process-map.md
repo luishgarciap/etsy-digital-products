@@ -37,4 +37,6 @@ Iteration and pivot carry forward applicable findings from earlier work. Step 1 
 
 ## Documentation standard
 
-Each working file starts with a concise executive summary, then records the inputs, method, findings and next action relevant to its stage. External evidence links to the [source registry](knowledge/references.md); partner proposals and agreed decisions identify their origin; assumptions and pending measurements are labelled directly.
+Each working file starts with a concise executive summary. Its methodology explains where the inputs came from, why the activity is needed, how the work was performed or will be performed, and how the results feed the next stage. Include a concrete example where it helps reproduce the method.
+
+Record exact queries, source links, observation dates, measures, scope and selection criteria where relevant. Distinguish partners' ideas and decisions, AI-assisted research suggestions, external observations and calculated or interpreted results. Keep raw evidence where available and state gaps in earlier research records. Proposed procedures and pending measurements are labelled as such. External sources link to the [source registry](knowledge/references.md).
