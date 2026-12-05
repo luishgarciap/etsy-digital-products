@@ -20,6 +20,8 @@ Summarise what the findings imply for each tested product, its relevant [evaluat
 
 ## Hypothesis evaluation
 
+**Table 1. Hypothesis evaluation**
+
 | Hypothesis ID | Success criterion | Observed evidence | Conclusion | Implication / further evidence needed |
 |---|---|---|---|---|
 | H1 | TBD | TBD | Pending | TBD |
@@ -36,6 +38,8 @@ Conclusions: **Supported**, **Rejected** (evidence contradicts the hypothesis), 
 6. Can the assets produce related products efficiently?
 
 ## Evidence summary
+
+**Table 2. Evidence summary**
 
 | Question | Evidence | Conclusion |
 |---|---|---|
