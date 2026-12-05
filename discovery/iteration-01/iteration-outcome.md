@@ -1,14 +1,20 @@
-# Iteration 01 — Decide Next Move
+# Iteration 01 — Decide Business Direction
 
-**Step 9: DECIDE NEXT MOVE — pending pilot learning**
+**Step 9: DECIDE BUSINESS DIRECTION — pending pilot evaluation**
 
 [Home](../../README.md) · [Learning](learning-review.md) · [Process](../../process-map.md)
 
 ---
 
-## Decision
+## Executive summary
 
-Choose one:
+Business direction: pending pilot evaluation.
+
+## Inputs and method
+
+Review the [pilot evaluation](learning-review.md), supporting measurements and [strategic objectives](../../decisions/strategic-decision-log.md). Agree the direction, document the evidence and assign the next action.
+
+## Available outcomes
 
 - [ ] **EXPAND** — product evidence supports building the product family;
 - [ ] **ITERATE** — promising, but one material question needs another test;
@@ -27,4 +33,4 @@ _TBD — link to the measurements and learning that support the decision._
 
 _TBD._
 
-If another discovery cycle is required, create Iteration 02 around **one clear decision question**.
+For another iteration or a pivot, use the applicable evidence to define the next opportunity and business question. For expansion, record the next product-family priorities. For stopping, record the closure decision.
