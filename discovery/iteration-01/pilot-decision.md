@@ -1,42 +1,42 @@
 # Iteration 01 — Pilot Decision
 
-**Process:** DECIDE
+**Step 6: SELECT PILOT — pending**
 
-[Home](../../README.md) · [Process](../../process-map.md) · [Frame](opportunity-frame.md) · [Market & demand](market-demand.md) · [Competitors](competitors.md) · [Product economics](product-economics.md) · [Assessment](opportunity-assessment.md) · [Comparison](product-comparison.md) · [Pilot decision](pilot-decision.md) · [Pilot plan](pilot-plan.md) · [Measurement](measurement.md) · [Learning](learning-review.md) · [Outcome](iteration-outcome.md) · [References](../../knowledge/references.md)
+[Home](../../README.md) · [Comparison](product-comparison.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Economics](product-economics.md)
 
 ---
 
-Pilot selection remains open.
+## Current status
 
-All six categories now have research evidence at different levels of maturity. Remaining evidence gaps are documented in [Opportunity assessment](opportunity-assessment.md) and the current cross-category view is in [Product comparison](product-comparison.md).
+**No pilot product has been selected yet.**
+
+We should not select one until these are complete:
+
+- [ ] 18 Etsy Marketplace Insights searches;
+- [ ] 2–3 representative product purchases inspected;
+- [ ] one creation-time test using our own sketch / AI / Canva workflow;
+- [ ] UK economics estimate for the leading candidates.
 
 ## Decision record
 
-### Primary product family
-_TBD_
+| Item | Decision |
+|---|---|
+| Primary product family | TBD |
+| First pilot product | TBD |
+| Optional second product | TBD |
+| Main buyer / use case | TBD |
+| Main search term | TBD |
+| Initial price | TBD |
+| Why this product | TBD |
+| Main hypothesis | TBD |
+| Decision date | TBD |
 
-### Backup product family
-_TBD_
+## Decision rule
 
-### Pilot products
-1. _TBD_
-2. _TBD_
-3. _TBD_
-4. _Optional_
-5. _Optional_
+Select the product that gives the best practical combination of:
 
-### Why these products
-_TBD_
+**demand + differentiation + manageable creation effort + asset reuse + acceptable economics.**
 
-### Candidates deferred or rejected
-_TBD_
+Do not select a product because it has the highest search volume alone.
 
-### Hypotheses to test
-_TBD_
-
-### Decision date
-_TBD_
-
----
-
-[Pilot plan →](pilot-plan.md)
+[Next after decision: Pilot plan →](pilot-plan.md)
