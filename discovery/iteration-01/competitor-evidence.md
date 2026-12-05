@@ -4,6 +4,8 @@
 
 **Retrieved: 5 December 2026.** Public Etsy snapshots, not live sales records. Search coverage is incomplete. This is a working shortlist, not an Etsy-wide ranking.
 
+**Table 1. Reference product commercial evidence**
+
 | ID | Reference product / shop | Shop sales | Item rating | Item reviews | Commercial signal | Latest visible review |
 |---|---|---:|---:|---:|---|---|
 | R01 | [Girl Moments — CocoWyoColoring](https://www.etsy.com/listing/1831007226/girl-moments-cute-cozy-daily-activities) | 101.4k | 4.9 | 197 | Etsy Bestseller badge | 1 Dec 2026 |
@@ -20,6 +22,8 @@ Item ratings are Etsy's recency-weighted ratings, not arithmetic means. Shop sal
 
 Direct listing rechecks used the five URLs above. Follow-up public web searches used the exact queries below. This is not a systematic in-account Etsy search; positions, total results and digital relevance sample counts were not captured.
 
+**Table 2. Competitor search record**
+
 | Query | Discovery output |
 |---|---|
 | site:etsy.com/listing "letter to santa" "coloring" "reviews" printable bestseller | [Alternative letter kit](https://www.etsy.com/listing/1336421419/letter-to-santa-kit-printable-letter-to), [colouring letter](https://www.etsy.com/listing/1629482515/letter-to-santa-santa-letter-coloring), [market page](https://www.etsy.com/market/letter_to_santa_colouring) |
@@ -31,6 +35,8 @@ Alternatives are leads only: verify item-specific reviews, digital format, actua
 ## Review evidence — first visible sample
 
 Only individually displayed comments were collected, paraphrased and anonymised. Duplicate display blocks removed. Suggested-review selection is controlled by Etsy and is biased; this is not representative. Source: the item URL in the table above.
+
+**Table 3. Item review evidence**
 
 | Review ID | Date | Stars | Paraphrased feedback | Theme |
 |---|---|---:|---|---|
@@ -54,6 +60,8 @@ Only individually displayed comments were collected, paraphrased and anonymised.
 | R05-03 | 2023-12-17 | 5 | Useful for decorating a digital planner | Buyer use |
 | R05-04 | 2022-09-02 | 5 | Attractive seasonal artwork | Artwork |
 
+**Table 4. Item review coverage**
+
 | Product | Published reviews | Unique collected | Coverage |
 |---|---:|---:|---:|
 | R01 | 197 | 4 | 2.0% |
@@ -66,6 +74,8 @@ Only individually displayed comments were collected, paraphrased and anonymised.
 18 five-star and one four-star review; no accessible one-to-three-star comments in this particular capture. Do not infer that no negative reviews exist. Earlier conversation extracts not counted here unless reverified. Full item review modal not available through public text retrieval. Partners can supply copied item reviews privately, omitting buyer identifiers.
 
 ## Initial product briefs — hypotheses, not approved products
+
+**Table 5. Proposed product briefs**
 
 | Concept | Reference / buyer evidence | Proposed offer | What to validate next |
 |---|---|---|---|
