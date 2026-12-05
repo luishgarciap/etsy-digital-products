@@ -8,7 +8,7 @@
 
 ## Pilot scope
 
-The pilot size is **not predetermined**. It will be the smallest useful test of the selected product family.
+The pilot scope will be the **smallest useful test** of the selected product family.
 
 | Item | Plan |
 |---|---|
@@ -36,8 +36,8 @@ The pilot size is **not predetermined**. It will be the smallest useful test of 
 
 ## Pilot rule
 
-Do not create a large catalogue before the first product evidence exists.
+Start with a compact catalogue and expand from the first product evidence.
 
-If the first product gives useful signals, expand through **related variants/product-family items**, not random extra listings.
+If the first product gives useful signals, expand through **related variants and product-family items**.
 
 [Next: Measurement →](measurement.md)
