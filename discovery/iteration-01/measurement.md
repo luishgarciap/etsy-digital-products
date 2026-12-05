@@ -1,6 +1,6 @@
 # Iteration 01 — Measurement
 
-**Step 8: MEASURE — pending launch**
+**Step 7: MEASURE RESULTS — pending launch**
 
 [Home](../../README.md) · [Pilot plan](pilot-plan.md) · [Learning](learning-review.md)
 
