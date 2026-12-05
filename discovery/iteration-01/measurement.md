@@ -20,6 +20,8 @@ For each hypothesis, record the observed value, source and any gaps. Use its ID 
 
 ## What we will measure
 
+**Table 1. Pilot measures**
+
 | Area | Measures |
 |---|---|
 | Visibility | Etsy search traffic, listing views, shop visits |
@@ -31,17 +33,23 @@ For each hypothesis, record the observed value, source and any gaps. Use its ID 
 
 ## Evidence by hypothesis
 
+**Table 2. Evidence by hypothesis**
+
 | Hypothesis ID | Observation period | Measure / observed value | Evidence source | Evidence coverage and limitations |
 |---|---|---|---|---|
 | H1 | TBD | TBD | TBD | TBD |
 
 ## Product results
 
+**Table 3. Product sales and contribution results**
+
 | Product | Period | Views | Favourites | Orders | Conversion | Revenue | Fees | Contribution |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | | | | | | | | | |
 
 ## Production results
+
+**Table 4. Production results**
 
 | Product | Creation hours | Update/support time | Reusable assets | Notes |
 |---|---:|---:|---|---|
@@ -50,6 +58,8 @@ For each hypothesis, record the observed value, source and any gaps. Use its ID 
 ## Changes during the pilot
 
 Record material changes only.
+
+**Table 5. Changes during the pilot**
 
 | Date | Change | Why |
 |---|---|---|
