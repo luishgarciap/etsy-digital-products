@@ -1,44 +1,40 @@
 # Iteration 01 — Measurement
 
-**Process:** MEASURE
+**Step 8: MEASURE — pending launch**
 
-[Home](../../README.md) · [Process](../../process-map.md) · [Frame](opportunity-frame.md) · [Market & demand](market-demand.md) · [Competitors](competitors.md) · [Product economics](product-economics.md) · [Assessment](opportunity-assessment.md) · [Comparison](product-comparison.md) · [Pilot decision](pilot-decision.md) · [Pilot plan](pilot-plan.md) · [Measurement](measurement.md) · [Learning](learning-review.md) · [Outcome](iteration-outcome.md) · [References](../../knowledge/references.md)
+[Home](../../README.md) · [Pilot plan](pilot-plan.md) · [Learning](learning-review.md)
 
 ---
 
-## Core measures
+## What we will measure
 
 | Area | Measures |
 |---|---|
-| Discovery | Listing views, shop visits, Etsy-search traffic, favourites |
-| Conversion | Orders, conversion rate, orders per listing |
-| Commercial | Revenue, average order value, Etsy/payment charges, contribution |
-| Product | Performance by product, family and bundle |
-| Production | Creation time, updates, reusable assets, support time |
-| Customer | Questions, reviews, requests and complaints |
+| Visibility | Etsy search traffic, listing views, shop visits |
+| Interest | Favourites, enquiries |
+| Conversion | Orders, conversion rate |
+| Commercial | Revenue, Etsy fees, contribution |
+| Production | Creation time, update time, reusable assets |
+| Buyer | Questions, reviews, complaints, requests |
 
 ## Product results
 
-| Product | Period | Views | Favourites | Enquiries | Orders | Conversion | Revenue | Fees | Contribution |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| | | | | | | | | | |
+| Product | Period | Views | Favourites | Orders | Conversion | Revenue | Fees | Contribution |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| | | | | | | | | |
 
-## Production / support
+## Production results
 
-| Product | Creation hours | Update hours | Support time | Reusable assets |
-|---|---:|---:|---:|---|
+| Product | Creation hours | Update/support time | Reusable assets | Notes |
+|---|---:|---:|---|---|
 | | | | | |
 
-## Material changes during pilot
+## Changes during the pilot
 
-| Date | Product | Change | Reason |
-|---|---|---|---|
-| | | | |
+Record material changes only.
 
-## Customer observations
+| Date | Change | Why |
+|---|---|---|
+| | | |
 
-Record questions, reviews and requests factually here. Interpretation belongs in [learning-review.md](learning-review.md).
-
----
-
-[Learning review →](learning-review.md)
+Interpretation belongs in [Learning Review](learning-review.md).
