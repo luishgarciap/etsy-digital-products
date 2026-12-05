@@ -56,7 +56,7 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 
 ### Next actions — first commercial sprint
 
-1. Run [Activity 2.1's first Etsy validation batch](discovery/iteration-01/market-demand.md#proposed-first-validation-batch--15-searches); focus on Christmas children's printables and editable school labels.
+1. Review the [Activity 2.1 search candidates](discovery/iteration-01/market-demand.md#select-searches-for-etsy) and agree which terms to validate across the six opportunities.
 2. Open the [verified competitor shortlist and review evidence](discovery/iteration-01/competitor-evidence.md). Collect item-specific reviews for priority references and compare alternatives; agree which products to purchase.
 3. Refine the [initial product briefs](discovery/iteration-01/competitor-evidence.md#initial-product-briefs--hypotheses-not-approved-products). Create and time a small original prototype, estimate UK economics in Activity 2.3, and compare candidates before selecting the pilot.
 
