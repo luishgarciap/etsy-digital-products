@@ -1,8 +1,8 @@
-# Iteration 01 — Opportunity Assessment
+# Iteration 01 — Step 3: Assess Opportunities
 
-**Step 3: ASSESS OPPORTUNITIES — preliminary**
+**Status: Preliminary**
 
-[Home](../../README.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Economics](product-economics.md) · [Comparison](product-comparison.md)
+[Home](../../README.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Activity 2c — Product Economics](product-economics.md) · [Step 4 — Compare Candidates](product-comparison.md)
 
 ---
 
@@ -12,11 +12,11 @@ Six opportunities remain under consideration. Café, specialist invitations and 
 
 ## How the opportunities are assessed
 
-Start with the six directions and five criteria in [Define opportunities](define-opportunities.md). For each direction, bring together the recorded keyword indicators in [Market & demand](market-demand.md), product and buyer observations in [Competitors](competitors.md), and price/effort considerations in [Product economics](product-economics.md).
+Start with the six directions and five criteria in [Step 1 — Define Opportunities](define-opportunities.md). For each direction, bring together the recorded keyword indicators in [Activity 2a — Market & Demand](market-demand.md), product and buyer observations in [Activity 2b — Competitors](competitors.md), and price/effort considerations in [Activity 2c — Product Economics](product-economics.md).
 
 For example, the recorded matcha-menu estimate suggests a focused keyword; the competitor research shows an editable Canva menu model. Together these support further investigation of café templates. Our own creation time and direct Etsy demand remain unknown. The table therefore keeps that direction under consideration and identifies the missing evidence.
 
-The current assessment is an AI-assisted qualitative synthesis for partner review. It retains the six directions because each has a plausible buyer use or product model, while key measurements remain pending. To update it, examine the evidence against each criterion, record strengths, limitations and unresolved questions, then agree whether to retain, narrow or close each direction. Cross-category concepts derive from the overlapping buyer uses in Step 1 and observed product models.
+The current assessment is an AI-assisted qualitative synthesis for partner review. It retains the six directions because each has a plausible buyer use or product model, while key measurements remain pending. To update it, examine the evidence against each criterion, record strengths, limitations and unresolved questions, then agree whether to retain, narrow or close each direction. Cross-category concepts derive from the overlapping buyer uses in [Step 1 — Define Opportunities](define-opportunities.md) and observed product models.
 
 | Opportunity | Why it remains a candidate | Main concern | Next proof needed |
 |---|---|---|---|
@@ -47,4 +47,4 @@ Priority evidence for the comparison (planned research scope):
 4. **UK economics** applied to the actual product and expected price.
 
 
-[Next: Product comparison →](product-comparison.md)
+[Next: Step 4 — Compare Candidates](product-comparison.md)

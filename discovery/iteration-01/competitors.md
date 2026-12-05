@@ -1,14 +1,14 @@
-# Iteration 01 — Competitors
+# Iteration 01 — Activity 2b: Competitors
 
-**Step 2: RESEARCH MARKET — Competitors — in progress**
+**Step 2 — Research Market · Status: In progress**
 
-[Home](../../README.md) · [Demand](market-demand.md) · [Economics](product-economics.md) · [Comparison](product-comparison.md) · [References](../../knowledge/references.md)
+[Home](../../README.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2c — Product Economics](product-economics.md) · [Step 4 — Compare Candidates](product-comparison.md) · [References](../../knowledge/references.md)
 
 ---
 
 ## Executive summary
 
-The product ideas and keyword branches from [Market & demand](market-demand.md) led to an initial set of relevant Etsy shops and listings across the six opportunities. We identified contrasting product models, such as editable Canva templates, coordinated bundles and original printable artwork, and proposed representative purchases to understand the buyer experience and production requirements.
+The product ideas and keyword branches from [Activity 2a — Market & Demand](market-demand.md) led to an initial set of relevant Etsy shops and listings across the six opportunities. We identified contrasting product models, such as editable Canva templates, coordinated bundles and original printable artwork, and proposed representative purchases to understand the buyer experience and production requirements.
 
 Public listing observations and review findings are recorded below. The partners still need to choose which products to purchase and inspect; digital prices and critical review coverage require further checking.
 
@@ -16,7 +16,7 @@ Public listing observations and review findings are recorded below. The partners
 
 ### 1. Find relevant products and shops
 
-Start with the buyer use cases in [Define opportunities](define-opportunities.md) and the seed/related phrases in [Market & demand](market-demand.md). The earlier AI-assisted research explored publicly accessible Etsy listings, shop pages and search results, using keywords and product examples to identify candidate shops. Use Etsy's digital-item filter where available and inspect the listing description to confirm how the product is delivered. Follow a listing to its shop to see related products and bundles.
+Start with the buyer use cases in [Step 1 — Define Opportunities](define-opportunities.md) and the seed/related phrases in [Activity 2a — Market & Demand](market-demand.md). The earlier AI-assisted research explored publicly accessible Etsy listings, shop pages and search results, using keywords and product examples to identify candidate shops. Use Etsy's digital-item filter where available and inspect the listing description to confirm how the product is delivered. Follow a listing to its shop to see related products and bundles.
 
 The earlier research retained links and observations, but the full original query-by-query discovery log, search positions and selection counts are unavailable. The category mapping below provides a practical route to reproduce and extend the search; it is a proposed rerun procedure.
 
@@ -39,7 +39,7 @@ The purchase shortlist was proposed through AI-assisted comparison of the observ
 
 ### 4. Complete the evidence record
 
-Use the purchase and inspection record below to capture the actual buyer experience. Link the findings to [Product economics](product-economics.md) for creation/support estimates and [Opportunity assessment](opportunity-assessment.md) for differentiation and feasibility.
+Use the purchase and inspection record below to capture the actual buyer experience. Link the findings to [Activity 2c — Product Economics](product-economics.md) for creation/support estimates and [Step 3 — Assess Opportunities](opportunity-assessment.md) for differentiation and feasibility.
 
 ## Research-purchase shortlist
 
@@ -162,4 +162,4 @@ For each purchase, record:
 4. apparent creation effort;
 5. what we could do differently.
 
-[Next: Product economics →](product-economics.md)
+[Next: Activity 2c — Product Economics](product-economics.md)

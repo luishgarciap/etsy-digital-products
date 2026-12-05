@@ -1,32 +1,32 @@
-# Iteration 01 — Market & Demand
+# Iteration 01 — Activity 2a: Market & Demand
 
-**Step 2: RESEARCH MARKET — Demand — in progress**
+**Step 2 — Research Market · Status: In progress**
 
-[Home](../../README.md) · [Define opportunities](define-opportunities.md) · [Competitors](competitors.md) · [Comparison](product-comparison.md) · [References](../../knowledge/references.md)
+[Home](../../README.md) · [Step 1 — Define Opportunities](define-opportunities.md) · [Activity 2b — Competitors](competitors.md) · [Step 4 — Compare Candidates](product-comparison.md) · [References](../../knowledge/references.md)
 
 ---
 
 ## Executive summary
 
-We began with the six product opportunities defined in Step 1 and explored how prospective buyers might search for each type of product. AI-assisted keyword discovery and public RankHero keyword pages helped build a wider list of search terms and compare preliminary demand, competing listings and prices.
+We began with the six product opportunities defined in [Step 1 — Define Opportunities](define-opportunities.md) and explored how prospective buyers might search for each type of product. AI-assisted keyword discovery and public RankHero keyword pages helped build a wider list of search terms and compare preliminary demand, competing listings and prices.
 
-The recorded figures suggest investigating coffee/matcha menus, Spanish learning, occasion-specific invitations and cute/cozy colouring. Sticker searches need further narrowing by use case. To keep the first round manageable, three representative searches per opportunity were shortlisted (six opportunities × three terms = 18). The next step is to check these in Etsy's own Marketplace Insights tool and examine the relevant digital listings.
+The recorded figures suggest investigating coffee/matcha menus, Spanish learning, occasion-specific invitations and cute/cozy colouring. Sticker searches need further narrowing by use case. To keep the first round manageable, three representative searches per opportunity were shortlisted (six opportunities × three terms = 18). The next research action is to check these in Etsy's own Marketplace Insights tool and examine the relevant digital listings.
 
 ## How the demand research works
 
 The objective is to find buyer search terms that help answer the [business question](define-opportunities.md): which opportunities and products merit an initial market test?
 
-### 1. Generate initial search terms
+### Generate initial search terms
 
 The partners supplied the product directions and use cases; AI-assisted research translated those ideas into candidate English search phrases. A **seed term** is a starting phrase for exploring a product area, such as `coffee menu` or `spanish flashcards`. The first seeds came from the product ideas and preliminary market exploration. The exact individual author of every phrase was not recorded.
 
-### 2. Discover related terms
+### Discover related terms
 
 [RankHero](https://www.rankhero.com/) is a third-party keyword research service. Its public keyword pages provide reported search volumes, competing Etsy listings, price benchmarks, related terms and examples of listings. The research used these pages alongside Etsy product and shop pages to expand the seeds into related phrases. For example, the recorded `spanish flashcards` branch includes `spanish alphabet`, while the alphabet branch includes `spanish worksheets` [[28]](../../knowledge/references.md#ref-28) [[80]](../../knowledge/references.md#ref-80).
 
 The [search discovery register](#search-discovery-by-opportunity) identifies the starting terms, related phrases and source of each branch. Some phrases are research suggestions derived from a buyer need or listing, awaiting their own metric lookup.
 
-### 3. Compare preliminary market indicators (RankHero screening)
+### Compare preliminary market indicators (RankHero screening)
 
 Screening means using readily available indicators to identify terms worth investigating in more depth. Open the linked keyword page for each term and record the exact phrase, page URL, provider update date, retrieval date, search-volume estimate, competition count, median price and currency. The median is the middle price of the reported sample. Capture the scope and time period of the figures where the provider specifies them.
 
@@ -34,11 +34,11 @@ For example, the public [matcha menu page](https://www.rankhero.com/keywords/mat
 
 RankHero's reported search estimates and listing counts are third-party indicators; their exact data coverage and comparability with Etsy's own search counts require confirmation. Broad terms can include physical goods and unrelated digital offers. Search volume describes interest in a phrase; product sales and conversion require additional evidence.
 
-### 4. Select a manageable set of searches
+### Select a manageable set of searches
 
 The AI-assisted analysis proposed a shortlist of three terms per category to give each of the six opportunities coverage while keeping the first Etsy research round manageable. The selection balances distinct buyer needs, promising reported demand/competition combinations and gaps worth investigating. Some phrases have a recorded RankHero estimate; others are relevant product-specific terms with metrics pending. The shortlist is a working research choice, with the remaining terms available for subsequent exploration.
 
-### 5. Check the terms using Etsy Marketplace Insights
+### Check the terms using Etsy Marketplace Insights
 
 Marketplace Insights provides Etsy's own search and listing counts for the previous 30 days, together with related-term and trend information. This is the next research activity, to be completed through the seller account. Open Etsy in a browser, go to Shop Manager → Stats → Marketplace Insights, enter the exact phrase and record the results in the table below. Save the observation date and screenshot or exported evidence where available. Use public Etsy listing searches to inspect digital-product relevance, formats and prices separately. [[11]](../../knowledge/references.md#ref-11)
 
@@ -173,6 +173,6 @@ Historical December peaks were much higher for these seasonal terms, so timing m
 - Nativity colour-and-stick / activity scene.
 - January personalised name / school labels.
 
-These candidates feed the comparison stage.
+These candidates feed [Step 4 — Compare Candidates](product-comparison.md).
 
-[Next: Competitors →](competitors.md)
+[Next: Activity 2b — Competitors](competitors.md)

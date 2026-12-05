@@ -1,8 +1,8 @@
-# Iteration 01 — Evaluate Pilot
+# Iteration 01 — Step 8: Evaluate Pilot
 
-**Step 8: EVALUATE PILOT — pending pilot evidence**
+**Status: Pending**
 
-[Home](../../README.md) · [Measurement](measurement.md) · [Decide business direction](iteration-outcome.md)
+[Home](../../README.md) · [Step 7 — Measure Results](measurement.md) · [Step 9 — Decide Business Direction](iteration-outcome.md)
 
 ---
 
@@ -12,7 +12,7 @@ Evaluation: pending measured results.
 
 ## How the pilot is evaluated
 
-For each hypothesis in [Pilot decision](pilot-decision.md), retrieve its agreed criteria from [Pilot plan](pilot-plan.md) and the observed evidence from [Measurement](measurement.md). First check whether the evidence meets the required scope, duration and minimum observation level. Then compare the observed value with the agreed criterion.
+For each hypothesis in [Step 5 — Select Pilot](pilot-decision.md), retrieve its agreed criteria from [Step 6 — Build and Launch](pilot-plan.md) and the observed evidence from [Step 7 — Measure Results](measurement.md). First check whether the evidence meets the required scope, duration and minimum observation level. Then compare the observed value with the agreed criterion.
 
 Record Supported, Rejected or Inconclusive for each hypothesis, with a brief explanation and the evidence link. For example, if a conversion test receives too few visits, the result may be inconclusive; investigate visibility or collect further observations. Where a production-time test has adequate observations, compare the actual hours with the agreed threshold.
 
@@ -62,4 +62,4 @@ _TBD after pilot._
 
 Record only the next question that could materially change the business decision.
 
-[Next: Decide business direction →](iteration-outcome.md)
+[Next: Step 9 — Decide Business Direction](iteration-outcome.md)

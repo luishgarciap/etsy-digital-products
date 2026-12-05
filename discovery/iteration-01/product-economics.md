@@ -1,8 +1,8 @@
-# Iteration 01 — Product Economics
+# Iteration 01 — Activity 2c: Product Economics
 
-**Step 2: RESEARCH MARKET — Economics — in progress**
+**Step 2 — Research Market · Status: In progress**
 
-[Home](../../README.md) · [UK fee baseline](../../knowledge/economics-baseline.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Comparison](product-comparison.md)
+[Home](../../README.md) · [UK fee baseline](../../knowledge/economics-baseline.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Step 4 — Compare Candidates](product-comparison.md)
 
 ---
 
@@ -72,6 +72,6 @@ We should collect this from direct product inspection and our first creation tes
 |---|---:|---:|---:|---|---|
 | Pending | — | — | — | — | — |
 
-The completed candidate estimates feed [Opportunity assessment](opportunity-assessment.md) and [Product comparison](product-comparison.md).
+The completed candidate estimates feed [Step 3 — Assess Opportunities](opportunity-assessment.md) and [Step 4 — Compare Candidates](product-comparison.md).
 
-[Next: Opportunity assessment →](opportunity-assessment.md)
+[Next: Step 3 — Assess Opportunities](opportunity-assessment.md)

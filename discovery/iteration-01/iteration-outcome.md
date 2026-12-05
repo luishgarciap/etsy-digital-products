@@ -1,8 +1,8 @@
-# Iteration 01 — Decide Business Direction
+# Iteration 01 — Step 9: Decide Business Direction
 
-**Step 9: DECIDE BUSINESS DIRECTION — pending pilot evaluation**
+**Status: Pending**
 
-[Home](../../README.md) · [Learning](learning-review.md) · [Process](../../process-map.md)
+[Home](../../README.md) · [Step 8 — Evaluate Pilot](learning-review.md) · [Process](../../process-map.md)
 
 ---
 
@@ -37,4 +37,4 @@ _TBD — link to the measurements and learning that support the decision._
 
 _TBD._
 
-For iteration, return to Step 1 with the current opportunity and the question that requires further investigation. For pivot, record the closure of the current opportunity and return to Step 1 to define alternative opportunities. Record whether the next business question is retained, refined or replaced. For expansion, record the next product-family priorities. For stop, record the decision to close the Etsy project. Preserve the findings from the pilot in every case.
+For iteration, return to [Step 1 — Define Opportunities](define-opportunities.md) with the current opportunity and the question that requires further investigation. For pivot, record the closure of the current opportunity and return to [Step 1 — Define Opportunities](define-opportunities.md) to define alternative opportunities. Record whether the next business question is retained, refined or replaced. For expansion, record the next product-family priorities. For stop, record the decision to close the Etsy project. Preserve the findings from the pilot in every case.

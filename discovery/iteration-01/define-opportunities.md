@@ -1,8 +1,8 @@
-# Iteration 01 — Define Opportunities
+# Iteration 01 — Step 1: Define Opportunities
 
-**Step 1 — Complete**
+**Status: Complete**
 
-[Home](../../README.md) · [Process](../../process-map.md) · [Next: Market & demand](market-demand.md)
+[Home](../../README.md) · [Process](../../process-map.md) · [Next: Activity 2a — Market & Demand](market-demand.md)
 
 ## Executive summary
 
@@ -23,7 +23,7 @@ The partners identified five initial product directions through their interests,
 | Colouring / creative | Partners' exploration of colouring products and AI-assisted development of original artwork | Cute/cozy colouring, compact illustrated collections, colour-and-cut activities |
 | Printable & personalised stickers | Partners' observations of personalised school labels in Brazil and Etsy sticker offers; subsequent exploration broadened the scope to decorative, teen, bookish, faith and activity stickers | Name labels, kawaii, bookish, journal, faith, colour-your-own and celebration stickers |
 
-The opportunity set originates from the partners' ideas and preliminary observations. AI-assisted exploration helped identify related product types and cross-category concepts. To repeat this step in a later iteration, collect the partners' proposed ideas and relevant findings from previous work, group them by buyer need and product family, then record the reason each direction is worth investigating. The partners agree the scope and business question before market research begins. [Market & demand](market-demand.md) and [Competitors](competitors.md) record the supporting market research. The school-label use case is supported by Brazilian print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109).
+The opportunity set originates from the partners' ideas and preliminary observations. AI-assisted exploration helped identify related product types and cross-category concepts. To repeat this step in a later iteration, collect the partners' proposed ideas and relevant findings from previous work, group them by buyer need and product family, then record the reason each direction is worth investigating. The partners agree the scope and business question before market research begins. [Activity 2a — Market & Demand](market-demand.md) and [Activity 2b — Competitors](competitors.md) record the supporting market research. The school-label use case is supported by Brazilian print-shop examples [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109).
 
 ## How the business question was derived
 
@@ -31,7 +31,7 @@ The initial business choices concerned the sales channel, operating base and pro
 
 The six directions create several possible paths: launch a focused invitation, a business template, a learning resource, a faith product, a colouring product or a sticker product. Each path requires different artwork, content, editing and production effort. The first pilot will identify one or more product families and the specific products to test, according to the research findings and available resources.
 
-The business question brings together two decisions: which opportunities are commercially credible and which products provide useful initial tests. It guides the market research and comparison. Other business questions may concern buyer segments, sales growth or profitability, depending on the stage of the project. Subsequent iterations may retain, refine or replace the question in light of the evidence. The pilot hypotheses will be defined during [Step 5](pilot-decision.md).
+The business question brings together two decisions: which opportunities are commercially credible and which products provide useful initial tests. It guides the market research and comparison. Other business questions may concern buyer segments, sales growth or profitability, depending on the decision required. Subsequent iterations may retain, refine or replace the question in light of the evidence. The pilot hypotheses will be defined during [Step 5 — Select Pilot](pilot-decision.md).
 
 The following criteria derive from the business question. Together they cover market attractiveness, buyer value and our ability to produce commercially viable digital products:
 
@@ -47,6 +47,6 @@ The following criteria derive from the business question. Together they cover ma
 
 The partners' discussion of overlapping uses led to First Communion invitations (faith × celebrations), faith-journaling stickers, Nativity colouring and activities, colour-your-own stickers and bilingual children's activities. Seasonal research adds Christmas and New Year variants. Each concept remains linked to its originating opportunity and receives the same research criteria.
 
-## Output to Step 2
+## Output to Step 2 — Research Market
 
-Six opportunities, the business question and five evaluation criteria. [Market & demand](market-demand.md) translates the product ideas into buyer search terms; [Competitors](competitors.md) investigates representative offers; [Product economics](product-economics.md) assesses feasibility.
+Six opportunities, the business question and five evaluation criteria. [Activity 2a — Market & Demand](market-demand.md) translates the product ideas into buyer search terms; [Activity 2b — Competitors](competitors.md) investigates representative offers; [Activity 2c — Product Economics](product-economics.md) assesses feasibility.

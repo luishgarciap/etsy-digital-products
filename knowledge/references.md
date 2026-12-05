@@ -1,6 +1,6 @@
 # References
 
-[Home](../README.md) · [Process](../process-map.md) · [Platform](platform-baseline.md) · [Economics](economics-baseline.md) · [Channels](channel-options.md) · [Risks](risk-baseline.md) · [Iteration 01](../discovery/iteration-01/define-opportunities.md) · [Decisions](../decisions/strategic-decision-log.md) · [References](references.md)
+[Home](../README.md) · [Process](../process-map.md) · [Platform](platform-baseline.md) · [Economics](economics-baseline.md) · [Channels](channel-options.md) · [Risks](risk-baseline.md) · [Step 1 — Define Opportunities](../discovery/iteration-01/define-opportunities.md) · [Decisions](../decisions/strategic-decision-log.md) · [References](references.md)
 
 ---
 

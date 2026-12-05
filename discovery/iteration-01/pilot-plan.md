@@ -1,8 +1,8 @@
-# Iteration 01 — Pilot Plan
+# Iteration 01 — Step 6: Build and Launch
 
-**Step 6: BUILD & LAUNCH — pending selection**
+**Status: Pending**
 
-[Home](../../README.md) · [Pilot decision](pilot-decision.md) · [Measurement](measurement.md)
+[Home](../../README.md) · [Step 5 — Select Pilot](pilot-decision.md) · [Step 7 — Measure Results](measurement.md)
 
 ---
 
@@ -12,7 +12,7 @@ Build and launch: pending pilot selection. The selected products, intended buyer
 
 ## How the pilot is designed and launched
 
-Use the selected products and hypothesis IDs from [Pilot decision](pilot-decision.md), with the [platform](../../knowledge/platform-baseline.md), [economics](../../knowledge/economics-baseline.md) and [risk](../../knowledge/risk-baseline.md) guidance. For each hypothesis, specify the product, test procedure, source of data, success threshold, minimum evidence and observation period before launch.
+Use the selected products and hypothesis IDs from [Step 5 — Select Pilot](pilot-decision.md), with the [platform](../../knowledge/platform-baseline.md), [economics](../../knowledge/economics-baseline.md) and [risk](../../knowledge/risk-baseline.md) guidance. For each hypothesis, specify the product, test procedure, source of data, success threshold, minimum evidence and observation period before launch.
 
 For example, a production-time hypothesis can be tested by timing a complete creation cycle, including artwork, editing, export and quality checks. A conversion hypothesis requires a defined traffic denominator and sufficient observations at the proposed price. A claim about the effect of a design feature requires a suitable comparison, with other material differences recorded.
 
@@ -52,4 +52,4 @@ Add rows for the agreed hypotheses. Specify comparison conditions when a hypothe
 - [ ] UK fee estimate recorded;
 - [ ] measurement table ready.
 
-[Next: Measurement →](measurement.md)
+[Next: Step 7 — Measure Results](measurement.md)

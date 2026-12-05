@@ -1,8 +1,8 @@
-# Iteration 01 — Measurement
+# Iteration 01 — Step 7: Measure Results
 
-**Step 7: MEASURE RESULTS — pending launch**
+**Status: Pending**
 
-[Home](../../README.md) · [Pilot plan](pilot-plan.md) · [Learning](learning-review.md)
+[Home](../../README.md) · [Step 6 — Build and Launch](pilot-plan.md) · [Step 8 — Evaluate Pilot](learning-review.md)
 
 ---
 
@@ -12,7 +12,7 @@ Measurement: pending launch. Record buyer response, sales, fees and production e
 
 ## How results are collected
 
-Copy the agreed hypothesis IDs, measures, evidence requirements and observation periods from [Pilot plan](pilot-plan.md). For each product, record its listing ID and version, and retrieve the relevant Etsy Stats figures and payment-account charges for the same period. Retain dated extracts or screenshots in an appropriate private evidence store; link aggregate findings here.
+Copy the agreed hypothesis IDs, measures, evidence requirements and observation periods from [Step 6 — Build and Launch](pilot-plan.md). For each product, record its listing ID and version, and retrieve the relevant Etsy Stats figures and payment-account charges for the same period. Retain dated extracts or screenshots in an appropriate private evidence store; link aggregate findings here.
 
 Record production effort in hours from a timed work log, including revisions and support. Capture buyer questions and feedback in anonymised form. Define the denominator before calculating conversion; use orders divided by visits when both cover the same scope and period. Calculate contribution from actual revenue less applicable variable fees and costs, using the [UK economics baseline](../../knowledge/economics-baseline.md).
 
@@ -55,4 +55,4 @@ Record material changes only.
 |---|---|---|
 | | | |
 
-Interpretation belongs in [Learning Review](learning-review.md).
+Interpretation belongs in [Step 8 — Evaluate Pilot](learning-review.md).

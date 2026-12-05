@@ -1,8 +1,8 @@
-# Iteration 01 — Pilot Decision
+# Iteration 01 — Step 5: Select Pilot
 
-**Step 5: SELECT PILOT — pending**
+**Status: Pending**
 
-[Home](../../README.md) · [Comparison](product-comparison.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Economics](product-economics.md)
+[Home](../../README.md) · [Step 4 — Compare Candidates](product-comparison.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Activity 2c — Product Economics](product-economics.md)
 
 ---
 
@@ -37,6 +37,6 @@ The decision record and hypothesis register below provide the inputs to the pilo
 |---|---|---|---|---|
 | H1 | TBD | TBD | TBD | TBD |
 
-Add hypotheses as required. The [pilot plan](pilot-plan.md) specifies the experiment and final criteria before launch.
+Add hypotheses as required. The [Step 6 — Build and Launch](pilot-plan.md) specifies the experiment and final criteria before launch.
 
-[Next after decision: Pilot plan →](pilot-plan.md)
+[Next: Step 6 — Build and Launch](pilot-plan.md)

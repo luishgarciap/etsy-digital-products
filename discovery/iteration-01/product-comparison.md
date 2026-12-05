@@ -1,8 +1,8 @@
-# Iteration 01 — Product Comparison
+# Iteration 01 — Step 4: Compare Candidates
 
-**Step 4: COMPARE CANDIDATES — preliminary**
+**Status: Preliminary**
 
-[Home](../../README.md) · [Assessment](opportunity-assessment.md) · [Demand](market-demand.md) · [Competitors](competitors.md) · [Pilot decision](pilot-decision.md)
+[Home](../../README.md) · [Step 3 — Assess Opportunities](opportunity-assessment.md) · [Activity 2a — Market & Demand](market-demand.md) · [Activity 2b — Competitors](competitors.md) · [Step 5 — Select Pilot](pilot-decision.md)
 
 ---
 
@@ -12,11 +12,11 @@ Café/matcha menus and focused invitations are promising validation candidates; 
 
 ## How product candidates are derived and compared
 
-Use the retained directions from [Opportunity assessment](opportunity-assessment.md). The candidate models below were proposed through AI-assisted synthesis of three inputs: the buyer phrases and seasonal terms in [Market & demand](market-demand.md), observed digital product models in [Competitors](competitors.md), and the preliminary cost/reuse implications in [Product economics](product-economics.md).
+Use the retained directions from [Step 3 — Assess Opportunities](opportunity-assessment.md). The candidate models below were proposed through AI-assisted synthesis of three inputs: the buyer phrases and seasonal terms in [Activity 2a — Market & Demand](market-demand.md), observed digital product models in [Activity 2b — Competitors](competitors.md), and the preliminary cost/reuse implications in [Activity 2c — Product Economics](product-economics.md).
 
 For each direction, turn a buyer use into a product concept with a clear format and delivery method. For example, the matcha menu search and the NayaLioraStudio template suggest an editable café menu, while the school-label listing and personalisation use case suggest an editable label sheet. Record the relevant source, proposed distinction, comparable price and production assumptions. Seasonal candidates follow the same method using seasonal search indicators and listings.
 
-Compare the concepts against the five criteria from [Define opportunities](define-opportunities.md), using the same units and scope for each candidate. The current labels (such as 'strong validation candidate') describe qualitative research priorities; a numerical ranking and final choice have yet to be made. The partners review the trade-offs, confirm missing evidence and select the products that justify a manageable pilot.
+Compare the concepts against the five criteria from [Step 1 — Define Opportunities](define-opportunities.md), using the same units and scope for each candidate. The current labels (such as 'strong validation candidate') describe qualitative research priorities; a numerical ranking and final choice have yet to be made. The partners review the trade-offs, confirm missing evidence and select the products that justify a manageable pilot.
 
 ## Current candidate models
 
@@ -49,4 +49,4 @@ Review the following planned inputs and identify which gaps could materially cha
 - [ ] creation-time test in Canva/AI;
 - [ ] UK economics estimate for the leading candidates.
 
-Record the preferred candidate(s) and supporting evidence in [Pilot decision](pilot-decision.md). Return to the relevant research activity when further evidence is needed.
+Record the preferred candidate(s) and supporting evidence in [Step 5 — Select Pilot](pilot-decision.md). Return to the relevant research activity when further evidence is needed.
