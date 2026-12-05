@@ -208,7 +208,7 @@ Etsy allows [15 free Marketplace Insights searches per week](https://help.etsy.c
 |  | `editable school labels` | Test demand for editable labels; no data. |
 |  | `printable bookish stickers` | Test a specific sticker niche; no data. |
 
-**Result:** 15 initial search terms for section 4. Refine the remaining searches as Etsy results reveal new product opportunities. Added and measured: `princess stickers`, based on the partners' original product idea. The mermaid colouring search has been measured. For the five remaining searches, investigate `cute coloring pages`; proposed additional tests are `etiquetas escolares editáveis`, `portuguese english flashcards`, `catholic prayer card` and `printable planner stickers`. Defer other terms to a later batch.
+**Result:** 11 searches measured so far. Four searches remain available in the first batch. Proposed remaining tests: `cute coloring pages`, `etiquetas escolares editáveis`, `portuguese english flashcards` and `catholic prayer card`. Preserve related high-conversion terms, including `reading journal printable` and `digital planner stickers`, for competitor research and future direct validation.
 
 ## 4. Measure demand in Etsy Marketplace Insights
 
@@ -232,6 +232,7 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 | `baby shower invitation template` | 5 Dec 2026 | 3k | 361.9k | +19.9% | Very low | £3.47–£4.24 | 20 relevant invitation/template titles; delivery not verified |
 | `princess stickers` | 5 Dec 2026 | 394 | 35.8k | +15.7% | High | £2.08–£2.54 | 4 digital-file leads among 20 supplied cards; mostly physical or mixed results |
 | `mermaid coloring pages` | 5 Dec 2026 | 221 | 8.2k | +86.5% | High | £0.69–£0.85 | 18 printable/digital titles among 20 supplied cards |
+| `printable bookish stickers` | 5 Dec 2026 | 17 | 23.4k | −25.0% | Very low | Not enough data | 7 relevant digital/printable product titles supplied |
 
 ### Findings
 
@@ -273,9 +274,11 @@ Original Santa letter and recipe calculator screenshots: [Etsy research evidence
 
 **Mermaid coloring pages:** 221 searches, 8.2k results, +86.5% growth and High conversion. Median purchase price range £0.69–£0.85. Annual chart overview shows 2k searches and 6.9k results; visual peak around June (280 monthly searches). Of 20 supplied cards from 20 shops, 18 indicate printable or digital delivery. Related terms `adult coloring book` (6.2k searches), `coloring pages digital` (2k), `coloring pages for kids` (1.8k), `coloring pages for adults` (1.7k) and `digital coloring pages` (988) all have High conversion. Investigate children's and adult colouring product collections, with attention to low purchase-price benchmarks. [Full search evidence](evidence/mermaid-coloring-pages.md).
 
+**Printable bookish stickers:** 17 searches, 23.4k results, −25.0% growth and Very low conversion. Related terms `reading journal printable` (2.7k searches, 45.2k results) and `digital planner stickers` (3.1k, 231.6k) both have Very high conversion and direct digital-product relevance. Seven supplied digital product cards from seven shops include three Bestseller badges. Observed prices range from £1.14 to £12.24. Digital reading stickers for GoodNotes/Noteful and printable reading journals are potential complementary product models. [Full search evidence](evidence/printable-bookish-stickers.md).
+
 ### Result
 
-10 of 15 searches measured.
+11 of 15 searches measured.
 
 ## 5. Identify market segments for competitor research
 
