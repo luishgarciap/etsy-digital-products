@@ -14,7 +14,7 @@ Public listing observations and review findings are recorded below. The partners
 
 ## How the competitor research works
 
-This activity collects [C2 — Competition and differentiation](define-opportunities.md#evaluation-criteria) evidence from relevant listings and buyer feedback. Product contents, prices, editing and delivery formats also provide inputs for C3 — Economics, C4 — Production feasibility and C5 — Repeatability. Hands-on inspection and our own creation tests will fill the remaining gaps.
+**Purpose:** understand competing products and identify how ours could be different. The [criteria defined in Step 1](define-opportunities.md#evaluation-criteria) guide the research: competition and differentiation (C2), prices (C3), production formats (C4) and reusable product models (C5). Listing observations are preliminary; purchases and creation tests will help validate them.
 
 ### Find relevant products and shops
 
