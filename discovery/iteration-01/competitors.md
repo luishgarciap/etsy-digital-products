@@ -8,17 +8,13 @@
 
 ## Executive summary
 
-**Decision:** select commercially proven reference products and use buyer feedback to define original offers. Commercial performance comes first; product quality comes second. Evaluate our own products later using C1–C5.
-
-**Current position:** five reference listings rechecked (492 published item reviews; 19 unique individual comments collected). Full review collection, negative review coverage and a comparable search across the six opportunities are pending. [Open evidence and product briefs](competitor-evidence.md).
-
 ## Current commercial shortlist
 
-| Product | Shop | Item rating | Reviews | Priority |
+| Product | Shop | Item rating | Reviews | Commercial signal |
 |---|---|---:|---:|---|
-| [Letter to Santa](https://www.etsy.com/listing/1805680668) | MNLPrintsShop | 5.0 | 125 | First: current Bestseller, Christmas |
-| [School Labels](https://www.etsy.com/listing/4345985499) | Kumii369 | 4.7 | 46 | First: investigate complaints, upcoming school season |
-| [Girl Moments](https://www.etsy.com/listing/1831007226) | CocoWyoColoring | 4.9 | 197 | Next: current Bestseller, evergreen creative reference |
+| [Letter to Santa](https://www.etsy.com/listing/1805680668) | MNLPrintsShop | 5.0 | 125 | Bestseller; Christmas product |
+| [School Labels](https://www.etsy.com/listing/4345985499) | Kumii369 | 4.7 | 46 | Historical Bestseller; item feedback available |
+| [Girl Moments](https://www.etsy.com/listing/1831007226) | CocoWyoColoring | 4.9 | 197 | Bestseller; year-round product |
 | [Nativity Placemat](https://www.etsy.com/listing/1776064695) | PrintPlanCreations | 5.0 | 45 | Seasonal crossover; recent momentum unconfirmed |
 | [Christmas Sticker Bundle](https://www.etsy.com/listing/644272006) | DPCDigitals | 5.0 | 79 | Historical reference; current momentum unconfirmed |
 
@@ -57,7 +53,7 @@ flowchart TD
 
 ### Search for leading digital products
 
-Start with the current priority segments in Activity 2.1. For each segment, use at least three relevant search phrases where available. Inspect up to 20 organic results per phrase; record date, market, filter, query, sort, number inspected and listing URLs. Confirm digital delivery; remove duplicates and unrelated items. Explore successful sellers' other relevant listings. Target three distinct shops and three strong products per shop per category where evidence supports it; do not fill quotas with weak products. Record weaker references separately. Repeat or expand when coverage is inadequate.
+Use the search terms and market evidence from Activity 2.1. For each segment, use at least three relevant search phrases where available. Inspect up to 20 organic results per phrase; record date, market, filter, query, sort, number inspected and listing URLs. Confirm digital delivery; remove duplicates and unrelated items. Explore successful sellers' other relevant listings. Target three distinct shops and three strong products per shop per category where evidence supports it; do not fill quotas with weak products. Record weaker references separately. Repeat or expand when coverage is inadequate.
 
 ### Select by commercial performance and quality
 
