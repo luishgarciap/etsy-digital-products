@@ -50,7 +50,7 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 
 ### Next actions
 
-1. Run the [18 shortlisted Etsy searches](discovery/iteration-01/market-demand.md#etsy-marketplace-insights--18-searches), prioritising the terms relevant to the current seasonal window and leading candidates.
+1. Run the [shortlisted Etsy searches](discovery/iteration-01/market-demand.md#etsy-marketplace-insights--18-searches), prioritising the terms relevant to the current seasonal window and leading candidates.
 2. Choose products from the [competitor purchase shortlist](discovery/iteration-01/competitors.md#research-purchase-shortlist) for direct inspection. Initial proposal: 2–3 complementary examples.
 3. Test the sketch/AI/Canva production workflow, estimate UK economics and complete the [product comparison](discovery/iteration-01/product-comparison.md) to support the pilot decision.
 
