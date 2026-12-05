@@ -18,6 +18,8 @@ flowchart TD
  E --> F["Activity 2.2 — Competitors"]
 ```
 
+*Figure 1. Market and demand research procedure.*
+
 ## 1. Identify product types and search terms
 
 Start with the six opportunities in [Step 1 — Define Opportunities](define-opportunities.md#how-the-opportunities-were-defined). For each opportunity, identify a specific buyer need, a digital product that could meet it and the words buyers might use to find it.
@@ -26,38 +28,55 @@ Explore [RankHero](https://www.rankhero.com/) related keywords, Etsy search sugg
 
 ### Search discovery by opportunity
 
-The buyer needs below are derived from the product ideas in Step 1. The search phrases were proposed through AI-assisted exploration; linked sources identify the market observations supporting their inclusion.
+**Table 1. Product types and search terms by opportunity**
 
-| Opportunity | Buyer need / digital product type | Search terms to investigate | Basis |
-|---|---|---|---|
-| Invitations / Celebrations | Create and personalise invitations for weddings, birthdays and baby showers | `wedding invite`; `editable wedding invitation`; `birthday invitation template`; `baby shower invitation template` | Partners' ideas; related invitation searches [[74]](../../knowledge/references.md#ref-74) [[27]](../../knowledge/references.md#ref-27) [[79]](../../knowledge/references.md#ref-79) |
-| Café / Gastronomy / Bakery | Update menus and prices; calculate recipe costs | `coffee menu`; `matcha menu`; `editable coffee menu`; `bakery price list template`; `recipe cost calculator spreadsheet` | Partners' business-template ideas; menu search pages [[24]](../../knowledge/references.md#ref-24) [[25]](../../knowledge/references.md#ref-25); calculator proposed from competitor exploration |
-| Bilingual Children / Family Learning | Help children learn vocabulary, letters and basic language skills | `spanish flashcards`; `spanish alphabet`; `spanish worksheets`; `printable spanish flashcards`; `portuguese english flashcards` | Partners' bilingual learning idea; RankHero's Spanish alphabet page links to worksheets and flashcards [[80]](../../knowledge/references.md#ref-80); Portuguese adaptation proposed |
-| Catholic / Faith-based | Learn prayers, prepare for sacraments and teach children about faith | `catholic prayer`; `catholic prayer card`; `printable rosary guide`; `first communion activity`; `bible coloring pages` | Partners' faith-product ideas; prayer, sacrament and colouring searches [[81]](../../knowledge/references.md#ref-81) [[87]](../../knowledge/references.md#ref-87) [[83]](../../knowledge/references.md#ref-83) |
-| Colouring / Creative | Enjoy creative activities at home or in the classroom | `cute coloring pages`; `cozy coloring book`; `printable coloring pages`; `mermaid coloring pages`; `mandala coloring pages` | Partners' original-art ideas; colouring search pages [[84]](../../knowledge/references.md#ref-84) [[85]](../../knowledge/references.md#ref-85); mermaid and mandala proposed for further exploration |
-| Printable & Personalised Stickers | Label school belongings; decorate journals and personal items | `custom name stickers`; `editable school labels`; `printable name labels`; `etiquetas escolares canva`; `printable stickers`; `printable kawaii stickers`; `printable bookish stickers` | Partners' [school-label use case](define-opportunities.md#example-buyer-use-personalised-school-labels); Etsy school-label listings [[97]](../../knowledge/references.md#ref-97); sticker search pages [[92]](../../knowledge/references.md#ref-92) [[96]](../../knowledge/references.md#ref-96) |
+| Opportunity | Product type | Buyer need | Search terms | Basis |
+|---|---|---|---|---|
+| Invitations / Celebrations | Editable wedding invitations | Create and personalise wedding invitations | `wedding invite`; `editable wedding invitation` | Partners' idea; related wedding searches [[74]](../../knowledge/references.md#ref-74) |
+| Invitations / Celebrations | Birthday invitations | Create invitations for birthdays | `birthday invitation template` | Partners' idea; related birthday searches [[27]](../../knowledge/references.md#ref-27) |
+| Invitations / Celebrations | Baby shower invitations | Create invitations for baby showers | `baby shower invitation template` | Partners' idea; related baby shower searches [[79]](../../knowledge/references.md#ref-79) |
+| Café / Gastronomy / Bakery | Editable café menus | Create or update café menus | `coffee menu`; `matcha menu`; `editable coffee menu` | Partners' idea; menu keyword pages [[24]](../../knowledge/references.md#ref-24) [[25]](../../knowledge/references.md#ref-25) |
+| Café / Gastronomy / Bakery | Bakery price lists | Display bakery products and prices | `bakery price list template` | Partners' bakery template idea |
+| Café / Gastronomy / Bakery | Recipe cost calculators | Calculate recipe costs and selling prices | `recipe cost calculator spreadsheet` | AI-assisted proposal from business-template exploration |
+| Bilingual Children / Family Learning | Bilingual flashcards | Teach children vocabulary | `spanish flashcards`; `printable spanish flashcards`; `portuguese english flashcards` | Partners' bilingual learning idea; Spanish flashcard research [[28]](../../knowledge/references.md#ref-28); Portuguese variant proposed |
+| Bilingual Children / Family Learning | Alphabet and language worksheets | Practise letters and language skills | `spanish alphabet`; `spanish worksheets` | Related searches on the Spanish alphabet page [[80]](../../knowledge/references.md#ref-80) |
+| Catholic / Faith-based | Prayer cards and rosary guides | Learn and practise prayers | `catholic prayer`; `catholic prayer card`; `printable rosary guide` | Partners' faith-product idea; prayer keyword research [[81]](../../knowledge/references.md#ref-81) |
+| Catholic / Faith-based | First Communion activities | Prepare children for First Communion | `first communion activity` | Partners' sacramental-product idea; related search [[87]](../../knowledge/references.md#ref-87) |
+| Catholic / Faith-based | Bible colouring pages | Teach children Bible stories through colouring | `bible coloring pages` | Bible colouring keyword research [[83]](../../knowledge/references.md#ref-83) |
+| Colouring / Creative | Cute and cosy colouring collections | Enjoy creative colouring activities | `cute coloring pages`; `cozy coloring book`; `printable coloring pages` | Partners' original-art idea; keyword research [[84]](../../knowledge/references.md#ref-84) [[85]](../../knowledge/references.md#ref-85) |
+| Colouring / Creative | Themed colouring pages | Choose a favourite colouring subject | `mermaid coloring pages`; `mandala coloring pages` | AI-assisted themed-product suggestions |
+| Printable & Personalised Stickers | Personalised school labels | Identify school belongings | `custom name stickers`; `editable school labels`; `printable name labels`; `etiquetas escolares canva` | Partners' [school-label use case](define-opportunities.md#example-buyer-use-personalised-school-labels); Etsy labels [[97]](../../knowledge/references.md#ref-97); keyword research [[92]](../../knowledge/references.md#ref-92) |
+| Printable & Personalised Stickers | Decorative printable stickers | Decorate journals and personal items | `printable stickers`; `printable kawaii stickers`; `printable bookish stickers` | Partners' sticker ideas; printable sticker research [[96]](../../knowledge/references.md#ref-96); themed variants proposed |
 
 ### Seasonal product ideas
 
-The seasonal calendar provides additional product types and search phrases for the same opportunities.
+**Table 2. Seasonal product types and search terms**
 
-| Occasion / buyer need | Opportunity | Search terms | Source or rationale |
-|---|---|---|---|
-| Christmas: children's activities and letters | Colouring / Creative | `christmas coloring pages`; `letter to santa coloring page` | Christmas colouring search [[100]](../../knowledge/references.md#ref-100); [Letter to Santa reference](https://www.etsy.com/listing/1805680668) |
-| Christmas: Nativity activities | Catholic / Faith-based | `nativity activity printable`; `nativity coloring pages` | Etsy Nativity products [[105]](../../knowledge/references.md#ref-105) |
-| Christmas: gift decoration | Printable & Personalised Stickers | `printable christmas stickers`; `printable christmas gift tags` | Seasonal gifting; proposed searches |
-| Christmas: menus for gatherings | Café / Gastronomy / Bakery | `christmas menu`; `editable christmas menu` | Menu search and Etsy menu listings [[101]](../../knowledge/references.md#ref-101) [[106]](../../knowledge/references.md#ref-106) |
-| Christmas: language-learning activities | Bilingual Children / Family Learning | `bilingual christmas activities` | Proposed combination of bilingual learning and seasonal activities |
-| Christmas and New Year: party invitations | Invitations / Celebrations | `christmas party invitation template`; `new years eve invite` | New Year search and reference invitation [[102]](../../knowledge/references.md#ref-102) [[104]](../../knowledge/references.md#ref-104) |
-| Back to school: identify belongings | Printable & Personalised Stickers | `editable school labels`; `etiquetas escolares canva` | School-label use case; check the school calendar for each target market [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109) |
+| Occasion | Opportunity | Product type | Search terms | Basis |
+|---|---|---|---|---|
+| Christmas | Colouring / Creative | Christmas colouring pages and Santa letters | `christmas coloring pages`; `letter to santa coloring page` | Christmas colouring research [[100]](../../knowledge/references.md#ref-100); [Letter to Santa listing](https://www.etsy.com/listing/1805680668) |
+| Christmas | Catholic / Faith-based | Nativity activities and colouring pages | `nativity activity printable`; `nativity coloring pages` | Etsy Nativity products [[105]](../../knowledge/references.md#ref-105) |
+| Christmas | Printable & Personalised Stickers | Christmas stickers and gift tags | `printable christmas stickers`; `printable christmas gift tags` | Seasonal gift decoration; proposed searches |
+| Christmas | Café / Gastronomy / Bakery | Editable Christmas menus | `christmas menu`; `editable christmas menu` | Menu keyword research and Etsy listings [[101]](../../knowledge/references.md#ref-101) [[106]](../../knowledge/references.md#ref-106) |
+| Christmas | Bilingual Children / Family Learning | Bilingual Christmas activities | `bilingual christmas activities` | Proposed combination of language learning and seasonal activities |
+| Christmas / New Year | Invitations / Celebrations | Christmas and New Year party invitations | `christmas party invitation template`; `new years eve invite` | New Year keyword research and Etsy invitation [[102]](../../knowledge/references.md#ref-102) [[104]](../../knowledge/references.md#ref-104) |
+| Back to school | Printable & Personalised Stickers | Personalised school labels (Table 1) | `editable school labels`; `etiquetas escolares canva` | School-label use case [[108]](../../knowledge/references.md#ref-108) [[109]](../../knowledge/references.md#ref-109) |
+
+### Result
+
+**Product types and search terms identified:** 15 product types in Table 1, six additional seasonal product groups in Table 2, and 42 distinct search terms across the six opportunities. The back-to-school entry uses the personalised school-label terms already in Table 1.
+
+[Table 1 — Product types and search terms by opportunity](#search-discovery-by-opportunity) and [Table 2 — Seasonal product types and search terms](#seasonal-product-ideas) form the search register for [2. Compare market indicators](#2-compare-market-indicators).
 
 ## 2. Compare market indicators
 
-Look up the terms in the [search register](#search-discovery-by-opportunity) in a keyword research tool. RankHero's public keyword pages report estimated monthly search volume, competing Etsy listings, search trends and price benchmarks. Use the figures to compare broad and specific searches and identify terms worth measuring directly in Etsy.
+Look up the search terms in [Table 1](#search-discovery-by-opportunity) and [Table 2](#seasonal-product-ideas) in a keyword research tool. RankHero's public keyword pages report estimated monthly search volume, competing Etsy listings, search trends and price benchmarks. Use the figures to compare broad and specific searches and identify terms worth measuring directly in Etsy.
 
 ### Cross-category screening
 
 Source: RankHero public pages, retrieved 5 December 2026. Search volumes are third-party estimates; the underlying search channel and digital-only scope are not established. Listing counts use the dashboard metric; where the page narrative reports a different count, both are shown. Median prices are broad listing benchmarks in USD.
+
+**Table 3. Market indicators by search term**
 
 | Opportunity | Search | Estimated monthly searches | Competing listings | Median price (USD) | Source |
 |---|---|---:|---:|---:|---|
@@ -88,6 +107,8 @@ Use the product types and search terms from the [search register](#search-discov
 
 The following pairs connect observed market indicators or product evidence to more specific digital searches. Review this register to agree the next search batch.
 
+**Table 4. Candidate searches for Etsy validation**
+
 | Opportunity | Broad / observed search | Focused digital search | Reason |
 |---|---|---|---|
 | Invitations / Celebrations | `wedding invite`; `new years eve invite` | `editable wedding invitation`; `christmas party invitation template`; `birthday invitation template` | Compare different occasions and editable invitation demand |
@@ -107,6 +128,8 @@ For each term, inspect up to 20 organic Etsy results and count those that match 
 
 Pending agreed search batch and seller-account data.
 
+**Table 5. Etsy Marketplace Insights results**
+
 | Exact search | Observation date | Searches (30 days) | Listings (30 days) | Trend | Relevant digital results / inspected | Evidence |
 |---|---|---:|---:|---|---|---|
 | | | | | | | |
@@ -119,11 +142,15 @@ Compare the validated search counts, competing listings, digital relevance and t
 
 Complete after Etsy validation.
 
+**Table 6. Market segments for competitor research**
+
 | Opportunity | Segment / buyer need | Validated search terms | Market evidence | Research decision |
 |---|---|---|---|---|
 | | | | | |
 
 ## Evidence collected
+
+**Table 7. Evidence collected by evaluation criterion**
 
 | Criterion | Evidence in this activity |
 |---|---|
