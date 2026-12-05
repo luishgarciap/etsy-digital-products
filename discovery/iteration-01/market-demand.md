@@ -14,7 +14,7 @@ The research has produced a proposed shortlist of three terms per opportunity (1
 
 ## How the demand research works
 
-This activity supplies evidence for **C1 — Buyer demand**, the search-based part of **C2 — Competition and differentiation**, and preliminary price benchmarks for **C3 — Economics**, as defined in [Step 1 — Evaluation criteria](define-opportunities.md#evaluation-criteria).
+**Purpose:** establish whether buyers search for our products. We collect demand (C1), listing counts (C2) and preliminary prices (C3), using the [criteria defined in Step 1](define-opportunities.md#evaluation-criteria). This is evidence collection, not scoring.
 
 ```mermaid
 flowchart TD
