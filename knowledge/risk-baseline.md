@@ -4,6 +4,10 @@
 
 ---
 
+## How risks are identified and reviewed
+
+The initial risks derive from the six product opportunities, preliminary market/competitor findings and the platform and fee rules. Before each pilot, review these risks against the selected product, identify any additional risks and agree practical controls. During measurement, record incidents, costs and buyer feedback that affect those controls. Policy-related controls use the cited official sources; commercial controls are tested through the pilot.
+
 | Risk | Current response |
 |---|---|
 | Weak demand | Validate searches before building a large catalogue |
