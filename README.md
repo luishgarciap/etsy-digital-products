@@ -34,6 +34,8 @@ Each iteration is guided by a business question that reflects the decision requi
 
 Once the evidence supports a choice, we select one or more products for a pilot and define the hypotheses, measures and success criteria. We then create and publish the products on Etsy. We measure market response and production costs and evaluate the results against the pilot hypotheses. Four outcomes follow: expand the current opportunity, iterate to test another hypothesis within it, pivot by closing it and exploring other opportunities, or stop the Etsy business project. Iteration and pivot return to [Step 1 — Define Opportunities](discovery/iteration-01/define-opportunities.md) and carry forward relevant evidence.
 
+Research supplies evidence for five [evaluation criteria](discovery/iteration-01/define-opportunities.md#evaluation-criteria). Step 3 assesses opportunities; Step 4 compares specific products using the [proposed scoring method](discovery/iteration-01/define-opportunities.md#how-we-score-products). No final scores or pilot decision exist yet.
+
 The [process map](process-map.md) specifies the inputs, method, outputs and completion criteria for each step.
 
 ## Current position — Iteration 01
@@ -42,7 +44,7 @@ The [process map](process-map.md) specifies the inputs, method, outputs and comp
 
 | Step | Status | Working document |
 |---|---|---|
-| Step 1 — Define Opportunities | Complete | [Define Opportunities](discovery/iteration-01/define-opportunities.md) |
+| Step 1 — Define Opportunities | Scope defined; scoring rules pending agreement | [Define Opportunities](discovery/iteration-01/define-opportunities.md) |
 | Step 2 — Research Market | In progress | [Activity 2.1 — Market & Demand](discovery/iteration-01/market-demand.md) · [Activity 2.2 — Competitors](discovery/iteration-01/competitors.md) · [Activity 2.3 — Product Economics](discovery/iteration-01/product-economics.md) |
 | Step 3 — Assess Opportunities | Preliminary | [Assess Opportunities](discovery/iteration-01/opportunity-assessment.md) |
 | Step 4 — Compare Candidates | Preliminary | [Compare Candidates](discovery/iteration-01/product-comparison.md) |
