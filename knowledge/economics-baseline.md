@@ -4,6 +4,10 @@
 
 ---
 
+## How the fee model is established
+
+The UK shop determines the payment-processing and regulatory fees used in this model. Retrieve the applicable rules from Etsy's official fee and payment pages, identify percentage and fixed charges, and record their currency and applicability. Use actual payment-account charges to reconcile the estimates once orders are received. The example below shows the calculation from the recorded baseline; recheck rates before pricing.
+
 ## UK Etsy cost baseline
 
 | Cost | Current rule |
@@ -30,7 +34,7 @@ Ignoring the US$0.20 listing fee conversion, VAT on seller fees, tax, software, 
 | UK regulatory fee — 0.48% | −£0.024 |
 | **Remainder before excluded costs** | **£4.251** |
 
-The pilot tracks **contribution per sale and per creation hour**; profit also includes tax, software, advertising and labour.
+The illustrative remainder of £4.251 is an intermediate amount. Deduct the applicable listing fee and other variable costs to calculate contribution per sale. Use realised total contribution divided by measured creation hours for contribution per creation hour. Account for fixed costs and relevant taxes when evaluating overall profitability.
 
 ## What matters for product selection
 
