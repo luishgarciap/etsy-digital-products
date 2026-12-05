@@ -8,11 +8,11 @@
 
 ## Executive summary
 
-Build and launch: pending pilot selection. The selected product, intended buyer and test scope will be taken from the pilot decision.
+Build and launch: pending pilot selection. The selected products, intended buyers and test scope will be taken from the pilot decision.
 
 ## Inputs and method
 
-Use the [pilot decision](pilot-decision.md), [platform baseline](../../knowledge/platform-baseline.md), [UK economics](../../knowledge/economics-baseline.md) and [risks](../../knowledge/risk-baseline.md). Create the original artwork/content, configure the Canva or printable delivery, test the files, publish the listing and record launch details.
+Use the [pilot decision](pilot-decision.md), [platform baseline](../../knowledge/platform-baseline.md), [UK economics](../../knowledge/economics-baseline.md) and [risks](../../knowledge/risk-baseline.md). Design the experiment for each hypothesis agreed in the pilot decision. Specify the data source, measurement method, success criterion, minimum evidence and observation period before launch. Create the original artwork/content, configure delivery, test the files, publish the listings and record launch details.
 
 ## Pilot scope
 
@@ -25,6 +25,14 @@ Use the [pilot decision](pilot-decision.md), [platform baseline](../../knowledge
 | Price | TBD |
 | Launch date | TBD |
 | Observation window | TBD |
+
+## Experiment design
+
+| Hypothesis ID | Product / test design | Measure and data source | Success criterion | Minimum evidence and observation period |
+|---|---|---|---|---|
+| H1 | TBD | TBD | TBD | TBD |
+
+Add rows for the agreed hypotheses. Specify comparison conditions when a hypothesis concerns the effect of a particular change or feature.
 
 ## Build checklist
 
